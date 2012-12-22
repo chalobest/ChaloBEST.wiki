@@ -12,9 +12,9 @@ For an introduction to ChaloBEST in less than ten minutes, see our talk at IIHS 
 # Technical Documentation
 
 ## Data Processing
-* BEST-Database for documentation of the database schemas, models, and post-processing.
-* BEST-Log for logs of anomalies in the database, for feedback to BEST Traffic Planning Department.
-* GTFS for documentation on how we are creating a feed in General Transit Feed Specification
+* [BEST-Database] for documentation of the database schemas, models, and post-processing.
+* [BEST-Log] for logs of anomalies in the database, for feedback to BEST Traffic Planning Department.
+* [GTFS] for documentation on how we are creating a feed in General Transit Feed Specification
 (https://developers.google.com/transit/gtfs/reference) .
 
 ## API & Web Services
