@@ -1,26 +1,19 @@
-# Welcome to ChaloBEST
-
-This is the repository of all documentation, notes and plans for our project, which began in January 2011 as a studio-based learning experiment at Homi Bhabha Centre for Science Education (HBCSE) (http://www.hbcse.tifr.res.in) to make public and open transport data available over the web, SMS, smartphones, and in print using free and open source software, standards, and public databases.
+Our project began in January 2011 as a studio-based learning experiment at [[Homi Bhabha Centre for Science Education (HBCSE) | http://www.hbcse.tifr.res.in]] to make Mumbai's transportion data available over the web, SMS, smartphones, and in print using free and open source software, open standards, and public databases.
 
 ChaloBEST is made possible through the kind assistance of officials of BEST (Brihanmumbai Electric Supply & Transport Undertaking) (http://bestundertaking.com) .
 
-Our work has been supported by Indian Institute of Human Settlements (IIHS) (http://iihs.co.in) as the first-prize winners in the Transform Urban India (http://transformurbanindia.com) competition held at the India Urban Conference 2011 (http://iuc2011.in) . 
-
-For an introduction to ChaloBEST in less than ten minutes, see our talk at IIHS Sankranti on YouTube (http://www.youtube.com/watch?v=lRosKYm5TZI) .
-
-
-# Technical Documentation
+Our work has been supported by Indian Institute of Human Settlements (IIHS) (http://iihs.co.in) as the first-prize winners in the Transform Urban India (http://transformurbanindia.com) competition held at the India Urban Conference 2011 (http://iuc2011.in). For an intro to ChaloBEST in less than ten minutes, see our talk at IIHS Sankranti on YouTube (http://www.youtube.com/watch?v=lRosKYm5TZI) .
 
 ## Data Processing
-* [BEST-Database] for documentation of the database schemas, models, and post-processing.
-* [BEST-Log] for logs of anomalies in the database, for feedback to BEST Traffic Planning Department.
-* [GTFS] for documentation on how we are creating a feed in General Transit Feed Specification
+* [[BEST-Database]] for documentation of the database schemas, models, and post-processing.
+* [[BEST-Log]] for logs of anomalies in the database, for feedback to BEST Traffic Planning Department.
+* [[GTFS]] for documentation on how we are creating a feed in General Transit Feed Specification
 (https://developers.google.com/transit/gtfs/reference) .
 
 ## API & Web Services
-* Back End for documentation on back-end functions and the application programming interface (API) for
+* [[Back End]] for documentation on back-end functions and the application programming interface (API) for
 ChaloBEST and BusRoutes.in.
-* Web Services for older notes on various free and open source web services, APIs and data standards for
+* [[Web Services]] for older notes on various free and open source web services, APIs and data standards for
 transport and multi-modal routing.
 
 ## SMS Services
