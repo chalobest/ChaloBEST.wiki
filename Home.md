@@ -20,7 +20,7 @@ ChaloBEST and [[BusRoutes.in | http://busroutes.in]].
 transport and multi-modal routing.
 
 ## SMS Services
-* [[SMS-HowTo]] for language translations of ChaloBEST SMS how-to instructions for our RapidSMS
+* [[SMS How-To]] for language translations of ChaloBEST SMS how-to instructions for our RapidSMS
 application instance at [[http://sms.chalobest.in]]
 * [[SMS Queries]] documents the query syntax for the SMS service (needs to be updated).
 
@@ -32,23 +32,23 @@ application instance at [[http://sms.chalobest.in]]
 ## Design Documentation
 * [[Front End]] for the specification for the website design and layout for ChaloBEST and BusRoutes.in.
 * [[User Studies]] for usability research and design concepts from [[UserINNOV | http://userinnov.com]].
-* [[Graphics]] for notes and ideas on overall graphic design and principles of ChaloBEST.
+* [[Graphic Design]] for notes and ideas on overall graphic design and principles of ChaloBEST.
 
-# ChaloBEST Proposals and Statements
+# Proposals and Statements
 * [[The Problem]]: Sustainable Mobility in Mumbai
 * [[The Solution]]: Free & Open Source Apps and Services, Crowdsourcing, and Public Media
 * [[Mobiles4Good]] for our entry to the [[Vodafone Mobiles4Good | http://mobilesforgood.mbillionth.in/]] competition due on 30 April 2011.
 * [[Sankranti Proposal]] for our original pitch which won first prize in the [[Sankranti
 Transform Urban India | http://transformurbanindia.com]] at the [[India Urban Conference | http://iuc2011.in]], November 2011.
 
-# ChaloBEST Partner Agreements
+# Partnership Agreements
 * [[Memorandum of Understanding]] by the project partners in January 2012, and updated subsequently.
 * [[Project Agreement]] by the partners in July 2011, now subsumed and superseded by the MoU.
 * [[Implementation Plan]] for dates and milestones for our work together from February to July 2012 (old).
 
 # Studio & Workshop Notes
-* [[HackerBhojan]] for the task-based developer roadmap towards a ChaloBEST public beta.
-* [[FreemapStudio2012]] for docs on the ten day Mumbai hacker camp held with with [[Topomancy | http://topomancy.com]] and [[Groundtruth Initiative | http://groundtruth.in]] in February 2012 at [[CAMP | http://camputer.org]] and [[Gnowledge Lab || http://gnowledge.org]] in Mumbai.
+* [[Hacker Bhojan]] for the task-based developer roadmap towards a ChaloBEST public beta.
+* [[Freemap Studio 2012]] for docs on the ten day Mumbai hacker camp held with with [[Topomancy | http://topomancy.com]] and [[Groundtruth Initiative | http://groundtruth.in]] at [[CAMP | http://camputer.org]] and [[Gnowledge Lab || http://gnowledge.org]] in Mumbai in February 2012.
 * [[LED Displays]] for a project proposal on SMS and web-enabled LED displays powered by ChaloBEST
 services.
 * [[Workshops]] for documentations of hacker workshops held at CAMP and Gnowledge to start the project,
