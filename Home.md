@@ -56,7 +56,7 @@ Transform Urban India (http://transformurbanindia.com) competition held at India
 * Implementation Plan for dates and milestones for our work together from February to July 2012 (old).
 
 # Studio & Workshop Notes
-* [HackerBhojan] for the task-based developer roadmap towards a ChaloBEST public beta.
+* [[HackerBhojan]] for the task-based developer roadmap towards a ChaloBEST public beta.
 * FreemapStudio2012 for docs on the ten day Mumbai hacker camp held with with Topomancy Coop
 (http://topomancy.com) and Groundtruth Initiative (http://groundtruth.in) in February 2012.
 * LED Displays for a project proposal on SMS and web-enabled LED displays powered by ChaloBEST
