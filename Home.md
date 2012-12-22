@@ -1,8 +1,9 @@
 Our project began in January 2011 as a studio-based learning experiment at [[Homi Bhabha Centre for Science Education (HBCSE) | http://www.hbcse.tifr.res.in]] to make Mumbai's transportion data available over the web, SMS, smartphones, and in print using free and open source software, open standards, and public databases.
 
-ChaloBEST is made possible through the kind assistance of officials of [[BEST (Brihanmumbai Electric Supply & Transport Undertaking) | http://bestundertaking.com]].
+Since February 2012, we have been supported by the [[Indian Institute of Human Settlements (IIHS) | http://iihs.co.in]] as first-prize winners in the [[Sankranti Transform Urban India | http://transformurbanindia.com]] competition held at the [[India Urban Conference 2011 | http://iuc2011.in]] in November 2011. 
 
-Our work has been supported by the [[Indian Institute of Human Settlements (IIHS) | http://iihs.co.in]] as first-prize winners in the [[Sankranti Transform Urban India | http://transformurbanindia.com]] competition held at the [[India Urban Conference 2011 | http://iuc2011.in]] in November 2011. For an intro in less than ten minutes, see our [[prize-winning talk on YouTube | http://www.youtube.com/watch?v=lRosKYm5TZI]].
+For an intro in less than ten minutes, see our [[prize-winning talk on YouTube | http://www.youtube.com/watch?v=lRosKYm5TZI]]. ChaloBEST has been made possible through the kind assistance of officials of [[BEST (Brihanmumbai Electric Supply & Transport Undertaking) | http://bestundertaking.com]].
+
 
 # Project Documentation
 
