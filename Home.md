@@ -29,7 +29,7 @@ application instance at [[http://sms.chalobest.in]]
 * [[Mobile Front End]] for the specification for Android design and layout for ChaloBEST.
 * [[SmartShehar Dev]] for feedback and reports on the proprietary app developed by Chetan Temkar, [[SmartShehar |http://smartshehar.com]] with ChaloBEST support from July to December 2011.
 
-## Design Documentation
+## User Interface & Design
 * [[Front End]] for the specification for the website design and layout for ChaloBEST and BusRoutes.in.
 * [[User Studies]] for usability research and design concepts from [[UserINNOV | http://userinnov.com]].
 * [[Graphic Design]] for notes and ideas on overall graphic design and principles of ChaloBEST.
