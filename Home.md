@@ -34,7 +34,7 @@ application instance at [[http://sms.chalobest.in]]
 * [[User Studies]] for usability research and design concepts from [[UserINNOV | http://userinnov.com]].
 * [[Graphic Design]] for notes and ideas on overall graphic design and principles of ChaloBEST.
 
-# Proposals and Statements
+# Project Proposals & Statements
 * [[The Problem]]: Sustainable Mobility in Mumbai
 * [[The Solution]]: Free & Open Source Apps and Services, Crowdsourcing, and Public Media
 * [[Mobiles4Good]] for our entry to the [[Vodafone Mobiles4Good | http://mobilesforgood.mbillionth.in/]] competition due on 30 April 2011.
