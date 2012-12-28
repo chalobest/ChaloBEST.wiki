@@ -6,31 +6,24 @@ Earlier instructions are archived below. Translations by Ganesh Gajre, Kabir Kuk
 Chandrashekhar, Chitra Venkataramani, Shekhar Krishnan, Carolien Klep, Manan Ahmed.
 
 
-SMS How-To
-With ChaloBEST, you can send queries and receive information about bus stops, bus numbers and routing
-on BEST. Send SMS to 96195.24420.
-चलोबे�ट से आप बस क �मांक, �टॉप एवं बस माग� ं क़� जानकारी पा सकते है. इस सेवा का उपयोग करने क �लए
-९६१९५.२४४२० पर SMS भेज�
-चलोबे�ट या सेवे�ारे तु�ही बे�ट बसेस, बस�थानक, बसमाग� यांची माहीती एस.एम.एस �या मा�यमातुन िमळवू शकता.
-�यासाठी ९६१९५.२४४२० या मोबाईल �माकावर एस.एम.एस पाठवा.
-ચલોબે�ટ �ારા તમે 96195.24420 પર SMS કરીને બસ �ટોપ, નંબર, માગ� તેમજ સમયપ�ક ની મા�હતી મેળવી
-શકો છો.
-12/22/2012 01:26 AM
-SMS-HowTo - Test wiki
-2 of 9
-http://localhost/mediawiki-1.17.5/index.php?title=SMS-HowTo&printab...
-`செலாெப��' உபெயா���, ��க� ெப�� ேப��� ���த�, ேப��� எ�, தட� ப��ய
-தகவ�கைள ெபறலா�, 96195.24420 �� எ� எ� எ� ெச�ய��.
-‫چلو بسٹ كے ساتھ، آپ بس اسٹاپ، بس نمبر اور رستوں كے بارے میں معلومات حاصل كر سكتے ھیں۔‬
-‫دیں ایس۔ایم۔ایس ٥٩١٦٩ ۔٠٢٤٤٢ كو‬
-Met ChaloBEST kun je informatie krijgen over bushaltes, bussen en routes. Stuur je SMS aan
-96195.24420. (Alleen in Mumbai)
-Mit ChaloBEST können Sie Informationen über Haltestellen, Busnummern und Routen erhalten.
-Schicken Sie eine SMS an 96195.24420. (Nur für Mumbai)
-Avec ChaloBEST vous pouvez obtenir des informations sur les arrêts de bus, les bus et les routes.
-Envoyez vos SMS à 9619524420. (Seulement pour Mumbai)
-ChaloBESTは、あなたにバス停やバスナンバー、経路についての情報を提供します。
-96195.24420にSMSを送信してください。(ムンバイ市内のみ利用可能)
+# SMS How-To
+* With ChaloBEST, you can send queries and receive information about bus stops, bus numbers and routing
+* on BEST. Send SMS to 96195.24420.
+* चलोबे�ट से आप बस क �मांक, �टॉप एवं बस माग� ं क़� जानकारी पा सकते है. इस सेवा का उपयोग करने क �लए
+* ९६१९५.२४४२० पर SMS भेज�
+* चलोबे�ट या सेवे�ारे तु�ही बे�ट बसेस, बस�थानक, बसमाग� यांची माहीती एस.एम.एस �या मा�यमातुन िमळवू शकता.
+* �यासाठी ९६१९५.२४४२० या मोबाईल �माकावर एस.एम.एस पाठवा.
+* ચલોબે�ટ �ારા તમે 96195.24420 પર SMS કરીને બસ �ટોપ, નંબર, માગ� તેમજ સમયપ�ક ની મા�હતી મેળવી
+* શકો છો.
+* `செலாெப��' உபெயா���, ��க� ெப�� ேப��� ���த�, ேப��� எ�, தட� ப��ய
+* தகவ�கைள ெபறலா�, 96195.24420 �� எ� எ� எ� ெச�ய��.
+* ‫چلو بسٹ كے ساتھ، آپ بس اسٹاپ، بس نمبر اور رستوں كے بارے میں معلومات حاصل كر سكتے ھیں۔‬
+* ‫دیں ایس۔ایم۔ایس ٥٩١٦٩ ۔٠٢٤٤٢ كو‬
+* Met ChaloBEST kun je informatie krijgen over bushaltes, bussen en routes. Stuur je SMS aan
+* 96195.24420. (Alleen in Mumbai)
+* Mit ChaloBEST können Sie Informationen über Haltestellen, Busnummern und Routen erhalten. Schicken Sie eine SMS an 96195.24420. (Nur für Mumbai)
+* Avec ChaloBEST vous pouvez obtenir des informations sur les arrêts de bus, les bus et les routes. Envoyez vos SMS à 9619524420. (Seulement pour Mumbai)
+* ChaloBESTは、あなたにバス停やバスナンバー、経路についての情報を提供します。 96195.24420にSMSを送信してください。(ムンバイ市内のみ利用可能)
 Instructions
 To know the route and frequency of any bus, send the bus number and letter. Example:
 िकसी भी �टॉप क बस माग� और जानने क क़� वह िकतने समय म� आती है, उस बस का �मांक (अं�ेजी अ�र सिहत) SMS
