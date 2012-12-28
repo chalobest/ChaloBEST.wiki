@@ -19,34 +19,22 @@ Chandrashekhar, Chitra Venkataramani, Shekhar Krishnan, Carolien Klep, Manan Ahm
 * ChaloBESTは、あなたにバス停やバスナンバー、経路についての情報を提供します。 96195.24420にSMSを送信してください。(ムンバイ市内のみ利用可能)
 
 ## Instructions
-To know the route and frequency of any bus, send the bus number and letter. Example:
-िकसी भी �टॉप क बस माग� और जानने क क़� वह िकतने समय म� आती है, उस बस का �मांक (अं�ेजी अ�र सिहत) SMS
-कर�, उदाहरण क �लए:
-कोण�याही बे�ट बस�या बसमागा�ची व वारंवारतेची मािहती िमळव�यासाठी, बसचा पूण� �मांक एस.एम.एस करा. उदाहरणाथ� :
-કોઈ પણ બસ નું માગ� તેમજ સમયપ�ક મેળવવા �માંક SMS કરો, ઉદાહરણ:
-ஒ� ேப���� தட�, ேநர� அ�ய, ேப��� எ�, எ��� �வர�கைள எ� எ� எ�
-ெச�ய��. உதாரண�:
-‫كسی بھی بس كا رستہ یا آنے كا وقت معلوم كرنے كے لیے، بس كا نمبر اور حرف ایس۔ایم۔ایس كریں۔‬
-‫مثال‬
-Voor de route en frequentie van een bus, sms bus nummer inclusief letters. Bijvoorbeeld:
-Für die Strecke und die Frequenz eines Busses senden Sie eine SMS mit der Busnummer einschließlich
-Buchstabe. Zum Beispiel:
-La voie et la fréquence d'un certain nombre de bus, envoyer un SMS avec le numéro de bus y compris les
-lettres. Par exemple:
-任意のバスのルートや運行状況を知りたい場合は、バスナンバー(文字を含む場合も有)を
-SMSで送信してください。例:
-12/22/2012 01:26 AM
-SMS-HowTo - Test wiki
-3 of 9
-▸
-▸
-▸
-▸
-http://localhost/mediawiki-1.17.5/index.php?title=SMS-HowTo&printab...
-21
-92L
-C-52
-AS-440
+* To know the route and frequency of any bus, send the bus number and letter. Example:
+* िकसी भी �टॉप क बस माग� और जानने क क़� वह िकतने समय म� आती है, उस बस का �मांक (अं�ेजी अ�र सिहत) SMS कर�, उदाहरण क �लए:
+* कोण�याही बे�ट बस�या बसमागा�ची व वारंवारतेची मािहती िमळव�यासाठी, बसचा पूण� �मांक एस.एम.एस करा. उदाहरणाथ� :
+* કોઈ પણ બસ નું માગ� તેમજ સમયપ�ક મેળવવા �માંક SMS કરો, ઉદાહરણ:
+* ஒ� ேப���� தட�, ேநர� அ�ய, ேப��� எ�, எ��� �வர�கைள எ� எ� எ� ெச�ய��. உதாரண�:
+* ‫كسی بھی بس كا رستہ یا آنے كا وقت معلوم كرنے كے لیے، بس كا نمبر اور حرف ایس۔ایم۔ایس كریں۔‬ ‫مثال‬
+* Voor de route en frequentie van een bus, sms bus nummer inclusief letters. Bijvoorbeeld:
+* Für die Strecke und die Frequenz eines Busses senden Sie eine SMS mit der Busnummer einschließlich Buchstabe. Zum Beispiel:
+* La voie et la fréquence d'un certain nombre de bus, envoyer un SMS avec le numéro de bus y compris les lettres. Par exemple:
+* 任意のバスのルートや運行状況を知りたい場合は、バスナンバー(文字を含む場合も有)を SMSで送信してください。例:
+
+* 21
+* 92L
+* C-52
+* AS-440
+
 To know the routes and frequencies at any bus stop, send the name. Example:
 िकसी भी �टॉप क बस माग� एवं उनक समय काल जानने क �लए उस �टॉप का नाम अं�ेजी म� SMS कर�, उदाहरण क �लए:
 कोण�याही बस�थानकावरील बसमाग� व �या �थानकाव�न सुटणार् या दोन बसम�धल वेळेच अंतर यां�या माहीतीसाठी,
