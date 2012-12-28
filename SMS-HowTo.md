@@ -19,6 +19,7 @@ Chandrashekhar, Chitra Venkataramani, Shekhar Krishnan, Carolien Klep, Manan Ahm
 * ChaloBESTは、あなたにバス停やバスナンバー、経路についての情報を提供します。 96195.24420にSMSを送信してください。(ムンバイ市内のみ利用可能)
 
 ## Instructions
+### Route & Frequency of bus
 * To know the route and frequency of any bus, send the bus number and letter. Example:
 * िकसी भी �टॉप क बस माग� और जानने क क़� वह िकतने समय म� आती है, उस बस का �मांक (अं�ेजी अ�र सिहत) SMS कर�, उदाहरण क �लए:
 * कोण�याही बे�ट बस�या बसमागा�ची व वारंवारतेची मािहती िमळव�यासाठी, बसचा पूण� �मांक एस.एम.एस करा. उदाहरणाथ� :
@@ -35,6 +36,7 @@ Chandrashekhar, Chitra Venkataramani, Shekhar Krishnan, Carolien Klep, Manan Ahm
 * C-52
 * AS-440
 
+### Bus stop - passing routes & frequencies
 * To know the routes and frequencies at any bus stop, send the name. Example:
 * िकसी भी �टॉप क बस माग� एवं उनक समय काल जानने क �लए उस �टॉप का नाम अं�ेजी म� SMS कर�, उदाहरण क �लए:
 * कोण�याही बस�थानकावरील बसमाग� व �या �थानकाव�न सुटणार् या दोन बसम�धल वेळेच अंतर यां�या माहीतीसाठी, �थानकाचे नाव एस.एम.एस करा. उदाहरणाथ� :
@@ -50,57 +52,34 @@ Chandrashekhar, Chitra Venkataramani, Shekhar Krishnan, Carolien Klep, Manan Ahm
 * ▸ borivali w
 * ▸ bhandup e
 
-To know which routes to take between any bus stop or area, send the names separated by "to". Example:
-िकसी दो इलाक या बस �टॉप क बीच जाने वाली बस� क नंबर एवं माग� जानने क �लए दोन� नाम अं�ेजी म� SMS कर�, दोन�
-नाम� क बीच म� 'TO' डाल�, उदाहरण क �लए:
-दोन बस�थानक िकवा �े�ातील बसमागा�ब�ल�या माहीतीसाठी �या दोन �थानकां�या नावांम�ये 'TO' �लह� न एस.एम.एस
-करा. उदाहरणाथ� :
-કોઈ પણ એક �ટોપ કે �થળ થી બીજે જતા બસ માગ� �ણવા માટે બંને વ�ચે 'TO' ઉમેરી ને SMS કરો. ઉદાહરણ:
-ஓ� ேப��� ���த� அ�ல� ேப�ைட����� இ�ெனா� ���த�/ேப�ைட�� ெச���
-12/22/2012 01:26 AM
-SMS-HowTo - Test wiki
-4 of 9
-http://localhost/mediawiki-1.17.5/index.php?title=SMS-HowTo&printab...
-ேப��� எ�/தட� அ�ய ���த�/ேப�ைட ெபய�கைள "to" எ�� �����கா�� எ� எ�
-எ� ெச�ய��. உதாரண�:
-،‫كسی بھی دو بس اسٹاپ یا محلہ كے درمیان جانے والی بسوں كی معلومات حاصل كرنے كے لیے‬
-‫ایس۔ایم۔ایس كریں دونٰوں نام لفظ " " كے ساتھ ۔ مثال‬
-Voor alle bussen die tussen twee bepaalde stadsdelen of bushaltes rijden, sms de namen met "to"
-ertussenin. Bijvoorbeeld:
-Für alle Busse zwischen zwei Gegenden oder Bushaltestellen senden Sie eine SMS mit "to" zwischen den
-jeweiligen Namen. Zum Beispiel:
-Pour tous les bus entre deux quartiers ou arrêts de bus spécifiques, envoyez un SMS avec les noms avec
-"to" entre les deux. Par exemple:
-任意2つのバス停またはエリア間を結ぶバスの経路について知りたい場合は、それら2つのバ
-ス停またはエリアの名前を“to”で区切って入力しSMSで送信してください。例:
-▸ colaba depot to worli
-▸ malad w to bandra talkies
-▸ vikhroli e to ghatkopar w
-Contact Us
-ChaloBEST SMS is in public beta, and your feedback is most welcome, click here to Contact Us.
-चलोबे�ट सुिवधा क़� अभी जांच एवं प�र�ण जारी है. इस सेवा पे आपक िवचार एवं सुझाव हम� ज़�र भेज�. हम से समपक
-करने क �लए इधर ��लक कर
-चलोबे�ट सेवा ही लोकांकरीता अस�याने �याचे प�र�ण चालु आहे, तुम�या अिभ�ाय आिण सुचनेचे आ�ही �वागत करतो.
-संपक साध�यासाठी येथे ��लक करा.
-ચલોબે�ટ સેવા હજુ �ાયોિગક તબ�ા હે ઠળ છે , તમારા �િતસાદ તેમજ સૂચનો અમને જ�ર મોકલો. સંપક� કરવા
-અહ� િ�લક કરો.
-`செலாெப�� எ� எ� எ�' (க�� ெம�ெபா�� - ��டா ப��) ெபா� (ம�க�)
-பா�ைவ�� உ�ள�. உ�க� க���கைள வரேவ��ேறா�. எ�க�ட� ெதாட�� ெகா�ள
-இ�ேக `���' ெச�ய��
-‫چلو بسٹ اس وقت پبلك بیٹا ھے، اور آپ كی رآے بہت اھم ھے۔ یہاں كلك كریں اور ہم سے بات كریں‬
-ChaloBEST SMS is in openbare beta fase, en je feedback is erg welkom. Klik hier om contact met ons op
-te nemen.
-12/22/2012 01:26 AM
-SMS-HowTo - Test wiki
-5 of 9
-http://localhost/mediawiki-1.17.5/index.php?title=SMS-HowTo&printab...
-ChaloBEST SMS ist eine öffentliche Beta-Version und Ihr Feedback ist sehr willkommen. Klicken Sie
-hier, um uns zu kontaktieren.
-ChaloBEST SMS est en version bêta publique, et vos remarques sont les bienvenus. Cliquez ici pour nous
-contacter.
-ChaloBEST SMSは公開ベータ版であり、あなたからのフィードバックをお待ちしております。
-ご連絡およびお問い合わせはこちらをクリックしてください。
-Disclaimer
+### Routes between stops & areas
+* To know which routes to take between any bus stop or area, send the names separated by "to". Example:
+* िकसी दो इलाक या बस �टॉप क बीच जाने वाली बस� क नंबर एवं माग� जानने क �लए दोन� नाम अं�ेजी म� SMS कर�, दोन� नाम� क बीच म� 'TO' डाल�, उदाहरण क �लए:
+* दोन बस�थानक िकवा �े�ातील बसमागा�ब�ल�या माहीतीसाठी �या दोन �थानकां�या नावांम�ये 'TO' �लह� न एस.एम.एस करा. उदाहरणाथ� :
+* કોઈ પણ એક �ટોપ કે �થળ થી બીજે જતા બસ માગ� �ણવા માટે બંને વ�ચે 'TO' ઉમેરી ને SMS કરો. ઉદાહરણ:
+* ஓ� ேப��� ���த� அ�ல� ேப�ைட����� இ�ெனா� ���த�/ேப�ைட�� ெச��� ேப��� எ�/தட� அ�ய ���த�/ேப�ைட ெபய�கைள "to" எ�� �����கா�� எ� எ� எ� ெச�ய��. உதாரண�:
+* ،‫كسی بھی دو بس اسٹاپ یا محلہ كے درمیان جانے والی بسوں كی معلومات حاصل كرنے كے لیے‬ ‫ایس۔ایم۔ایس كریں دونٰوں نام لفظ " " كے ساتھ ۔ مثال‬
+* Voor alle bussen die tussen twee bepaalde stadsdelen of bushaltes rijden, sms de namen met "to" ertussenin. Bijvoorbeeld:
+* Für alle Busse zwischen zwei Gegenden oder Bushaltestellen senden Sie eine SMS mit "to" zwischen den jeweiligen Namen. Zum Beispiel:
+* Pour tous les bus entre deux quartiers ou arrêts de bus spécifiques, envoyez un SMS avec les noms avec "to" entre les deux. Par exemple:
+* 任意2つのバス停またはエリア間を結ぶバスの経路について知りたい場合は、それら2つのバ ス停またはエリアの名前を“to”で区切って入力しSMSで送信してください。例:
+* ▸ colaba depot to worli
+* ▸ malad w to bandra talkies
+* ▸ vikhroli e to ghatkopar w
+
+### Contact Us
+* ChaloBEST SMS is in public beta, and your feedback is most welcome, click here to Contact Us.
+* चलोबे�ट सुिवधा क़� अभी जांच एवं प�र�ण जारी है. इस सेवा पे आपक िवचार एवं सुझाव हम� ज़�र भेज�. हम से समपक करने क �लए इधर ��लक कर
+* चलोबे�ट सेवा ही लोकांकरीता अस�याने �याचे प�र�ण चालु आहे, तुम�या अिभ�ाय आिण सुचनेचे आ�ही �वागत करतो. संपक साध�यासाठी येथे ��लक करा.
+* ચલોબે�ટ સેવા હજુ �ાયોિગક તબ�ા હે ઠળ છે , તમારા �િતસાદ તેમજ સૂચનો અમને જ�ર મોકલો. સંપક� કરવા અહ� િ�લક કરો.
+* `செலாெப�� எ� எ� எ�' (க�� ெம�ெபா�� - ��டா ப��) ெபா� (ம�க�) பா�ைவ�� உ�ள�. உ�க� க���கைள வரேவ��ேறா�. எ�க�ட� ெதாட�� ெகா�ள இ�ேக `���' ெச�ய��
+* ‫چلو بسٹ اس وقت پبلك بیٹا ھے، اور آپ كی رآے بہت اھم ھے۔ یہاں كلك كریں اور ہم سے بات كریں‬
+* ChaloBEST SMS is in openbare beta fase, en je feedback is erg welkom. Klik hier om contact met ons op te nemen.
+* ChaloBEST SMS ist eine öffentliche Beta-Version und Ihr Feedback ist sehr willkommen. Klicken Sie hier, um uns zu kontaktieren.
+* ChaloBEST SMS est en version bêta publique, et vos remarques sont les bienvenus. Cliquez ici pour nous contacter.
+* ChaloBEST SMSは公開ベータ版であり、あなたからのフィードバックをお待ちしております。 ご連絡およびお問い合わせはこちらをクリックしてください。
+
+### Disclaimer
 * Normal SMS charges applicable as per carrier rate and plan.
 * सुिवधा पे सामा�य SMS शु�क लाग
 * या सुिवधेसाठी तुम�या एस.एम.एस सेवेचा िनयमीत शु�क आकारले जातील.
