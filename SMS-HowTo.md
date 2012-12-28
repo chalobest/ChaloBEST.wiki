@@ -35,26 +35,21 @@ Chandrashekhar, Chitra Venkataramani, Shekhar Krishnan, Carolien Klep, Manan Ahm
 * C-52
 * AS-440
 
-To know the routes and frequencies at any bus stop, send the name. Example:
-िकसी भी �टॉप क बस माग� एवं उनक समय काल जानने क �लए उस �टॉप का नाम अं�ेजी म� SMS कर�, उदाहरण क �लए:
-कोण�याही बस�थानकावरील बसमाग� व �या �थानकाव�न सुटणार् या दोन बसम�धल वेळेच अंतर यां�या माहीतीसाठी,
-�थानकाचे नाव एस.एम.एस करा. उदाहरणाथ� :
-કોઈ પણ �ટોપ ના બસ માગ� તેમજ સમયપ�ક મેળવવા તેનું નામ SMS કરો, ઉદાહરણ:
-ஒ� ேப��� ���த��� வ�� ேப���க�� தட�, ேநர�, அ�ய, ேப��� ���த���
-ெபயைர எ� எ� எ� ெச�ய��. உதாரண�:
-‫كسی بھی اسٹاپ پر، آنے والی بسوں كا رستہ یا آنے كا وقت معلوم كرنے كے لیے، اسٹاپ كا نام‬
-‫ایس۔ایم۔ایس كریں۔ مثال‬
-Voor alle bussen en hun frequentie per bushalte, sms de naam van de bushalte (meestal de naam van de
-buurt). Bijvoorbeeld:
-Für alle Busse und ihre Frequenz senden Sie eine SMS mit dem Namen der Bushaltestelle (in der Regel
-der Name der Nachbarschaft). Zum Beispiel:
-Pour tous les bus et leur fréquence, envoyez un SMS avec le nom de l'arrêt de bus (généralement le nom
-du quartier). Par exemple:
-任意のバス停におけるバスの経路や運行状況を知りたい場合は、バス停の名前(通常、地域 と
-同じ)をSMSで送信してください。例:
-▸ mahim
-▸ borivali w
-▸ bhandup e
+* To know the routes and frequencies at any bus stop, send the name. Example:
+* िकसी भी �टॉप क बस माग� एवं उनक समय काल जानने क �लए उस �टॉप का नाम अं�ेजी म� SMS कर�, उदाहरण क �लए:
+* कोण�याही बस�थानकावरील बसमाग� व �या �थानकाव�न सुटणार् या दोन बसम�धल वेळेच अंतर यां�या माहीतीसाठी, �थानकाचे नाव एस.एम.एस करा. उदाहरणाथ� :
+* કોઈ પણ �ટોપ ના બસ માગ� તેમજ સમયપ�ક મેળવવા તેનું નામ SMS કરો, ઉદાહરણ:
+* ஒ� ேப��� ���த��� வ�� ேப���க�� தட�, ேநர�, அ�ய, ேப��� ���த��� ெபயைர எ� எ� எ� ெச�ய��. உதாரண�:
+* ‫كسی بھی اسٹاپ پر، آنے والی بسوں كا رستہ یا آنے كا وقت معلوم كرنے كے لیے، اسٹاپ كا نام‬ ‫ایس۔ایم۔ایس كریں۔ مثال‬
+* Voor alle bussen en hun frequentie per bushalte, sms de naam van de bushalte (meestal de naam van de buurt). Bijvoorbeeld:
+* Für alle Busse und ihre Frequenz senden Sie eine SMS mit dem Namen der Bushaltestelle (in der Regel der Name der Nachbarschaft). Zum Beispiel:
+* Pour tous les bus et leur fréquence, envoyez un SMS avec le nom de l'arrêt de bus (généralement le nom du quartier). Par exemple:
+* 任意のバス停におけるバスの経路や運行状況を知りたい場合は、バス停の名前(通常、地域 と 同じ)をSMSで送信してください。例:
+
+* ▸ mahim
+* ▸ borivali w
+* ▸ bhandup e
+
 To know which routes to take between any bus stop or area, send the names separated by "to". Example:
 िकसी दो इलाक या बस �टॉप क बीच जाने वाली बस� क नंबर एवं माग� जानने क �लए दोन� नाम अं�ेजी म� SMS कर�, दोन�
 नाम� क बीच म� 'TO' डाल�, उदाहरण क �लए:
