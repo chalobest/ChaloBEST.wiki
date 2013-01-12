@@ -1,0 +1,191 @@
+= Colour Schema = 
+
+* Should be based on the signature colours of the BEST: bold red and white with trims of green and gold. 
+
+
+= Design Products = 
+
+== Posters == 
+
+* Poster campaign on and near bus stops with poetry (like London's Poems on the Underground) and art. 
+
+== Timetables == 
+
+* Posters with maps on major bus stops with nearby stops and background maps using OpenStreetMap.  
+
+== T-Shirts == 
+
+== Bags == 
+
+== Postcards == 
+
+
+== Placards and Stickers == 
+
+* Stickers to distribute with simple how-to SMS instructions in Marathi/English, Gujarati/English and Hindi/English. 
+
+
+= Design Guidelines =
+
+* All print and visual media of ChaloBEST should incorporate bilingual Marathi-English text and visual design at all levels. 
+* Unified logo and name across web, smartphone and sms services and all print and visual media
+* Should look and feel "semi-official", for lack of an advertising or design agency within BEST we can do the job
+
+
+= Design Products = 
+
+== Goals & Strategy ==
+Goals:
+* Token of appreciation for volunteers
+* Do minimum pre-public promotion
+
+=== Small promotion strategy ===
+When is promotion succesful:
+* When people google ChaloBEST (and use the webapp, see the wiki, etc)
+* When people remember the SMS number and what you should message to get results
+* When people search for the Android app in Android market (not yet available).
+* When people are successfully able to explain to others why ChaloBEST is a cool tool
+
+==== Small promo worked out further: ====
+'''How do we get people to google ChaloBEST:'''
+* they need motivation to google us (we must be interesting to them)
+* they need to remember our name OR need to use a unique keyword + need to recall our name
+
+'''How can we make people motivated to google ChaloBEST?'''
+* Explain advantages of using the service - shortened, easier commuting, route planning, grip on your travel.
+* Make yourself related to something of peoples interest and suggest value - eg use visual similarity or surprising recall items and link it to ChaloBEST 
+
+'''How can we increase recall/remembering ChaloBEST as a name?'''
+* Connect to interesting visuals
+* Repeat name often
+* Display legible name in plain text (short & clean)
+
+'''How can we make people remember the SMS number & what you should message?'''
+* First explain to them when the service is beneficial and how to use it (Chitra got particularly good feedback on the cartoon story that she drew, this was received, remembered and valued more than the other posters)
+* Repeat the number, so that people can store it in their phone.
+* (send SMSs to friends circle from ChaloBEST SMS number so that they can store it in their phone with lowest barrier)
+* (use a forward SMS to friends from the ChaloBEST SMS number)
+
+'''How can we get people interested to find the android app?'''
+* By publishing it in the Android market, facebook, twitter (not yet relevant)
+* By showing the android logo in all or most (if not all) of our communication
+
+'''How can we help people to explain to others why ChaloBEST is cool & useful?'''
+* By giving them a use case (story of when & how ChaloBEST is helpful)
+* By reminding them of the usecases though a tag line
+* Repeat the tag line
+
+=== Bonding with Volunteers ===
+'''How can we bond with volunteers?'''
+* Symbol of accomplishment
+* Symbol of belonging to ChaloBEST volunteers
+* Something that makes volunteers feel appreciated by others: get noticed or recognised, trigger to tell a story about the accomplishment
+
+
+=== Brainstorm ideas for graphics/materials ===
+* use stickers in bus
+* SMS video in bus (on regular video screen)
+* SMS video on website
+* SMS app with instructions in Hindi & Marathi
+* Facebook ChaloBEST button
+* Bags with ChaloBEST branding &/or something recognisable for volunteers & team
+* T-shirt with ChaloBEST branding for volunteers & team
+* Small stickers for in busstops with branding + phone number
+* Posters for in schools / colleges
+* Postcards with a nice image and usage instructions on the back
+* Creditcard size card with SMS app how-to-use details + branding
+* Postcard sticker combination that shows the cartoon story of how to use SMS
+* Bag buttons with something cool (wanna have cute thing) that contains ChaloBEST branding (not necessarily the logo but something that makes you remember ChaloBEST) and that can be pinned on anything
+* Bus-character stickers (like the ones painted in the bus to show seat reservations) that now have speach bubbles that say 'ChaloBEST'
+
+=== Choice ===
+Based on:
+* reach (how easy to spread, how easy to 'put up')
+* value in terms of brand recognition (what is the recall/memory potential)
+* budget - so maximum value for minimum budget
+* Value of information transfer
+
+Stickers / Cards:
+* Stickers can be cool, if they look good they are nice to receive as a token of appreciation and easy to share. 
+* Their reach may or may not be very high, but they are not expensive to print. Effect is assumed to be the highest when containing a nice visual, something to talk about. 
+* Stickers with just text are assumed less effective (dont help you to notice nor remember nor considered a trigger to talk about it) than stickers with a story (remarkable visual or the comic story)
+* Just postcards or small cards have a smaller reach - you can take them along but each single one doesnt reach a large audience.
+* Information on small cards limited, and becomes obsolete once SMS number is stored or people have the android app or liked our facebook.
+
+Posters:
+* Not of regular use at this very moment (we dont want to do a big campaign)
+* We still have posters
+* If need be we can print a few posters when we need them
+
+Attire (tshirts, bags, other wearables):
+* Great as gifts
+* Visible
+* the bigger the more expensive, budget/reach ration not very good (except for things like buttons, addons to regular attire).
+
+Video:
+* Can be intensive to make.
+* Very informative, potentially very convincing and could reach a very large audience when shown in the bus (may look at other options too)
+* If placed in the bus (this is an unsure part) it will reach exactly the right audience at a point of time when we have their attention.
+
+Decided to look into:
+* bus character stickers (create new characters in the same style as well)
+* postcard/sticker combination with cartoon. Nice gift as it looks good and has a firm back, can be passed to others, something to keep visible (school notebooks) and to stick on things. (we dont suggest bus stops of course to not litter public property... )
+* buttons - because they can be put on anything, they may form a part of a persons identity (as a volunteer or team member) and are a subject to talk about (ambassador for the project). They are also not extremely expensive.
+* Video: write a script that tells the story and is relatively very easy to work out.
+
+== Budget ==
+* 500 stickers of 6"x4" glossy - Rs 2500  (4 to 5 rs per sticker)
+* 200 postcard stickers - front multicolor, back single color - A6: Rs 2600
+* 200 buttons - Rs 3000
+* Rs 1900 contingency (video, unexpected costs)
+
+
+== Current products ==
+=== Visual Stickers ===
+(not to be used in the bus)
+
+=== SMS story sticker-on-postcards ===
+
+
+=== Buttons ===
+
+== Future products ==
+=== Video ===
+* Explaining how the SMS and Android services would work
+
+* Chitra is working on a script for the same.
+
+=== Posters ===
+* Contact posters for attracting ambassadors in colleges etc
+* Representation posters for project presentation at meetings/conferences
+
+== Wild ideas ==
+Feel free to add your ideas here. (dont forget to post to the group you added something here)
+
+=== Posters ===
+
+* Poster campaign on and near bus stops with poetry (like London's Poems on the Underground) and art. 
+
+=== Timetables === 
+
+* Posters with maps on major bus stops with nearby stops and background maps using OpenStreetMap.  
+
+=== T-Shirts ===
+
+=== Bags ===
+
+=== Postcards ===
+
+
+=== Placards and Stickers ===
+
+* Stickers to distribute with simple how-to SMS instructions in Marathi/English, Gujarati/English and Hindi/English.
+
+= Design Guidelines =
+== visual guidelines ==
+* Should be based on the signature colours of the BEST: bold red and white with trims of green and gold.
+* Should look and feel "semi-official", for lack of an advertising or design agency within BEST we can do the job
+
+== branding ==
+* All print and visual media of ChaloBEST should incorporate bilingual Marathi-English text and visual design at all levels. 
+* Unified logo and name across web, smartphone and sms services and all print and visual media
