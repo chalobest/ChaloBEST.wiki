@@ -5,6 +5,13 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 # English
 ## How-To
 * With ChaloBEST, you can send queries and receive information about bus stops, bus numbers and routing on BEST. Send SMS to '''96195.24420'''.
+* To know the route and frequency of any bus, send the bus number and letter. Example:
+`
+▸ 21
+▸ 92L
+▸ C-52
+▸ AS-440
+`
 
 
 ## Contact Us
@@ -13,6 +20,13 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 # Hindi
 ## How-To
 * चलोबेस्ट से आप बस के क्रमांक, स्टॉप एवं बस मार्गों क़ी जानकारी पा सकते है. इस सेवा का उपयोग करने के लिए '''९६१९५.२४४२०''' पर SMS भेजें 
+* किसी भी स्टॉप के बस मार्ग और जानने के क़ी वह कितने समय में आती है, उस बस का क्रमांक (अंग्रेजी अक्षर सहित) SMS करें, उदाहरण के लिए: 
+`
+▸ 21
+▸ 92L
+▸ C-52
+▸ AS-440
+`
 
 ## Contact Us
 ## Disclaimer
@@ -20,6 +34,14 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 # Marathi
 ## How-To
 * चलोबेस्ट या सेवेद्वारे  तुम्ही बेस्ट बसेस, बसस्थानक, बसमार्ग यांची माहीती  एस.एम.एस च्या माध्यमातुन मिळवू शकता. त्यासाठी '''९६१९५.२४४२०''' या मोबाईल क्रंमाकावर  एस.एम.एस पाठवा.
+* कोणत्याही बेस्ट बसच्या बसमार्गाची व वारंवारतेची  माहिती मिळवण्यासाठी, बसचा पूर्ण क्रमांक एस.एम.एस करा. उदाहरणार्थ:
+`
+▸ 21
+▸ 92L
+▸ C-52
+▸ AS-440
+`
+
 
 ## Contact Us
 ## Disclaimer
@@ -27,13 +49,26 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 # Gujarati
 ## How-To
 * ચલોબેસ્ટ દ્વારા તમે '''96195.24420''' પર SMS કરીને બસ સ્ટોપ, નંબર, માર્ગ તેમજ સમયપત્રક ની માહિતી મેળવી શકો છો. 
-
+* કોઈ પણ બસ નું માર્ગ તેમજ સમયપત્રક મેળવવા ક્રમાંક SMS કરો, ઉદાહરણ:  
+`
+▸ 21
+▸ 92L
+▸ C-52
+▸ AS-440
+`
 ## Contact Us
 ## Disclaimer
 
 # Tamil
 ## How-To
 * `சலொபெஸ்ட்' உபயொகித்து,  நீங்கள் பெஸ்ட் பேருந்து நிறுத்தம், பேருந்து எண், தடம் பற்றிய தகவல்களை பெறலாம், '''96195.24420''' க்கு எஸ் எம் எஸ் செய்யவும்.
+* ஒரு பேருந்தின் தடம், நேரம் அறிய, பேருந்து எண், எழுத்து விவரங்களை எஸ் எம் எஸ் செய்யவும். உதாரணம்: 
+`
+▸ 21
+▸ 92L
+▸ C-52
+▸ AS-440
+`
 
 ## Contact Us
 ## Disclaimer
@@ -42,6 +77,13 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 # Urdu
 ## How-To
 * چلو بسٹ كے ساتھ، آپ بس اسٹاپ، بس نمبر اور رستوں كے بارے میں معلومات حاصل كر سكتے ھیں۔ دیں  ایس۔ایم۔ایس ٩٦١٩٥ ۔٢٤٤٢٠ كو
+* كسی بھی بس كا رستہ یا آنے كا وقت معلوم كرنے كے لیے، بس كا نمبر اور حرف  ایس۔ایم۔ایس كریں۔ مثال
+`
+▸ 21
+▸ 92L
+▸ C-52
+▸ AS-440
+`
 
 ## Contact Us
 ## Disclaimer
@@ -50,6 +92,14 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 ## How-To
 
 * Met ChaloBEST kun je informatie krijgen over bushaltes, bussen en routes. Stuur je SMS aan '''96195.24420'''. 
+* Voor de route en frequentie van een bus, sms bus nummer inclusief letters. Bijvoorbeeld:
+`
+▸ 21
+▸ 92L
+▸ C-52
+▸ AS-440
+`
+
 
 ## Contact Us
 ## Disclaimer
@@ -58,6 +108,13 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 # German
 ## How-To
 * Mit ChaloBEST können Sie Informationen über Haltestellen, Busnummern und Routen erhalten. Schicken Sie eine SMS an '''96195.24420'''. 
+* Für die Strecke und die Frequenz eines Busses senden Sie eine SMS mit der Busnummer einschließlich Buchstabe. Zum Beispiel:
+`
+▸ 21
+▸ 92L
+▸ C-52
+▸ AS-440
+`
 
 
 ## Contact Us
@@ -67,6 +124,14 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 ## How-To
 
 * Avec ChaloBEST vous pouvez obtenir des informations sur les arrêts de bus, les bus et les routes. Envoyez vos SMS à 9619524420. 
+* La voie et la fréquence d'un certain nombre de bus, envoyer un SMS avec le numéro de bus y compris les lettres. Par exemple:
+`
+▸ 21
+▸ 92L
+▸ C-52
+▸ AS-440
+`
+
 
 ## Contact Us
 ## Disclaimer
@@ -76,6 +141,14 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 ## How-To
 
 * ChaloBESTは、あなたにバス停やバスナンバー、経路についての情報を提供します。96195.24420にSMSを送信してください。（ムンバイ市内のみ利用可能）
+* 任意のバスのルートや運行状況を知りたい場合は、バスナンバー（文字を含む場合も有）をSMSで送信してください。例：
+`
+▸ 21
+▸ 92L
+▸ C-52
+▸ AS-440
+`
+
 
 ## Contact Us
 ## Disclaimer
