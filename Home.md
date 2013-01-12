@@ -27,7 +27,6 @@ application instance at [[http://sms.chalobest.in]]
 ## Android Application
 * [[Mobile Dev]] for guidelines for J2ME and Android smartphone development by [[MacGregor Tech | http://mgtech.in]] since January 2012.
 * [[Mobile Front End]] for the specification for Android design and layout for ChaloBEST.
-* [[SmartShehar Dev]] for feedback and reports on the proprietary app developed by Chetan Temkar, [[SmartShehar |http://smartshehar.com]] with ChaloBEST support from July to December 2011.
 
 ## User Interface & Design
 * [[Front End]] for the specification for the website design and layout for ChaloBEST and BusRoutes.in.
@@ -43,14 +42,17 @@ Transform Urban India | http://transformurbanindia.com]] at the [[India Urban Co
 
 # Partnership Agreements
 * [[Memorandum of Understanding]] by the project partners in January 2012, and updated subsequently.
-* [[Project Agreement]] by the partners in July 2011, now subsumed and superseded by the MoU.
 * [[Implementation Plan]] for dates and milestones for our work together from February to July 2012 (old).
 
 # Studio & Workshop Notes
 * [[Hacker Bhojan]] for the task-based developer roadmap towards a ChaloBEST public beta.
-* [[Freemap Studio 2012]] for docs on the ten day Mumbai hacker camp held with with [[Topomancy | http://topomancy.com]] and [[Groundtruth Initiative | http://groundtruth.in]] at [[CAMP | http://camputer.org]] and [[Gnowledge Lab || http://gnowledge.org]] in Mumbai in February 2012.
-* [[LED Displays]] for a project proposal on SMS and web-enabled LED displays powered by ChaloBEST
-services.
+* [[Freemap Studio 2012]] for docs on the ten-day hacker camp held with [[Topomancy | http://topomancy.com]] and [[Groundtruth Initiative | http://groundtruth.in]] at [[CAMP | http://camputer.org]] and [[Gnowledge Lab || http://gnowledge.org]] in Mumbai in February 2012.
 * [[Workshops]] for documentations of hacker workshops held at CAMP and Gnowledge to start the project,
 earlier known as SMS-BEST, in January 2011.
+
+# Old & Outdated Stuff
+* [[SmartShehar Dev]] for feedback and reports on the proprietary app developed by Chetan Temkar, [[SmartShehar |http://smartshehar.com]] with ChaloBEST support from July to December 2011.
+* [[Project Agreement]] by the partners in July 2011, now subsumed and superseded by the [[Memorandum of Understanding]] in January 2012.
+* [[LED Displays]] for a project proposal on SMS and web-enabled LED displays powered by ChaloBEST
+services.
 * [[Older Stuff]] for outdated documentation and notes on the project from early 2011 when we got started. 
