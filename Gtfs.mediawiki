@@ -1,0 +1,50 @@
+= Why GTFS? = 
+
+GTFS (General Transit Feed Spec) is documented at https://developers.google.com/transit/gtfs/reference and has emerged as an agreed-upon open data standard for representing public transit data and publishing it online. 
+
+We have refined code to logically replace missing values for From/To Stops, Schedule Types, Route Spans, Runtime, and Headway/Frequency. This page on the wiki is where we continue documenting this process and logic [[BEST-Database]]
+
+* GTFS is required for us to converge our database with Jamie's Android application framework, which he has currently compiled around a GTFS feed for Madrid, Spain. 
+
+* GTFS is required for point-to-point routing using OpenTripPlanner, which works both over the web and has an API that we can tap for the SMS service. See more on OTP http://opentripplanner.org/ and examples for Portland http://rtp.trimet.org/ and Pune http://punebusguide.org/en/guide/ (right click on the map to set start and end points).
+
+* In turn we hope to use the OTP RESTful API for accessing point-to-point routing info via SMS and other web pages. Jamie could also use this when the ChaloBEST Android app is online, and maybe also for syncing new data. API docs seem thorough for OTP, which inspires hope. http://opentripplanner.org/apidoc/
+
+
+= GTFS Requirements and BEST Data = 
+
+These are the general requirements for GTFS file formats https://developers.google.com/transit/gtfs/reference#FileRequirements
+
+The following files are required in any GTFS feed: agency.txt, stops.txt, routes.txt, trips.txt, stop_times.txt, calendar.txt. In addition, optional files are listed at https://developers.google.com/transit/gtfs/reference#FileRequirements
+
+Of the above required fields and tables, agency.txt, stops.txt, routes.txt are straight mappings from the BEST tables. For stops.txt there is a direct mapping to lat and lon from our StopLocation table.
+
+The other required files, trips.txt, stop_times.txt and calendar.txt must be calculated from Atlas using Schedule, Headway and First and Last time fields.
+
+This is the bare minimum to get a Mumbai GTFS feed up and running. Of the optional tables/files, the following can be easily mapped/imported from our database: calendar_dates.txt (from Holidays), fare_attributes.txt and fare_rules.txt (from FareMaster), frequencies.txt (from Atlas) and feedinfo.txt. 
+
+The table/file transfers.txt can most probably be compiled or calculated (from RouteDetails). The only remaining table/file shapes.txt can be created later when we have boundaries (from Areas). 
+
+= Progress = 
+
+GTFS requires 6 files in csv format. And five more optional files. We have made the mandatory ones plus an additional one for the first run. Some hurdles covered when schuyler was hacking at it:
+
+Trips.txt
+
+Trips was essentially meant to identify a unique trip with a fixed start and stop time over a route.
+
+But we don't have that kind of data, so frequencies.txt allows us to override that and treat a trip entry as a set of trips with a given frequency and headway at different times of day.
+
+We have treated a route as divided into two : UP and DOWN. Not considering Ring routes as of now. We WILL consider it in the next iteration. 
+
+Timing data as given in atlas is sparse and also spurious. 
+
+Runtime data is calculated separately considering the runtime field,if that is not avlbl then we calculate the diff between first_from and first_to ...if not avlbl then diff between last_from and last_to..
+
+Headway info is read from fixed timeslots but with start and end time taken from the routes
+
+Stop_times.txt
+
+Frequencies.txt
+
+Up down route
