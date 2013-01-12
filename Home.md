@@ -48,6 +48,7 @@ application instance at [[http://sms.chalobest.in]]
 earlier known as SMS-BEST, in January 2011.
 
 # Old & Outdated Stuff
+* [[Old SMS How To]] for SMS instructions in multiple languages, outdated since we simplified syntax in Feb 2012. 
 * [[SmartShehar Dev]] for feedback and reports on the proprietary app developed by Chetan Temkar, [[SmartShehar |http://smartshehar.com]] with ChaloBEST support from July to December 2011.
 * [[Project Agreement]] by the partners in July 2011, now subsumed and superseded by the [[Memorandum of Understanding]] in January 2012.
 * [[LED Displays]] for a project proposal on SMS and web-enabled LED displays powered by ChaloBEST
