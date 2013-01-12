@@ -1,10 +1,88 @@
-This page is for drafting and revising the how-to for the ChaloBEST SMS service on +91 9619524420, see the message log on http://sms.chalobest.in/messagelog. 
+This page is for translating the how-to for the ChaloBEST SMS service on +91.96195.24420, see the message log on http://sms.chalobest.in/messagelog. 
 
-The app has been rewritten in February and March 2012 to work without handlers, and the current instructions below are operational. 
+Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, Chitra Venkataramani, Shekhar Krishnan, Carolien Klep, Manan Ahmed. 
 
-Earlier instructions are archived below. Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, Chitra Venkataramani, Shekhar Krishnan, Carolien Klep, Manan Ahmed. 
+# English
+## How-To
+* With ChaloBEST, you can send queries and receive information about bus stops, bus numbers and routing on BEST. Send SMS to '''96195.24420'''.
 
-= SMS How-To = 
+
+## Contact Us
+## Disclaimer
+
+# Hindi
+## How-To
+* चलोबेस्ट से आप बस के क्रमांक, स्टॉप एवं बस मार्गों क़ी जानकारी पा सकते है. इस सेवा का उपयोग करने के लिए '''९६१९५.२४४२०''' पर SMS भेजें 
+
+## Contact Us
+## Disclaimer
+
+# Marathi
+## How-To
+* चलोबेस्ट या सेवेद्वारे  तुम्ही बेस्ट बसेस, बसस्थानक, बसमार्ग यांची माहीती  एस.एम.एस च्या माध्यमातुन मिळवू शकता. त्यासाठी '''९६१९५.२४४२०''' या मोबाईल क्रंमाकावर  एस.एम.एस पाठवा.
+
+## Contact Us
+## Disclaimer
+
+# Gujarati
+## How-To
+* ચલોબેસ્ટ દ્વારા તમે '''96195.24420''' પર SMS કરીને બસ સ્ટોપ, નંબર, માર્ગ તેમજ સમયપત્રક ની માહિતી મેળવી શકો છો. 
+
+## Contact Us
+## Disclaimer
+
+# Tamil
+## How-To
+* `சலொபெஸ்ட்' உபயொகித்து,  நீங்கள் பெஸ்ட் பேருந்து நிறுத்தம், பேருந்து எண், தடம் பற்றிய தகவல்களை பெறலாம், '''96195.24420''' க்கு எஸ் எம் எஸ் செய்யவும்.
+
+## Contact Us
+## Disclaimer
+
+
+# Urdu
+## How-To
+* چلو بسٹ كے ساتھ، آپ بس اسٹاپ، بس نمبر اور رستوں كے بارے میں معلومات حاصل كر سكتے ھیں۔ دیں  ایس۔ایم۔ایس ٩٦١٩٥ ۔٢٤٤٢٠ كو
+
+## Contact Us
+## Disclaimer
+
+# Dutch
+## How-To
+
+* Met ChaloBEST kun je informatie krijgen over bushaltes, bussen en routes. Stuur je SMS aan '''96195.24420'''. 
+
+## Contact Us
+## Disclaimer
+
+
+# German
+## How-To
+* Mit ChaloBEST können Sie Informationen über Haltestellen, Busnummern und Routen erhalten. Schicken Sie eine SMS an '''96195.24420'''. 
+
+
+## Contact Us
+## Disclaimer
+
+# French
+## How-To
+
+* Avec ChaloBEST vous pouvez obtenir des informations sur les arrêts de bus, les bus et les routes. Envoyez vos SMS à 9619524420. 
+
+## Contact Us
+## Disclaimer
+
+
+# Japanese
+## How-To
+
+* ChaloBESTは、あなたにバス停やバスナンバー、経路についての情報を提供します。96195.24420にSMSを送信してください。（ムンバイ市内のみ利用可能）
+
+## Contact Us
+## Disclaimer
+
+
+
+## SMS How-To
 
 * With ChaloBEST, you can send queries and receive information about bus stops, bus numbers and routing on BEST. Send SMS to '''96195.24420'''.
 
@@ -27,7 +105,7 @@ Earlier instructions are archived below. Translations by Ganesh Gajre, Kabir Kuk
 * ChaloBESTは、あなたにバス停やバスナンバー、経路についての情報を提供します。96195.24420にSMSを送信してください。（ムンバイ市内のみ利用可能）
 
 
-== Instructions ==
+# Instructions
 
 * To know the route and frequency of any bus, send the bus number and letter. Example:
 
@@ -109,7 +187,7 @@ Earlier instructions are archived below. Translations by Ganesh Gajre, Kabir Kuk
 </pre>
 
 
-== Contact Us == 
+## Contact Us
 
 
 * ChaloBEST SMS is in public beta, and your feedback is most welcome, click here to Contact Us.
@@ -133,7 +211,7 @@ Earlier instructions are archived below. Translations by Ganesh Gajre, Kabir Kuk
 * ChaloBEST SMSは公開ベータ版であり、あなたからのフィードバックをお待ちしております。ご連絡およびお問い合わせはこちらをクリックしてください。
 
 
-== Disclaimer == 
+## Disclaimer
 
 
 * '''*''' Normal SMS charges applicable as per carrier rate and plan.
@@ -156,92 +234,3 @@ Earlier instructions are archived below. Translations by Ganesh Gajre, Kabir Kuk
 
 * '''*''' ChaloBEST SMSは、あなたの携帯電話サービスプロバイダとの契約に基づく通常のSMS使用料金のみでご利用になれ
 
-
-----
-
-= Old Instructions, October 2011 (DO NOT USE) = 
-
-=== Welcome! ===
-
-* With this service, you can send and receive simple queries by SMS about bus stops, bus numbers and routing on BEST. Send SMS to 9619524420 and you will receive a return SMS with the information you need.
-* चलोबेस्टद्वारे आपल्याला वेगवेगळ्या  बेस्ट बसस्थानकांची, बसक्रमांकाची तसेच बसमार्गांची माहिती SMS ने मिळू शकते. आपला SMS ९६१९५२४४२० या क्रमांकावर पाठवावा, आम्ही आपल्याला पाहिजे असलेली माहिती SMS द्वारे परत पाठवू.
-* इस सुविधा से आप साधारण SMS के ज़रिये बेस्ट बस स्टॉप, बस क्रमांक और मार्गों की जानकारी पा सकते हैं| 9619524420 ईस नंबर पर SMS भेजनेपर आपको जवाबी SMS से जरुरी जानकारी मिलेगी।
-* આ સુવિધા થકી એક સામાન્ય SMS કરીને આપ કોઈ પણ બસ સ્ટોપ, નંબર અથવા માર્ગ ની માહિતી મેળવી શકો છો. 9619524420 પર SMS કરવાથી તમને વળતા SMS દ્વારા પૂછાવેલી માહિતી મોકલવામાં આવશે. 
-
-=== How-To Use ===
-
-* To see the route of any bus, send an SMS with "BUS " and any bus number. Example: 
-* कोणत्याही बेस्ट बसमार्गाची माहिती करून घेण्यासाठी, "BUS" व त्यानंतर बसक्रमांक लिहून वरील क्रमांकावर SMS पाठवावा। उदाहरणार्थ:
-* किसी भी बस मार्ग के सभी स्टॉप जानने के लिए BUS और ऊसके बाद बस क्रमांक उपर दिए हुए नंबर पर SMS करें। उदहारण:
-* કોઈ પણ નંબર ની બસ નું માર્ગ જાણવા માટે BUS પછી એનું નંબર SMS કરો. દાખલો:
-
-'''BUS 21'''
-
-* To see all the bus routes served by a stop, send an SMS with "STOP " and the name of any bus stop or area. Example:
-* एखाद्या बसस्थानकावर येणाऱ्या सर्व बसेसची माहिती मिळवण्यासाठी, "STOP" व त्यानंतर बसस्थानकाचे नाव किंवा विभागाचे नाव लिहून वरील क्रमांकावर SMS पाठवावा| उदाहरणार्थ: 
-* कोई भी स्टॉप पर रुकनेवाली सारी बसों की जानकारी के लिए STOP एवं उसका नाम या इलाके का नाम SMS करें| उदहारण: 
-* કોઈ પણ સ્ટોપ પર પસાર થતી બસો ની માહિતી માટે STOP પછી બસ સ્ટોપ નું નામ અથવા વિસ્તાર નું નામ SMS કરો. દાખલો: 
-
-'''STOP MAHIM'''
-
-* To find out how to go from one stop to another, send an SMS with "FROM " any stop name "TO " any stop name. Example:
-* एका स्थानकावरून दुस-या स्थानकापर्यंत कोणत्या बसने जावे हे माहित करण्यासाठी, "FROM" (कुठून) "TO" (कुठपर्यंत) लिहून वरील क्रमांकावर SMS पाठवावा| उदाहरणार्थ:
-* कोई भी स्टॉप से अन्य स्टॉप तक जानेवाली बसों की जानकारी के किये FROM एवं स्टॉप का नाम और TO एवं स्टॉप का नाम SMS करें| उदहारण:
-* * કોઈ પણ બસ સ્ટોપ થી બીજે જતી બસો ના નંબર જાણવા માટે "FROM" પછી સ્ટોપ નું નામ અને "TO" પછી બીજા સ્ટોપ નું નામ SMS કરો. દાખલો:  
-
-'''FROM COLABA TO MAHIM'''
-
-=== Feedback ===
-
-* ChaloBEST is still being tested, we plan to release a public beta soon. We welcome your feedback and comments via email to info@chalobest.in
-* चलोबेस्टची सध्या तपासणी सुरु आहे. आम्ही लवकरच ही लोकसेवा पूर्णपणे सुरू करणार आहोत. चलोबेस्टविषयी आपल्या प्रतिक्रिया आणि विचार कळविल्यास आम्हाला आंनद होईल. आपण आम्हाला इमेलद्वारे info@chalobest.in या पत्त्यावर संपर्क साधु शकता.
-* चलोबेस्ट सेवा की फिलहाल जाँच शुरु है। जल्दही हम ये सेवा पुरी तरह से शुरु करेंगे। ईस सेवा के बारे में आपके विचार और प्रतिक्रिया जानने पर हमें खुशी होगी। आप हमें  info@chalobest.in ईस ईमेल पर अपनी राय दे सकते है।
-* ચલોબેસ્ટ હાલ પ્રાયોગિક ધોરણે દાખલ કરેલ છે. જાહેર ઉપયોગ માટે ટૂંક સમય માં એનું વિમોચન થશે. info@chalobest.in પર ઈ-મેઈલ  દ્વારા તમારી પ્રતિક્રિયા તેમજ સૂચન નું આવકાર છે.
-
-
-= Old Long Instructions (DO NOT USE) = 
-
-* Welcome to ChaloBEST! With this service, you can send and receive simple queries by SMS about bus stops, bus numbers and routing on BEST. Send SMS to 9619524420 and you will receive a return SMS with the information you need.
-* चलोबेस्ट मध्ये आपले स्वागत आहे! चलोबेस्टद्वारे आपल्याला वेगवेगळ्या  बेस्ट बसस्थानकांची, बसक्रमांकाची तसेच बसमार्गांची माहिती SMS ने मिळू शकते. आपला SMS ९६१९५२४४२० या क्रमांकावर पाठवावा, आम्ही आपल्याला पाहिजे असलेली माहिती SMS द्वारे परत पाठवू.
-* चलोबेस्ट में आपका स्वागत है | इस सुविधा से आप साधारण SMS के ज़रिये बेस्ट बस स्टॉप, बस क्रमांक और मार्गों की जानकारी पा सकते हैं |  9619524420 ईस नंबर पर SMS भेजनेपर आपको जवाबी SMS से जरुरी जानकारी मिलेगी।
-* ચલોબેસ્ટ માં આપનું સ્વાગત છે! આ સુવિધા થકી એક સામાન્ય SMS કરીને આપ કોઈ પણ બસ સ્ટોપ, નંબર અથવા માર્ગ ની માહિતી મેળવી શકો છો. 9619524420 પર SMS કરવાથી તમને વળતા SMS દ્વારા પૂછાવેલી માહિતી મોકલવામાં આવશે. 
-
-== Bus Query ==
-
-* To see the route of any bus number, send an SMS with "BUS " and the number of any bus:
-Example: BUS 21 (With this SMS you will receive all the stop names in Bus No. 21.)
-* कोणत्याही बेस्ट बसमार्गाची माहिती करून घेण्यासाठी, "BUS" व त्यानंतर बसक्रमांक लिहून वरील क्रमांकावर SMS पाठवावा:
-उदाहरणार्थ BUS 21 (या SMS ने आपल्याला बस क्रमांक २१ चा मार्ग बघता येईल.)
-* किसी भी बस मार्ग के सभी स्टॉप जानने के लिए BUS और ऊसके बाद बस क्रमांक उपर दिए हुए नंबर परSMS करें।
-उदहारण BUS 21 (ईस SMS से आपको बस क्रमांक 21 में सभी स्टॉप की जानकारी मिलेगी।)
-* કોઈ પણ નંબર ની બસ નું માર્ગ જાણવા માટે BUS પછી એનું નંબર SMS કરો. દાખલો:
-દાખલો: BUS 21 SMS કરવાથી તમને 21 નંબર ની બસ ની માર્ગ જાણકારી મળશે. 
-
-== Stop Query ==
-
-* To see all the bus numbers served by a stop, send an SMS with "STOP " and the name of any bus stop or area:
-Example: STOP AGARWADI (By this SMS you will get the numbers of all the buses that pass through Agarwadi stop.)
-* एखाद्या बसस्थानकावर येणाऱ्या सर्व बसेसची माहिती मिळवण्यासाठी, "STOP" व त्यानंतर बसस्थानकाचे नाव किंवा विभागाचे नाव लिहून वरील क्रमांकावर SMS पाठवावा:
-उदाहरणार्थ STOP AGARWADI (या SMS ने आगरवाडी या स्थानकावर  येणाऱ्या सर्व बसची माहिती आपल्याला मिळेल. )
-* कोई भी स्टॉप पर रुकनेवाली सारी बसों की जानकारी के लिए STOP एवं उसका नाम या इलाके का नाम SMS करें |
-उदहारण STOP AGARWADI (ईस SMS से आपको आगारवाडी स्टॉप पर आने वाली सभी बस की जानकारी मिलेगी। )
-* કોઈ પણ સ્ટોપ પર પસાર થતી બસો ની માહિતી માટે STOP પછી બસ સ્ટોપ નું નામ અથવા વિસ્તાર નું નામ SMS કરો. 
-દાખલો: STOP AGARWADI ને SMS કરવાથી અગરવાડી પર ઉભી રેહતી સઘળી બસો ના નંબર પ્રાપ્ત થશે. 
-
-== From/To Query ==
-
-* To find out how to go from one stop to another, send an SMS with "FROM " any stop name "TO " any stop name.
-Example: FROM AGARWADI TO KALANAGAR (By this SMS you will receive the bus numbers which ply between Agarwadi and Kalanagar stops.)
-* एका स्थानकावरून दुस-या स्थानकापर्यंत कोणत्या बसने जावे हे माहित करण्यासाठी, "FROM" (कुठून) "TO" (कुठपर्यंत) लिहून वरील क्रमांकावर SMS पाठवावा:
-उदाहरणार्थ FROM AGARWADI TO KALANAGAR (या SMS ने आगरवाडी स्थानकावरून कलानगरला जाणाऱ्यासर्व बसची माहिती आपल्याला मिळेल. )
-* कोई भी स्टॉप से अन्य स्टॉप तक जानेवाली बसों की जानकारी के किये FROM एवं स्टॉप का नाम और TO एवं स्टॉप का नाम SMS करें |
-उदहारण FROM AGARWADI TO KALANAGAR (ईस SMS से आपको आगारवाडी स्टॉप से कलानगरको जाने वाली सभी बस की जानकारी मिलेगी।)
-* કોઈ પણ બસ સ્ટોપ થી બીજે જતી બસો ના નંબર જાણવા માટે "FROM" પછી સ્ટોપ નું નામ અને "TO" પછી બીજા સ્ટોપ નું નામ SMS કરો. 
-દાખલો: FROM AGARWADI TO KALANAGAR ને SMS કરવાથી અગરવાડી થી કલાનગર જતી બધી બસો ના નંબર પ્રાપ્ત થશે.
-
-== Disclaimer/Feedback ==
-
-* ChaloBEST is still being tested, we plan to release a public beta soon. We welcome your feedback and comments via email to info@chalobest.in
-* चलोबेस्टची सध्या तपासणी सुरु आहे. आम्ही लवकरच ही लोकसेवा पूर्णपणे सुरू करणार आहोत. चलोबेस्टविषयी आपल्या प्रतिक्रिया आणि विचार कळविल्यास आम्हाला आंनद होईल. आपण आम्हाला इमेलद्वारे info@chalobest.in या पत्त्यावर संपर्क साधु शकता.
-* चलोबेस्ट सेवा की फिलहाल जाँच शुरु है। जल्दही हम ये सेवा पुरी तरह से शुरु करेंगे। ईस सेवा के बारे में आपके विचार और प्रतिक्रिया जानने पर हमें खुशी होगी। आप हमें  info@chalobest.in ईस ईमेल पर अपनी राय दे सकते है।
-* ચલોબેસ્ટ હાલ પ્રાયોગિક ધોરણે દાખલ કરેલ છે. જાહેર ઉપયોગ માટે ટૂંક સમય માં એનું વિમોચન થશે. info@chalobest.in પર ઈ-મેઈલ  દ્વારા તમારી પ્રતિક્રિયા તેમજ સૂચન નું આવકાર છે.
