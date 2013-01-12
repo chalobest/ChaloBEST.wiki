@@ -1,0 +1,90 @@
+This is a log of progress in the hackers workshops we have organised to develop the BEST project since December 2010. 
+
+
+= HBCSE, 30 December 2010 =
+
+* Database from dbf linked tables to postgresql
+* Initial config of RapidSMS on http://sms.gnowledge.org:8000 with basic queries for bus routes and schedule information. 
+* Modem and virtual server communications problems encountered but above tasks completed successfully
+
+= February to April 2011 =
+
+* Investigation of django interfaces and data structure
+* Contact with Arun Ganesh and Yuvi Panda of http://busroutes.in and permission to use their code
+* Terence and Puneet designed and manufactured stable GSM modem
+** SIEMENS model MC39i
+** revision 02.00
+** serial 351247000330714
+* Rishi Agarwal and Chetan Temkar offer collaborate and lead joint pitch to BEST with help of [http://mesn.org Mumbai Environmental Social Network (MESN)]
+
+= HBCSE, 30 April 2011 =
+
+* Setup RapidSMS on main Gnowledge server (atlas). 
+** Re-configured RapidSMS on http://sms.gnowledge.org:8000
+** We ran out of time to port the queries which Rajiv and Ganesh designed in December workshop. 
+* Installed busroutes.in django API for web frontend 
+** Code on https://github.com/yuvipanda/wtfimb
+** Project is on one machine (ip: 158.144.43.107) but not on public IP address.
+* Migrated database structure from Postgresql to busroutes.in JSON db schema
+** Used the django management dumpdata tool
+** Full JSON dump of data: http://sanjaybhangar.com/foo/buses300411.json
+* Wrote a python script to put the data into the busroutes database schema.
+** Python script: http://sanjaybhangar.com/foo/parse.py.txt
+** Database schema designs and notes on [[BEST-SMS-DBSchema]]
+** Issues with data structure, need to redesign schema and import data again
+** Need to get latest bus database from BEST Traffic Planning Department
+* Stabilised GSM modem on +919619573588 and found one has to specify the baudrate and timeout value in the rapidsms settings file for everything to work.
+** baudrate = 115220
+** timeout = 10
+** (other special parameters for modem?)
+
+= HBCSE, 14 May 2011 =
+
+* Currently have the RapidSMS web interface instance running in an ugly fashion on port 8000 of atlas -- we need to change that to run through apache under a sane user. 
+* Move busroutes.in django project to a public IP address on Gnowledge server. 
+* Design and test [[SMS-Queries]] and services, check page and add your suggestions!
+* Add methods to the busroutes API and methods in rapidsms to translate incoming queries into appropriate requests and then to frame responses to user. https://github.com/justjkk/wtfimb/tree/master/api
+* Gather lat-lon coordinates for bus stops throughout Mumbai to activate use of http://busroutes.in interface with OpenStreetMap integration.
+
+= HBCSE, 2 July 2011 =
+
+* Imported the revised and corrected version of the March 2011 BEST database [[BEST-SMS-DBSchema]] into django and rapidsms. 
+* Figure out best way to store point geometries 
+* Examine the lat-lon and landmark database shared by [http://mesn.org MESN] and how to join it to the BEST database as PostGIS with coordinates stored against stopnames. 
+* Fix recurring problem with modem where SMS inbox is filled up after 25 messages are received. [http://groups.google.com/group/rapidsms/browse_thread/thread/f804ecde6128f1ea?pli=1] and [http://groups.google.com/group/rapidsms/browse_thread/thread/7b41b5c4680884f6/55c0205d0fd4e608?#55c0205d0fd4e608]
+** Patch to PyGSM http://www.google.com/url?sa=D&q=http://github.com/nicpottier/pygsm/commit/e7b27c45f7b1844aa25a97d65ac99547ea04645b
+** Patch to RapidSMS backend http://www.google.com/url?sa=D&q=http://github.com/pivotaccess/rapidsms/commit/9d6dbf0e120b95f80df18137cc9d9a4323095099%23diff-5
+
+= CAMP, 16 July 2011 =
+
+* Re-imported the BEST database with additional tables for Holiday, Schedule, HardCodedRoutes, RouteTypes and linked with keys for RouteCode, StopCode, and AreaCode. 
+* Performed string match of StopNames in BEST StopMaster with StopNames in MESN database of lat-lon coordinates. Initial match of XXX stops, trying for more matches. 
+** Preliminary JOIN of lat-lon point geometries to BEST StopCode and polygon geometries of stops in an area to BEST AreaCode. Will store these geometries in two new tables, StopLocation and AreaLocation with primary key StopCode and AreaCode in PostGIS.
+** We will later try amd DUMP the StopNames joined to their lat-lon coordinates to OpenStreetMap with appropriate tags for bus stops. 
+* Work on "quick and dirty" SMS service using RapidSMS to query the JSON array in http://mesn.org/bestbus and return route and area to area SMS information. 
+** Using MESN database for now while integration of BEST and MESN database work proceeds. 
+** Still need to patch the modem as noted in workshop on 2 July 2011. 
+
+= CAMP, 23 July 2011 =
+
+* Ganesh focussed on re-importing the database from the csv files in http://code.camputer.org/bestSMS/files/head%3A/data/ with keys for routecode, areacode, and stopcode. We discussed adding new tables for stoplocation and arealocation (see 2. below) as well as transliterated lookup tables for stopnames and areanames in Marathi.
+
+* The work on importing the BEST Atlas into postgres was complicated due to inherited values within routecodes and copying these correctly into tables. This is long-term database work which will reward after a few more workshops.
+
+* Arindam continued work he started last week on matching and joining the database from Chetan/MESN with stopnames and their lat-lon coordinates and landmarks/areas/streets. The BEST StopMaster database has 2478 unique stopnames, while Chetan's database contained 2492 unique stopnames. Of Chetan's stopnames, 1488 had lat-lon values for up or down stops or both. Of these, Arindam has joined 1371 of 1488.
+
+* We judged the join SUCCESSFUL and CONGRATULATED Arindam for his work. We discussed how best to gather the remaining 1100-1200 points for unique stopnames/stopcodes, as well as how to store multiple lat-lon points for each of the 2-6 physical stops within a stopname/stopcode. We want a wiki-type solution with a page for each stop where users can enter lat-lon coordinates. We also want wiki-type pages for routes, and make these pages into live GeoRSS and GeoJSON feeds. We hope to coordinate with Chetan/MESN on strategies for completing the comprehensive spatial database of BEST stopcodes/stopnames.
+
+* We plan to finally integrate the databases with the joined lat-lon tables for stops in a new "StopLocation" table with "StopCode" as primary key and multiple lat-lons, landmarks and stops for StopCodes; for areas we will have a new "AreaLocation" table with "AreaCode" as primary key and all the lat-lons contained within an area as a polygon. Arindam said he would help Ganesh with completing the postgres db with postgis fields for bus stop points and area polygons.
+
+* Sanjay focussed on getting a "quick and dirty" SMS service running on RapidSMS, which is now at http://smsbest.org:81 He used Chetan's stopname database through parsing the json array in http://mesn.org/bbsp rather than the database under construction by Ganesh and Arindam. We decided to do basic state-less SMS queries of "stop" and "from"-"to" by matching stop and area names.
+
+* This worked well as you can see in the RapidSMS message tester http://smsbest.org:81/httptester/ where you send an SMS "from parel to dadar" and it returns possible stops in both areas, and entering the correct stopnames from "madkebuwachowkparel to khodadadcircle" returns all routes between these stops. Also if you send just the stopname i.e. "stop khodadadcircle" it will return all routes that serve that stop. We CONGRATULATED Sanjay on getting basic queries working by SMS!
+
+* But there remained problems with actually sending and receiving by SMS on our number 96195.24420 (which we noted the last five digits are "24" and "420", or 24 hours Chaar So Bees!). While the network and SIM seem to be fine, we could not receive SMS back. We received some ghost messages on one of our numbers after reconfiguring settings, but it didn't work. Everything seems fine with SMS in the message tester, but there is still some glitch between rapidsms and the modem.
+
+* Sanjay and I talked about how to fix this and we need JTD and/or Puneet to coordinate with Ganesh when he is in the lab, and with Sanjay remotely online so we can stabilise the modem-server communication, and patch and fix rapidsms to also address the inbox problem. We should coordinate this over the next week or two so we can resolve these issues for good. We have unlimited SMS up to 500 per day for less than Rs 400 per month on Vodafone which is good for beta testing.
+
+* Sanjay and Arindam spent some time going over the javascript code in Chetan's app on http://mesn.org/bbsp and http://mesn.org/bestbus and had much feedback to give. Chetan, we look forward to you sharing this code in the common repository, so our team can help you with further development, and integration with our database when it's ready. We also should setup an instance of Trac http://trac.edgewall.org/ for beta testing and bug reporting for the entire project.
+
+* Arindam and I also discussed doing an initial dump of stopnames joined to lat-lon coordinates (see 3. above) into OpenStreetMap by generating an .osm xml file and uploading it with the correct tags for bus stop http://wiki.openstreetmap.org/wiki/Tag:highway%3Dbus_stop#Stopping_Point We identified the OSM dev server for experimental work which we plan to use for this http://api06.dev.openstreetmap.org/
