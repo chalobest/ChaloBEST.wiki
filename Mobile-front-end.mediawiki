@@ -1,0 +1,121 @@
+This is a page to track changes to the Android app.
+
+Wireframes can be found here: sandbox.userinnov.com/chalobest
+
+
+== Priority list: ==
+# Fix route frequency display information per stop (currently incorrect).
+# Fix proximity checks for nearby routes (currently net is too wide after removing gis).
+# Display order of stop results as per guidelines. (displaying road (as applicable) and area as well in results).
+# Implement search in Bus Route and Bus Stop tabs, so one may search for a route or stop.
+# In Bus Stop tab, click on a stop to show all buses which visit that stop.
+# Create language file for all displayed text (outside of database); to help fascinate multi-language versions, and to make it easy to proof application text.
+
+
+== Issues ==
+
+''Accepted issues''
+* Fix route frequency display information per stop (currently incorrect).
+  The bus frequency time seems not correct. I get 1:10 and 1:29, that too during the day time.
+* Fix proximity checks for nearby routes (currently net is too wide after removing gis).
+
+''Open issues / bugs''
+* There are many duplicate entries for stops and routes which appear in search queries, why?
+* The app data is now 16.4 MB and the total is still 21.1 MB. If the sqlite was removed why is it still so big? ANS: Will provide a break down of each component of the installed app.
+* On launch, I do not see my nearby routes on the home tab. I only see it after I perform a query, it is listed below recent search results. Ideally, on launch I should be able to see nearby routes based on location so I don't have to search manually.
+
+
+== Change requests log ==
+
+=== Tabs ===
+''Desired changes''
+* Give a fixed width around the icons so that the tabs appear more or less square. This should be looking like this in all phones of all sizes so they should never stretch.
+* The distance between the tabs can vary a little, with 1 px between the area/stop/route tabs for smallest screens to what it is now for the bigger screens.
+* The 'My Route' tab should not be the same size as the icon tabs. Allow it a minimum width that shows my route fully, and a max width that gives it a good margin. Don't make it fill the top bar entirely.
+* Landscape mode formatting needs work. When I rotate to landscape, the tabs become oversized in proportion to the icons, try to reduce height. Anything below the Find Route button on home tab is not visible, even on my HTC G2/Vision with a decent sized screen. Also the height of list entries in the stop/route/area tabs could be reduced to eliminate whitespace (a little bit).
+* We should have consistent behaviour for selecting list entries on all tabs, and consistent behaviour for when back button is invoked on any tab. Within each tab, when you select a list entry it gives view of that item (stop, route or area), and hitting back button takes you back to the main list on the tab. Back should not let you move between tabs.
+
+''Comment on requested changes by devs''
+Suggest to leave in standard format. We will definitely will look at doing this as per design (http://sandbox.userinnov.com/chalobest/Axure_mobile_v04/index.html);  but right now this would be a lot of work and cannot justify it for what is being achieved.
+
+=== Search route ===
+''Discussion:''
+* Search starts automatically or after pressing search button: 
+   Automatic search: 
+   Yes, you remove unnecessary taps to get to search easier and free a tonne of screen real estate.
+   No, search takes time to complete which makes it troublesome if you made a mistake while selecting the right stop.
+* Need for alternative/local/other language names:
+   The list entries for stops/routes/areas should contain as much useful info as we can fit it, including official name, 
+   alternative and Marathi names, area and road for stops; to and from stops and areas, distance covered, and bus type (L, C, AS,   
+   etc.) for routes; official and Marathi names and major stops for areas
+
+  === Testers: ===
+  In which situations do you experience the need for alternative names? Or do you expect others will experience it? 
+  * Waiting for the bus: (Can't read devanagri/english) marathi/english bus numbers, marathi/english bus names. 
+  * Inquiring about the right exit: Alternative bus stop names/landmarks. Clarity if only 1 landmark is shown, if this yields no 
+  results you need all landmarks + alternative names.
+
+
+''Requests:''
+* autocomplete (as we discussed earlier) and the search icon can just apply to show the location on the map.
+* All search route activity should show under the tabs (as discussed earlier the overlay only applies to opening the nearby routes -  I think we should however show the tabs there as well)
+  When I perform a search and finally select the route from search results, it takes me out of the tabbed interface. I should 
+  remain inside it, either stay on the home tab and be taken to the route tab when I select a result, or go straight to route tab 
+  when search results are displayed. (stay on the 'My Route' tab)
+* The scroll when showing options/route should include the title part (eg 'search for...' + details). This is because you get more space to see the route itself. The scroll should thus apply to everything in the page except for the tabs.
+* Search results: please follow the format as in the wireframes. While not reporting bus timings this becomes: 
+** Statistics row:
+*** Distance (needs new icon)
+*** icon + Bus frequency at the time of search
+*** icon + Total walking distance. This is currently only the walking distance to the from-stop
+** Bus list:
+*** icon + bus number, bus final destination
+*** (next bus in the same format as 1st one, if there is any)
+* About the alternative names: this may get pretty long and confusing. I will rework the wireframes to see what is possible. I am in favor of a marathi/hindi/english language switch rather than giving every possible data. Alternative names should be added though, and marathi names in the english version (and enlish for marathi version) should be there to improve bus recognition probably.
+
+
+''Accepted changes''
+*Route details: please also include the wireframe format for a single bus. I would like to see the walking distance to the stop you are supposed to leave from as well. 
+** So you get:
+*** (walking icon) walk to stopname-  distance  410 m (as in wireframe)
+*** (Bus icon)  busnumber+ final destination, exit at stopname - distance xyz (I will create another icon for this), frequency icon + bus frequency
+** for transits: also walking distance if applicable.
+
+=== Nearby routes ===
+''Discussion''
+* Nearby stops/routes from all tabs:
+  The stop, route and area tabs should all show me nearby stops and routes at top, based on my current location. These tabs 
+  themselves are not useful if they are just big lists of items. Is there a way to list the nearest ten stops/routes/areas by 
+  distance in descending order?
+  * Check this page in the wireframes and please give feedback on that. It shows all stops from the current area. I feel that  
+  these tabs should offer an alternative way of searching, not a repeat of nearby departing buses from the 'my route' tab. 
+
+''Requests''
+* When opening the route, show the closest stop as closeby, the other closeby stops can be given just a color.
+
+''Accepted changes''
+* As discussed over the phone: do not restrict the nearby routes to the 10 first ones.
+
+=== Bus route list ===
+''priority''
+Implement search in Bus Route and Bus Stop tabs, so one may search for a route or stop.
+
+=== Stop list ===
+''priority''
+Implement search in Bus Route and Bus Stop tabs, so one may search for a route or stop.
+
+=== Area list ===
+''priority''
+Implement search in Bus Route and Bus Stop tabs, so one may search for a route or stop.
+
+=== Map view ===
+Map views remain mostly concealed so far, except when you press a button on a list item, and you are taken outside the tabbed interface. Map buttons should be on every stop/route/area list entry, and when tapped should stay within the current tab and show the osmdroid slippy map.
+* needs to be processed in update wireframes.
+
+=== File versioning ===
+* Please keep the file version also in the file name. I have a lot of chalobest.apk files now and I lost track which is which. This is very easy to avoid by adding version to the file name.
+
+== Wish list ==
+(would be nice to have but not of immediate importance):
+
+* showing the direction towards a bus stop - apart from its distance it would be cool if you can see which direction to follow. This should be possible for a lot of phones.
