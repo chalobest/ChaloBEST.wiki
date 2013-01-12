@@ -1,0 +1,59 @@
+= Why? =
+
+* SMS has become a new lingua franca for the Common Man in Indian Cities
+* The BEST is truly the best municipal bus system in India, the Pride of Mumbai!
+* Mobile teledensity exceeds that of smartphones or mobile internet
+* People who can afford smartphones may avoid the bus!
+* Information = Mobility
+* Crowdsourcing of data on stops, routes, and services can improve service and feedback
+* Local landmarks and place names can be linked to web pages for every single bus stop
+
+= How? =
+
+We work through non-proprietary, open technologies which can be run, studied, modified and distributed freely. Freedom is not "free of cost" -- labour and capital are needed -- but free as in "free speech", "mukt" not "muft". The BEST SMS is built on hardware, software and databases that are all free and open:
+
+=== 1. Open/Self-Assembled Hardware ===
+
+* Gnowledge Lab server (atlas at sms.gnowledge.org and labadmin at IP 158.144.43.107)
+* GSM modem with SIM card designed by SPARC Systems http://www.sparcsys.com/ (Puneet/JTD)
+
+=== 2. Free/Open-Source Software ===
+
+* RapidSMS mobile messaging framework http://rapidsms.org
+* Django Python-based web framework and toolkit http://www.djangoproject.com
+* busroutes.in API with our fixes and improvements http://busroutes.in
+
+=== 3. Public/Open Data ===
+
+* Atlas, Route, Stop and Area Master Database from BEST Traffic Planning Dept http://bestundertaking.com 
+* OpenStreetMap Mumbai http://openstreetmap.org
+* Lat-lon coordinates for stops, depots and exchanges in Mumbai from Mumbai Enviro-Social Network http://mesn.org
+
+
+= Some Useful Links =
+
+=== Indian Bus Navigation Sites ===
+* MESN BEST Bus Finder http://mesn.org/bestbus by Chetan Temkar
+* BEST Undertaking Bus Routes http://bestundertaking.com/busno_route.asp
+* Pune Bus Guide using OpenTripPlanner http://punebusguide.org/guide/ http://opentripplanner.org/
+* BusRoutes.in http://busroutes.in for Chennai
+* MetroCommute http://my.metrocommute.in for Chennai
+
+'''Older'''
+* IIT-B Mumbai Navigator http://www.cse.iitb.ac.in/navigator1/index.html
+* IIT-B Mumbai Navigator 2 with Maps http://www.cse.iitb.ac.in/navigator2/Main
+* Narasimha Datta's http://narasimhadatta.info/bmtc_query.html for Bangalore
+
+=== Software & Services ===
+* OpenTripPlanner http://opentripplanner.org/
+* OpenStreetMap Mumbai wiki page http://wiki.openstreetmap.org/wiki/Mumbai
+* Open Route Service http://www.openrouteservice.org/
+* OpenRouteService wiki page http://wiki.openstreetmap.org/wiki/OpenRouteService
+* Routing Apps and Tools for OSM http://wiki.openstreetmap.org/wiki/Routing/OnlineRouters
+
+== SMS Services for Bus Networks ==
+
+* Transport for London (TfL) http://www.tfl.gov.uk/tfl/livetravelnews/mobileservices/sms.asp
+* Chicago Transit Authority http://www.transitchicago.com/riding_cta/how_to_guides/bustrackerlookup.aspx
+* Singapore Public Transit http://www.publictransport.sg/publish/ptp/en/global/mobile_services/info.html
+* Sydney Buses http://www.sydneybuses.info/news/archived-news/real-time-bus-information-sms-service
