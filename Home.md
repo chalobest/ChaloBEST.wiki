@@ -43,7 +43,7 @@ application instance at [[http://sms.chalobest.in]]
 
 # Studio & Workshop Notes
 * [[Hacker Bhojan]] for the task-based developer roadmap towards a ChaloBEST public beta.
-* [[Freemap Studio 2012]] for docs on the ten-day hacker camp held with [[Topomancy | http://topomancy.com]] and [[Groundtruth Initiative | http://groundtruth.in]] at [[CAMP | http://camputer.org]] and [[Gnowledge Lab || http://gnowledge.org]] in Mumbai in February 2012.
+* [[Freemap Studio 2012]] for docs on the ten-day hacker camp held with [[Topomancy | http://topomancy.com]] and [[Groundtruth Initiative | http://groundtruth.in]] at [[CAMP | http://camputer.org]] and [[Gnowledge Lab | http://gnowledge.org]] in Mumbai in February 2012.
 * [[Workshops]] for documentations of hacker workshops held at CAMP and Gnowledge to start the project,
 earlier known as SMS-BEST, in January 2011.
 
