@@ -5,7 +5,7 @@ Since February 2012, we have been supported by the [[Indian Institute of Human S
 For an intro in less than ten minutes, see our [[prize-winning talk on YouTube | http://www.youtube.com/watch?v=lRosKYm5TZI]]. ChaloBEST has been made possible through the kind assistance of officials of [[BEST (Brihanmumbai Electric Supply & Transport Undertaking) | http://bestundertaking.com]].
 
 
-# Project Documentation
+# Current Documentation
 
 ## Data Processing
 * [[BEST Database]] for documentation of the database schemas, models, and post-processing.
@@ -34,7 +34,7 @@ application instance at [[http://sms.chalobest.in]]
 * [[User Studies]] for usability research and design concepts from [[UserINNOV | http://userinnov.com]].
 * [[Graphic Design]] for notes and ideas on overall graphic design and principles of ChaloBEST.
 
-# Project Proposals & Statements
+# Proposals & Statements
 * [[The Problem]]: Sustainable Mobility in Mumbai
 * [[The Solution]]: Free & Open Source Apps and Services, Crowdsourcing, and Public Media
 * [[Mobiles4Good]] for our entry to the [[Vodafone Mobiles4Good | http://mobilesforgood.mbillionth.in/]] competition due on 30 April 2011.
