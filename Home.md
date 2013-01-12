@@ -33,16 +33,13 @@ application instance at [[http://sms.chalobest.in]]
 * [[User Studies]] for usability research and design concepts from [[UserINNOV | http://userinnov.com]].
 * [[Graphic Design]] for notes and ideas on overall graphic design and principles of ChaloBEST.
 
-# Proposals & Statements
-* [[The Problem]]: Sustainable Mobility in Mumbai
-* [[The Solution]]: Free & Open Source Apps and Services, Crowdsourcing, and Public Media
-* [[Mobiles4Good]] for our entry to the [[Vodafone Mobiles4Good | http://mobilesforgood.mbillionth.in/]] competition due on 30 April 2011.
-* [[Sankranti Proposal]] for our original pitch which won first prize in the [[Sankranti
-Transform Urban India | http://transformurbanindia.com]] at the [[India Urban Conference | http://iuc2011.in]], November 2011.
-
-# Partnership Agreements
+# Proposals & Agreements
 * [[Memorandum of Understanding]] by the project partners in January 2012, and updated subsequently.
-* [[Implementation Plan]] for dates and milestones for our work together from February to July 2012 (old).
+* [[The Problem]]: Sustainable Mobility in Mumbai
+* [[The Solution]]: Free & Open Source SMS, Web, Android, Print Media
+* [[Mobiles4Good]] for our short-listed entry to the [[Vodafone Mobiles4Good | http://mobilesforgood.mbillionth.in/]] competition, April 2011.
+* [[Sankranti Proposal]] for our first prize-winning pitch in the [[Sankranti Transform Urban India | http://transformurbanindia.com]] at the [[India Urban Conference | http://iuc2011.in]], November 2011.
+
 
 # Studio & Workshop Notes
 * [[Hacker Bhojan]] for the task-based developer roadmap towards a ChaloBEST public beta.
