@@ -1,0 +1,122 @@
+= Mapping the Maximum City, 18-28 February 2012 =
+
+The '''Freemap Studio 2012''' will be held for ONE WEEK from 18 to 25 February at the '''[http://www.hbcse.tifr.res.in Homi Bhabha Centre for Science Education (HBCSE)]''' in Mankhurd and '''[http://camputer.org CAMP (Critical Arts and Media Practice)]''' in Khar. 
+
+We will conduct open-door workshops for do-it-yourself (DIY) aerial and transport mapping in Mumbai. We also provide training in web mapping and georeferencing scanned and hand-drawn maps using tools like '''[http://openstreetmap.org OpenStreetMap], [http://walking-papers.org Walking Papers]''' and '''[http://maps.nypl.org Map Warper]'''. 
+
+This experiment in hands-on studio-based learning will be led by members of [http://metastudio.org MetaStudio] and [http://gnowledge.org Gnowledge Lab], [http://camputer.org CAMP], [http://busroutes.in BusRoutes.In], [http://groundtruth.in Groundtruth Initiative], and [http://chalobest.in ChaloBEST].
+
+
+== SATURDAY 18 Feb @ HBCSE: Meeting & Planning ==
+'''11am to 7pm at Homi Bhabha Centre for Science Education'''
+
+* Led by '''Jude Terence D'Souza''', '''G. Nagarjuna''' and '''Shekhar Krishnan'''
+* General meeting to plan activities for coming week's Freemap Studio at HBCSE and CAMP
+* Unbox the ArduCopter 3DR, explore its [http://code.google.com/p/arducopter/ software and hardware interfaces], and develop a service to download and georeference aerial imagery from the balloons/kites and quadrocopter.
+* Discuss web development strategy for ChaloBEST with BusRoutes.In and plan mapping exercises
+
+    * 1100 Unbox the ArduCopter 3DR, Read manuals
+    * 1200 Explore its software and hardware interfaces
+    * 1300 Long Refueling
+    * 1330 Assembly. Keeping in mind details required for replicating locally
+    * 1600 Short refueling
+    * 1615 Plan and develop a service to download and georeference aerial imagery from the balloons/kites and quadrocopter.
+    * 1700 Assembly Continued
+    * 1900 close
+
+== SUNDAY 19 Feb @ BarCamp Mumbai ==
+
+* Day of Rest and Reflection
+* '''BarCamp Mumbai''' http://barcampmumbai.org/index.php/BCM8
+
+
+== MONDAY 20 Feb @ HBCSE: Freemap Server Setup and Quadrocopter Assembly ==
+'''11am to 7pm at Homi Bhabha Centre for Science Education, led by Jude Terence D'Souza, Schuyler Erle, Mikel Maron'''
+
+* Follow requirements for [http://funnel.hasgeek.com/cartonama-workshop/ Cartonama Workshop]
+* Install TileMill, OSM instance, other FOSS GEO tools on new Freemap server
+* India tileserver with an assortment of tiles in indic languages and different stylesheets
+* India openstreetmap extracts for different regions update daily from [http://download.geofabrik.de/ geofabrik]
+* Precompiled [http://gpsmid.sourceforge.net/ gpsmid] midlets for different regions
+* WMS service of rectified maps from http://www.lib.utexas.edu/maps/ams/india/
+* Process Mumbai Freemap unwarped shape and warped png exports into OpenLayers/Freemap instance
+* Hack on simple osm poi adding tool (yuvipanda)
+* '''Arducopter Setup'''
+   * 1100 Continue assembly
+   * 1200 Rig up chargers, including one for charging from vehicle
+   * 1300 Long Refueling
+   * 1330 Test onboard telemetery
+   * 1600 Short refueling
+   * 1615 Test flights tethered indoors
+
+
+== TUESDAY 21 Feb @ CAMP: Bandra Neighbourhood Mapping Party ==
+'''Meet from 2pm to 6pm at CAMP'''
+
+* Led by '''Mikel Maron''' and '''Arun Ganesh''' and '''CAMP'''
+* Mapping of Chuim Village, Danpada and the areas around Carter Road in Bandra West and Khar West. 
+* We will trace and tag all major features such as buildings, roads, coastlines and major infrastructure and institutions. 
+* Take GPS tracks and points and upload them to [http://openstreetmap.org OSM]
+* Print, draw by hand and scan maps with [http://walking-papers.org Walking Papers] and new version [http://fieldpapers.org/ Field Papers]
+* See [http://wiki.openstreetmap.org/wiki/Mapping_Weekend_Howto Mapping Party How-To] for instructions.
+
+
+== WEDNESDAY 22 Feb @ HBCSE: BEST Bus Stop Mapping Sprint and Quadrocopter Test Flight ==
+'''2pm to 5pm at Homi Bhabha Centre for Science Education'''
+
+* Led by '''ChaloBEST''' and '''BusRoutes.In''' teams and volunteers
+* Sprint to map all BEST bus stops in Greater Mumbai using ChaloBEST admin and volunteers who select routes and areas to complete. 
+* http://chalobest.in/areas
+* http://chalobest.in/routes
+* Discussion about generating BEST route and road lines and area polygons. 
+* OSM export of BEST bus network using OSMosis and following the OSM Public Transport Schema
+* ArduCopter test flights outdoor
+
+
+== THURSDAY 23 Feb @ CAMP: Public Transit Studio I ==
+'''2pm to 5pm at CAMP'''
+
+* Led by '''Yuvi Panda''' and '''Sanjay Bhangar'''. 
+* Finalise GTFS and OSM exports from ChaloBEST django admin database
+* Explore [http://busroutes.in BusRoutes.In] experience and current django admin
+* Test and provide feedback on Android and J2ME apps [[Mobile Dev]]
+
+
+== FRIDAY 24 Feb @ HBCSE: Public Transit Studio II ==
+'''2pm to 5pm at Homi Bhabha Centre for Science Education'''
+
+* Led by '''G. Nagarjuna''', '''Amit Dhakulkar''' and '''Jude Terence D'Souza'''
+
+* Install and Setup [https://github.com/openplans/OpenTripPlanner/wiki/ OpenTripPlanner] for Mumbai
+* Create graphs for stop networks using [https://github.com/openplans/OpenTripPlanner/wiki/GraphBuilder GraphBuilder] and [https://github.com/openplans/OpenTripPlanner/wiki/GraphStructure GraphStructure] to configure OTP
+* Test launch and imaging from the ArduCopter and uploading of tiled aerial imagery to '''Mumbai Freemap''' and '''OpenAerialMap''' community servers
+
+
+== SATURDAY 25 Feb @ CAMP: Final Workshop and Party ==
+'''2pm to 5pm at CAMP'''
+
+* Meet and sum up our work on aerial imaging and transport mapping.
+* Test flights and bus rides to test and report on our progress. 
+* Review and launch of ChaloBEST public beta GTFS feed and smartphone apps. 
+* Evening party and hacker bhojan/mehfil on CAMP rooftop
+
+
+= Freemap Studio Team = 
+
+* '''G. Nagarjuna''', HBCSE Gnowledge Lab http://gnowledge.org
+* '''Arun Ganesh''', BusRoutes.In http://busroutes.in
+* '''Yuvi Panda''', BusRoutes.In http://busroutes.in
+* '''Schuyler Erle''', Topomancy LLC
+* '''Mikel Maron''', GroundTruth Initiative http://groundtruth.in
+* '''Jude Terence D'Souza''', Sparc Systems http://sparcsys.com
+* '''Puneet Neb''', Sparc Systems http://sparcsys.com
+* '''Carolien Klep''', UserINNOV http://userinnov.com
+* '''Jamie Taleyarkhan''', MacGregor Tech http://mgtech.in
+* '''Sanjay Bhangar''', CAMP (Critical Arts & Media Practice) http://camputer.org
+* '''Johnson Chetty''', ChaloBEST http://chalobest.in
+* '''Shekhar Krishnan''', ChaloBEST http://chalobest.in
+* '''Ganesh Gajre''', Tata Institute of Social Sciences (TISS) http://tiss.edu
+* '''Ralph D'Souza'''
+* '''Ram Rao'''
+* '''Arindam Ghosh'''
+* '''Subhodip Biswas'''
