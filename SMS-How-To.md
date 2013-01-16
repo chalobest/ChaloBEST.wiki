@@ -1,30 +1,58 @@
 # Instructions
 
-* To know which routes to take between any bus stop or area, send the names separated by "to". Example:
-
-* किसी दो इलाके या बस स्टॉप के बीच जाने वाली बसों के नंबर एवं मार्ग जानने के लिए दोनों नाम अंग्रेजी में SMS करें, दोनों नामों के बीच में 'TO' डालें, उदाहरण के लिए:
-
-* दोन बसस्थानक किंवा क्षेत्रातील बसमार्गांबद्दलच्या  माहीतीसाठी त्या दोन स्थानकांच्या नावांमध्ये  'TO' लिहुन एस.एम.एस करा. उदाहरणार्थ:
-
-* કોઈ પણ એક સ્ટોપ કે સ્થળ થી બીજે જતા બસ માર્ગ જાણવા માટે બંને વચ્ચે 'TO' ઉમેરી ને SMS કરો. ઉદાહરણ:  
-
-* ஓரு பேருந்து நிறுத்தம் அல்லது பேட்டையிலிருந்து இன்னொரு  நிறுத்தம்/பேட்டைக்கு செல்லும் பேருந்து எண்/தடம் அறிய நிறுத்தம்/பேட்டை பெயர்களை  "to" என்று பிரித்துக்காட்டி எஸ் எம் எஸ் செய்யவும். உதாரணம்:
-
-* كسی بھی دو بس اسٹاپ یا محلہ كے درمیان جانے والی بسوں كی معلومات حاصل كرنے كے لیے، ایس۔ایم۔ایس كریں دونٰوں نام لفظ " "  كے ساتھ ۔ مثال
-
-* Voor alle bussen die tussen twee bepaalde stadsdelen of bushaltes rijden, sms de namen met "to" ertussenin. Bijvoorbeeld:
-
-* Für alle Busse zwischen zwei Gegenden oder Bushaltestellen senden Sie eine SMS mit "to" zwischen den jeweiligen Namen. Zum Beispiel:
-
-* Pour tous les bus entre deux quartiers ou arrêts de bus spécifiques, envoyez un SMS avec les noms avec "to" entre les deux. Par exemple:
-
-* 任意２つのバス停またはエリア間を結ぶバスの経路について知りたい場合は、それら２つのバス停またはエリアの名前を“to”で区切って入力しSMSで送信してください。例：
-
 <pre>
 ▸ colaba depot to worli
 ▸ malad w to bandra talkies
 ▸ vikhroli e to ghatkopar w
 </pre>
+
+
+## Contact Us
+
+
+* ChaloBEST SMS is in public beta, and your feedback is most welcome, click here to Contact Us.
+
+* चलोबेस्ट सुविधा क़ी अभी जांच एवं परिक्षण जारी है. इस सेवा पे आपके विचार एवं सुझाव हमें ज़रूर भेजें. हम से समपर्क करने के लिए इधर क्लिक करें  
+
+* चलोबेस्ट सेवा ही लोकांकरीता असल्याने त्याचे परिक्षण चालु आहे, तुमच्या अभिप्राय आणि सुचनेचे आम्ही स्वागत करतो. संपर्क साधण्यासाठी येथे क्लिक करा.
+
+* ચલોબેસ્ટ સેવા હજુ પ્રાયોગિક તબક્કા હેઠળ છે, તમારા પ્રતિસાદ તેમજ સૂચનો અમને જરૂર મોકલો. સંપર્ક કરવા અહીં ક્લિક કરો. 
+
+* `சலொபெஸ்ட் எஸ் எம் எஸ்' (கணிணி மென்பொருள் - பீட்டா  பதிவு) பொது (மக்கள்) பார்வையில் உள்ளது. உங்கள் கருத்துகளை வரவேற்கிறோம். எங்களுடன் தொடர்பு கொள்ள இங்கே `க்ளிக்' செய்யவும்
+
+* چلو بسٹ اس وقت پبلك بیٹا ھے، اور آپ كی رآے بہت اھم ھے۔ یہاں كلك كریں اور ہم سے بات كریں
+
+* ChaloBEST SMS is in openbare beta fase, en je feedback is erg welkom. Klik hier om contact met ons op te nemen.
+
+* ChaloBEST SMS ist eine öffentliche Beta-Version und Ihr Feedback ist sehr willkommen. Klicken Sie hier, um uns zu kontaktieren.
+
+* ChaloBEST SMS est en version bêta publique, et vos remarques sont les bienvenus. Cliquez ici pour nous contacter.
+
+* ChaloBEST SMSは公開ベータ版であり、あなたからのフィードバックをお待ちしております。ご連絡およびお問い合わせはこちらをクリックしてください。
+
+
+## Disclaimer
+
+
+* '''*''' Normal SMS charges applicable as per carrier rate and plan.
+
+* '''*''' सुविधा पे सामान्य SMS शुल्क लागू 
+
+* '''*''' या सुविधेसाठी  तुमच्या एस.एम.एस सेवेचा नियमीत शुल्क आकारले जातील.
+
+* '''*''' આ સુવિધા નો ઉપયોગ કરવા પર સામાન્ય SMS દર લાગુ થશે. 
+
+* '''*''' எஸ் எம் எஸ் கட்டணம், கைபேசி நிறுவனம்/திட்டம் விதிகளுக்குட்பட்டது
+
+* '''*''' آپ كے ایس۔ایم۔ایس فیس، آپ كے موبائل پلان كے ریٹ پر لگے گیں
+
+* '''*''' De kosten voor jouw SMS berichten zijn als per de overeenkomst met je mobiele aanbieder. De antwoorden van ChaloBEST SMS zijn gratis.
+
+* '''*''' Die Kosten für Ihre SMS-Nachrichten sind abhängig von Ihrem Mobilfunkanbieter. Die Antworten von ChaloBEST SMS sind kostenlos.
+
+* '''*''' Le coût de vos messages SMS selon le contrat avec votre opérateur de téléphonie mobile. Les réponses ChaloBEST SMS sont gratuits.
+
+* '''*''' ChaloBEST SMSは、あなたの携帯電話サービスプロバイダとの契約に基づく通常のSMS使用料金のみでご利用になれ
 
 This page is for translating the how-to for the ChaloBEST SMS service on +91.96195.24420, see the message log on http://sms.chalobest.in/messagelog. 
 
@@ -46,6 +74,8 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 ▸ borivali w
 ▸ bhandup e
 `
+* To know which routes to take between any bus stop or area, send the names separated by "to". Example:
+
 
 ## Contact Us
 ## Disclaimer
@@ -66,6 +96,7 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 ▸ borivali w
 ▸ bhandup e
 `
+* किसी दो इलाके या बस स्टॉप के बीच जाने वाली बसों के नंबर एवं मार्ग जानने के लिए दोनों नाम अंग्रेजी में SMS करें, दोनों नामों के बीच में 'TO' डालें, उदाहरण के लिए:
 
 
 ## Contact Us
@@ -87,6 +118,8 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 ▸ borivali w
 ▸ bhandup e
 `
+* दोन बसस्थानक किंवा क्षेत्रातील बसमार्गांबद्दलच्या  माहीतीसाठी त्या दोन स्थानकांच्या नावांमध्ये  'TO' लिहुन एस.एम.एस करा. उदाहरणार्थ:
+
 
 ## Contact Us
 ## Disclaimer
@@ -102,6 +135,14 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 ▸ AS-440
 
 * કોઈ પણ સ્ટોપ ના બસ માર્ગ તેમજ સમયપત્રક મેળવવા તેનું નામ SMS કરો, ઉદાહરણ: 
+`
+▸ mahim
+▸ borivali w
+▸ bhandup e
+`
+* કોઈ પણ એક સ્ટોપ કે સ્થળ થી બીજે જતા બસ માર્ગ જાણવા માટે બંને વચ્ચે 'TO' ઉમેરી ને SMS કરો. ઉદાહરણ:  
+
+
 
 ## Contact Us
 ## Disclaimer
@@ -122,6 +163,8 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 ▸ borivali w
 ▸ bhandup e
 `
+* ஓரு பேருந்து நிறுத்தம் அல்லது பேட்டையிலிருந்து இன்னொரு  நிறுத்தம்/பேட்டைக்கு செல்லும் பேருந்து எண்/தடம் அறிய நிறுத்தம்/பேட்டை பெயர்களை  "TO" என்று பிரித்துக்காட்டி எஸ் எம் எஸ் செய்யவும். உதாரணம்:
+
 
 
 ## Contact Us
@@ -144,6 +187,8 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 ▸ borivali w
 ▸ bhandup e
 `
+* كسی بھی دو بس اسٹاپ یا محلہ كے درمیان جانے والی بسوں كی معلومات حاصل كرنے كے لیے، ایس۔ایم۔ایس كریں دونٰوں نام لفظ " "  كے ساتھ ۔ مثال
+
 
 ## Contact Us
 ## Disclaimer
@@ -165,6 +210,8 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 ▸ borivali w
 ▸ bhandup e
 `
+* Voor alle bussen die tussen twee bepaalde stadsdelen of bushaltes rijden, sms de namen met "to" ertussenin. Bijvoorbeeld:
+
 
 
 ## Contact Us
@@ -187,6 +234,7 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 ▸ borivali w
 ▸ bhandup e
 `
+* Für alle Busse zwischen zwei Gegenden oder Bushaltestellen senden Sie eine SMS mit "to" zwischen den jeweiligen Namen. Zum Beispiel:
 
 
 ## Contact Us
@@ -209,6 +257,9 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 ▸ borivali w
 ▸ bhandup e
 `
+* Pour tous les bus entre deux quartiers ou arrêts de bus spécifiques, envoyez un SMS avec les noms avec "to" entre les deux. Par example:
+
+
 
 ## Contact Us
 ## Disclaimer
@@ -231,6 +282,8 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 ▸ borivali w
 ▸ bhandup e
 `
+* 任意２つのバス停またはエリア間を結ぶバスの経路について知りたい場合は、それら２つのバス停またはエリアの名前を“to”で区切って入力しSMSで送信してください。例：
+
 
 
 ## Contact Us
