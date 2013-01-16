@@ -1,18 +1,51 @@
+# Instructions
+
+* To know which routes to take between any bus stop or area, send the names separated by "to". Example:
+
+* किसी दो इलाके या बस स्टॉप के बीच जाने वाली बसों के नंबर एवं मार्ग जानने के लिए दोनों नाम अंग्रेजी में SMS करें, दोनों नामों के बीच में 'TO' डालें, उदाहरण के लिए:
+
+* दोन बसस्थानक किंवा क्षेत्रातील बसमार्गांबद्दलच्या  माहीतीसाठी त्या दोन स्थानकांच्या नावांमध्ये  'TO' लिहुन एस.एम.एस करा. उदाहरणार्थ:
+
+* કોઈ પણ એક સ્ટોપ કે સ્થળ થી બીજે જતા બસ માર્ગ જાણવા માટે બંને વચ્ચે 'TO' ઉમેરી ને SMS કરો. ઉદાહરણ:  
+
+* ஓரு பேருந்து நிறுத்தம் அல்லது பேட்டையிலிருந்து இன்னொரு  நிறுத்தம்/பேட்டைக்கு செல்லும் பேருந்து எண்/தடம் அறிய நிறுத்தம்/பேட்டை பெயர்களை  "to" என்று பிரித்துக்காட்டி எஸ் எம் எஸ் செய்யவும். உதாரணம்:
+
+* كسی بھی دو بس اسٹاپ یا محلہ كے درمیان جانے والی بسوں كی معلومات حاصل كرنے كے لیے، ایس۔ایم۔ایس كریں دونٰوں نام لفظ " "  كے ساتھ ۔ مثال
+
+* Voor alle bussen die tussen twee bepaalde stadsdelen of bushaltes rijden, sms de namen met "to" ertussenin. Bijvoorbeeld:
+
+* Für alle Busse zwischen zwei Gegenden oder Bushaltestellen senden Sie eine SMS mit "to" zwischen den jeweiligen Namen. Zum Beispiel:
+
+* Pour tous les bus entre deux quartiers ou arrêts de bus spécifiques, envoyez un SMS avec les noms avec "to" entre les deux. Par exemple:
+
+* 任意２つのバス停またはエリア間を結ぶバスの経路について知りたい場合は、それら２つのバス停またはエリアの名前を“to”で区切って入力しSMSで送信してください。例：
+
+<pre>
+▸ colaba depot to worli
+▸ malad w to bandra talkies
+▸ vikhroli e to ghatkopar w
+</pre>
+
 This page is for translating the how-to for the ChaloBEST SMS service on +91.96195.24420, see the message log on http://sms.chalobest.in/messagelog. 
 
-Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, Chitra Venkataramani, Shekhar Krishnan, Carolien Klep, Manan Ahmed. 
+Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, Chitra Venkataramani, Shekhar Krishnan, Carolien Klep, and Manan Ahmed. 
 
 # English
 ## How-To
 * With ChaloBEST, you can send queries and receive information about bus stops, bus numbers and routing on BEST. Send SMS to '''96195.24420'''.
 * To know the route and frequency of any bus, send the bus number and letter. Example:
-`
+
 ▸ 21
 ▸ 92L
 ▸ C-52
 ▸ AS-440
-`
 
+* To know the routes and frequencies at any bus stop, send the name. Example:
+`
+▸ mahim
+▸ borivali w
+▸ bhandup e
+`
 
 ## Contact Us
 ## Disclaimer
@@ -21,12 +54,19 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 ## How-To
 * चलोबेस्ट से आप बस के क्रमांक, स्टॉप एवं बस मार्गों क़ी जानकारी पा सकते है. इस सेवा का उपयोग करने के लिए '''९६१९५.२४४२०''' पर SMS भेजें 
 * किसी भी स्टॉप के बस मार्ग और जानने के क़ी वह कितने समय में आती है, उस बस का क्रमांक (अंग्रेजी अक्षर सहित) SMS करें, उदाहरण के लिए: 
-`
+
 ▸ 21
 ▸ 92L
 ▸ C-52
 ▸ AS-440
+
+* किसी भी स्टॉप के बस मार्ग एवं उनके समय काल जानने के लिए उस स्टॉप का नाम अंग्रेजी में SMS करें, उदाहरण के लिए:
 `
+▸ mahim
+▸ borivali w
+▸ bhandup e
+`
+
 
 ## Contact Us
 ## Disclaimer
@@ -35,13 +75,18 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 ## How-To
 * चलोबेस्ट या सेवेद्वारे  तुम्ही बेस्ट बसेस, बसस्थानक, बसमार्ग यांची माहीती  एस.एम.एस च्या माध्यमातुन मिळवू शकता. त्यासाठी '''९६१९५.२४४२०''' या मोबाईल क्रंमाकावर  एस.एम.एस पाठवा.
 * कोणत्याही बेस्ट बसच्या बसमार्गाची व वारंवारतेची  माहिती मिळवण्यासाठी, बसचा पूर्ण क्रमांक एस.एम.एस करा. उदाहरणार्थ:
-`
+
 ▸ 21
 ▸ 92L
 ▸ C-52
 ▸ AS-440
-`
 
+* कोणत्याही बसस्थानकावरील बसमार्ग व त्या स्थानकावरुन सुटणार् या दोन बसमधिल वेळेच अंतर यांच्या माहीतीसाठी, स्थानकाचे नाव  एस.एम.एस करा. उदाहरणार्थ:
+`
+▸ mahim
+▸ borivali w
+▸ bhandup e
+`
 
 ## Contact Us
 ## Disclaimer
@@ -50,12 +95,14 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 ## How-To
 * ચલોબેસ્ટ દ્વારા તમે '''96195.24420''' પર SMS કરીને બસ સ્ટોપ, નંબર, માર્ગ તેમજ સમયપત્રક ની માહિતી મેળવી શકો છો. 
 * કોઈ પણ બસ નું માર્ગ તેમજ સમયપત્રક મેળવવા ક્રમાંક SMS કરો, ઉદાહરણ:  
-`
+
 ▸ 21
 ▸ 92L
 ▸ C-52
 ▸ AS-440
-`
+
+* કોઈ પણ સ્ટોપ ના બસ માર્ગ તેમજ સમયપત્રક મેળવવા તેનું નામ SMS કરો, ઉદાહરણ: 
+
 ## Contact Us
 ## Disclaimer
 
@@ -63,12 +110,19 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 ## How-To
 * `சலொபெஸ்ட்' உபயொகித்து,  நீங்கள் பெஸ்ட் பேருந்து நிறுத்தம், பேருந்து எண், தடம் பற்றிய தகவல்களை பெறலாம், '''96195.24420''' க்கு எஸ் எம் எஸ் செய்யவும்.
 * ஒரு பேருந்தின் தடம், நேரம் அறிய, பேருந்து எண், எழுத்து விவரங்களை எஸ் எம் எஸ் செய்யவும். உதாரணம்: 
-`
+
 ▸ 21
 ▸ 92L
 ▸ C-52
 ▸ AS-440
+
+* ஒரு பேருந்து நிறுத்தத்தில் வரும் பேருந்துகளின் தடம், நேரம்,  அறிய, பேருந்து நிறுத்தத்தின் பெயரை எஸ் எம் எஸ் செய்யவும். உதாரணம்:  
 `
+▸ mahim
+▸ borivali w
+▸ bhandup e
+`
+
 
 ## Contact Us
 ## Disclaimer
@@ -78,11 +132,17 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 ## How-To
 * چلو بسٹ كے ساتھ، آپ بس اسٹاپ، بس نمبر اور رستوں كے بارے میں معلومات حاصل كر سكتے ھیں۔ دیں  ایس۔ایم۔ایس ٩٦١٩٥ ۔٢٤٤٢٠ كو
 * كسی بھی بس كا رستہ یا آنے كا وقت معلوم كرنے كے لیے، بس كا نمبر اور حرف  ایس۔ایم۔ایس كریں۔ مثال
-`
+
 ▸ 21
 ▸ 92L
 ▸ C-52
 ▸ AS-440
+
+* كسی بھی اسٹاپ پر، آنے والی  بسوں كا رستہ یا آنے كا وقت معلوم كرنے كے لیے، اسٹاپ  كا نام  ایس۔ایم۔ایس كریں۔ مثال`
+`
+▸ mahim
+▸ borivali w
+▸ bhandup e
 `
 
 ## Contact Us
@@ -93,11 +153,17 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 
 * Met ChaloBEST kun je informatie krijgen over bushaltes, bussen en routes. Stuur je SMS aan '''96195.24420'''. 
 * Voor de route en frequentie van een bus, sms bus nummer inclusief letters. Bijvoorbeeld:
-`
+
 ▸ 21
 ▸ 92L
 ▸ C-52
 ▸ AS-440
+
+* Voor alle bussen en hun frequentie per bushalte, sms de naam van de bushalte (meestal de naam van de buurt). Bijvoorbeeld:
+`
+▸ mahim
+▸ borivali w
+▸ bhandup e
 `
 
 
@@ -109,11 +175,17 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 ## How-To
 * Mit ChaloBEST können Sie Informationen über Haltestellen, Busnummern und Routen erhalten. Schicken Sie eine SMS an '''96195.24420'''. 
 * Für die Strecke und die Frequenz eines Busses senden Sie eine SMS mit der Busnummer einschließlich Buchstabe. Zum Beispiel:
-`
+
 ▸ 21
 ▸ 92L
 ▸ C-52
 ▸ AS-440
+
+* Für alle Busse und ihre Frequenz senden Sie eine SMS mit dem Namen der Bushaltestelle (in der Regel der Name der Nachbarschaft). Zum Beispiel:
+`
+▸ mahim
+▸ borivali w
+▸ bhandup e
 `
 
 
@@ -124,14 +196,19 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 ## How-To
 
 * Avec ChaloBEST vous pouvez obtenir des informations sur les arrêts de bus, les bus et les routes. Envoyez vos SMS à 9619524420. 
-* La voie et la fréquence d'un certain nombre de bus, envoyer un SMS avec le numéro de bus y compris les lettres. Par exemple:
-`
+* La voie et la fréquence d'un certain nombre de bus, envoyer un SMS avec le numéro de bus y compris les lettres. Par example:
+
 ▸ 21
 ▸ 92L
 ▸ C-52
 ▸ AS-440
-`
 
+* Pour tous les bus et leur fréquence, envoyez un SMS avec le nom de l'arrêt de bus (généralement le nom du quartier). Par example:
+`
+▸ mahim
+▸ borivali w
+▸ bhandup e
+`
 
 ## Contact Us
 ## Disclaimer
@@ -142,11 +219,17 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 
 * ChaloBESTは、あなたにバス停やバスナンバー、経路についての情報を提供します。96195.24420にSMSを送信してください。（ムンバイ市内のみ利用可能）
 * 任意のバスのルートや運行状況を知りたい場合は、バスナンバー（文字を含む場合も有）をSMSで送信してください。例：
-`
+
 ▸ 21
 ▸ 92L
 ▸ C-52
 ▸ AS-440
+
+* 任意のバス停におけるバスの経路や運行状況を知りたい場合は、バス停の名前（通常、地域 と同じ）をSMSで送信してください。例：
+`
+▸ mahim
+▸ borivali w
+▸ bhandup e
 `
 
 
