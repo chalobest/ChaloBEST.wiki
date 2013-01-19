@@ -119,7 +119,7 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 * ChaloBEST SMS is in public beta, and your feedback is most welcome, click here to Contact Us.
 
 ## Disclaimer
-* '''*''' Normal SMS charges applicable as per carrier rate and plan.
+* Normal SMS charges applicable as per carrier rate and plan.
 
 # Hindi
 ## How-To
