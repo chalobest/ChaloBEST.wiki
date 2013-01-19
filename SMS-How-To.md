@@ -2,16 +2,16 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 
 # ChaloBEST SMS How-To
 
-* With ChaloBEST, you can send queries and receive information about bus stops, bus numbers and routing on BEST. Send SMS to '''96195.24420'''.
-* चलोबेस्ट से आप बस के क्रमांक, स्टॉप एवं बस मार्गों क़ी जानकारी पा सकते है. इस सेवा का उपयोग करने के लिए '''९६१९५.२४४२०''' पर SMS भेजें.
-* चलोबेस्ट या सेवेद्वारे  तुम्ही बेस्ट बसेस, बसस्थानक, बसमार्ग यांची माहीती  एस.एम.एस च्या माध्यमातुन मिळवू शकता. त्यासाठी '''९६१९५.२४४२०''' या मोबाईल क्रंमाकावर  एस.एम.एस पाठवा.
-* ચલોબેસ્ટ દ્વારા તમે '''96195.24420''' પર SMS કરીને બસ સ્ટોપ, નંબર, માર્ગ તેમજ સમયપત્રક ની માહિતી મેળવી શકો છો. 
-* `சலொபெஸ்ட்' உபயொகித்து,  நீங்கள் பெஸ்ட் பேருந்து நிறுத்தம், பேருந்து எண், தடம் பற்றிய தகவல்களை பெறலாம், '''96195.24420''' க்கு எஸ் எம் எஸ் செய்யவும்.
+* With ChaloBEST, you can send queries and receive information about bus stops, bus numbers and routing on BEST. Send SMS to **96195.24420**.
+* चलोबेस्ट से आप बस के क्रमांक, स्टॉप एवं बस मार्गों क़ी जानकारी पा सकते है. इस सेवा का उपयोग करने के लिए **96195.24420** पर SMS भेजें.
+* चलोबेस्ट या सेवेद्वारे  तुम्ही बेस्ट बसेस, बसस्थानक, बसमार्ग यांची माहीती  एस.एम.एस च्या माध्यमातुन मिळवू शकता. त्यासाठी **96195.24420** या मोबाईल क्रंमाकावर  एस.एम.एस पाठवा.
+* ચલોબેસ્ટ દ્વારા તમે **96195.24420** પર SMS કરીને બસ સ્ટોપ, નંબર, માર્ગ તેમજ સમયપત્રક ની માહિતી મેળવી શકો છો. 
+* `சலொபெஸ்ட்' உபயொகித்து,  நீங்கள் பெஸ்ட் பேருந்து நிறுத்தம், பேருந்து எண், தடம் பற்றிய தகவல்களை பெறலாம், **96195.24420** க்கு எஸ் எம் எஸ் செய்யவும்.
 * چلو بسٹ كے ساتھ، آپ بس اسٹاپ، بس نمبر اور رستوں كے بارے میں معلومات حاصل كر سكتے ھیں۔ دیں  ایس۔ایم۔ایس ٩٦١٩٥ ۔٢٤٤٢٠ كو
-* Met ChaloBEST kun je informatie krijgen over bushaltes, bussen en routes. Stuur je SMS aan '''96195.24420'''. 
-* Mit ChaloBEST können Sie Informationen über Haltestellen, Busnummern und Routen erhalten. Schicken Sie eine SMS an '''96195.24420'''. 
-* Avec ChaloBEST vous pouvez obtenir des informations sur les arrêts de bus, les bus et les routes. Envoyez vos SMS à 9619524420. 
-* ChaloBESTは、あなたにバス停やバスナンバー、経路についての情報を提供します。96195.24420にSMSを送信してください。
+* Met ChaloBEST kun je informatie krijgen over bushaltes, bussen en routes. Stuur je SMS aan **96195.24420**. 
+* Mit ChaloBEST können Sie Informationen über Haltestellen, Busnummern und Routen erhalten. Schicken Sie eine SMS an **96195.24420**. 
+* Avec ChaloBEST vous pouvez obtenir des informations sur les arrêts de bus, les bus et les routes. Envoyez vos SMS à **96195.24420**. 
+* ChaloBESTは、あなたにバス停やバスナンバー、経路についての情報を提供します。 **96195.24420** にSMSを送信してください。
 
 # Instructions
 
@@ -42,7 +42,7 @@ Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, C
 * Voor alle bussen en hun frequentie per bushalte, sms de naam van de bushalte (meestal de naam van de buurt). Bijvoorbeeld:
 * Für alle Busse und ihre Frequenz senden Sie eine SMS mit dem Namen der Bushaltestelle (in der Regel der Name der Nachbarschaft). Zum Beispiel:
 * Pour tous les bus et leur fréquence, envoyez un SMS avec le nom de l'arrêt de bus (généralement le nom du quartier). Par exemple:
-* 任意のバス停におけるバスの経路や運行状況を知りたい場合は、バス停の名前（通常、地域 と同じ）をSMSで送信してください。例：
+* 任意のバス停におけるバスの経路や運行状況を知りたい場合は、バス停の名前（通常、地域 と同じ）を SMS で送信してください。例：
 
 <pre>
 ▸ mahim
