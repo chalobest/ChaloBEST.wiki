@@ -1,6 +1,6 @@
 Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, Chitra Venkataramani, Shekhar Krishnan, Carolien Klep, and Manan Ahmed. 
 
-# ChaloBEST SMS How-To
+# ChaloBEST SMS
 
 * With ChaloBEST, you can send queries and receive information about bus stops, bus numbers and routing on BEST. Send SMS to **96195.24420**.
 * चलोबेस्ट से आप बस के क्रमांक, स्टॉप एवं बस मार्गों क़ी जानकारी पा सकते है. इस सेवा का उपयोग करने के लिए **96195.24420** पर SMS भेजें.
