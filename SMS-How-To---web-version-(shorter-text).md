@@ -28,6 +28,7 @@ Languages:
 * Routes between bus stops / areas
 
 ### Instruction
+* Send the names separated by "to".
 
 ### Examples
 * For example: "churchgate to mahim" (or "malad w to bandra talkies", "vikhroli e to ghatkopar w", etc.)
@@ -36,11 +37,18 @@ Languages:
 
 ## Instruction Find route
 ### Title
-* Routes between bus stops / areas
+* All busses + frequencies per stop
 
 ### Instruction
+* Send the stop name.
 
 ### Examples
-* For example: "churchgate to mahim" (or "malad w to bandra talkies", "vikhroli e to ghatkopar w", etc.)
+* Example: "mahim" (or "borivali w", "bhandup", etc.)
 
 
+---
+
+
+
+---
+---
