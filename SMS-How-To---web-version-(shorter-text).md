@@ -14,6 +14,7 @@ Languages:
 
 ## Disclaimer
 * ChaloBEST SMS is in public beta, and your feedback is most welcome, *click here to contact*.
+
 ---
 
 # Instruction block
