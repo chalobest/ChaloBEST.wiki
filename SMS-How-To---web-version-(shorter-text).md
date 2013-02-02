@@ -2,11 +2,11 @@ Please note that this is a revised set of instructions based on shorter/sharper 
 
 Languages: 
 * English (not yet finalised)
-* Hindi (not yet worked on)
-* Marathi (not yet worked on)
-* Gujarati (not yet worked on)
-* Tamil (not yet worked on)
-* Urdu (not yet worked on)
+* Hindi (not yet reworded)
+* Marathi (not yet reworded)
+* Gujarati (not yet reworded)
+* Tamil (not yet reworded)
+* Urdu (not yet reworded)
 * German (work in progress)
 * French (work in progress)
 * Dutch (work in progress)
