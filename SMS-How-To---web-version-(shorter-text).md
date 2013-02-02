@@ -23,7 +23,7 @@ Languages:
 
 ---
 
-## Instruction Find route
+## INSTRUCTION - FIND ROUTE
 ### Title
 * Routes between bus stops / areas
 
@@ -35,7 +35,7 @@ Languages:
 
 ---
 
-## Instruction Find route
+## INSTRUCTION - BUSES & FREQUENCIES PER STOP
 ### Title
 * All busses + frequencies per stop
 
