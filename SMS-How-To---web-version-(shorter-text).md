@@ -7,11 +7,11 @@ Languages:
 * Gujarati (not yet reworded)
 * Tamil (not yet reworded)
 * Urdu (not yet reworded)
-* German (work in progress)
-* French (work in progress)
+* German (not yet reworded)
+* French (not yet reworded)
 * Dutch (work in progress)
-* Japanese (work in progress)
-* Spanish (work in progress)
+* Japanese (not yet reworded)
+* Spanish (not yet reworded)
 
 ---
 # INTRODUCTION BLOCK
@@ -30,12 +30,15 @@ Languages:
 
 ## Title
 * SMS service
+* SMS service
 
 ## Contents
 * Receive information by SMS about bus stops, bus numbers and routing on BEST.
+* Ontvang informatie per SMS over bushaltes, bussen en busroutes van BEST (Mumbai).
 
 ## Disclaimer
 * *ChaloBEST SMS is in public beta, and your feedback is most welcome, >click here to contact<.
+* *ChaloBEST SMS is in openbare beta, en je feedback is erg welkom, >neem hier contact op<.
 
 ---
 ---
@@ -49,12 +52,15 @@ Languages:
 ## INSTRUCTION - FIND ROUTE
 ### Title
 * Routes between bus stops / areas
+* Routes tussen bushaltes / wijken
 
 ### Instruction
 * Send the names separated by "to".
+* Verstuur de namen met "to" ertussen.
 
 ### Examples
 * For example: "churchgate to mahim" (or "malad w to bandra talkies", "vikhroli e to ghatkopar w", etc.)
+* Bijvoorbeeld: "churchgate to mahim" (of "malad w to bandra talkies", "vikhroli e to ghatkopar w", etc.)
 
 ---
 
