@@ -1,4 +1,5 @@
 Translations by Ganesh Gajre, Kabir Kukreti, Arvind Lodaya, S. Chandrashekhar, Chitra Venkataramani, Shekhar Krishnan, Carolien Klep, and Manan Ahmed. 
+(experiment with shorter instructional text can be worked on [here](https://github.com/chalobest/ChaloBEST/wiki/SMS-How-To---web-version-%28shorter-text%29))
 
 # ChaloBEST SMS
 
