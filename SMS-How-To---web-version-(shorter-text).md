@@ -1,6 +1,6 @@
 Languages: 
 * English
-
+---
 # Introduction block
 ## Language
 * English
@@ -13,7 +13,7 @@ Title
 
 ## Disclaimer
 * ChaloBEST SMS is in public beta, and your feedback is most welcome, *click here to contact*.
-
+---
 # Instruction block
 * SMS to 96195.24420 
 
