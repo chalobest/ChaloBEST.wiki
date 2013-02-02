@@ -16,9 +16,23 @@ Languages:
 * ChaloBEST SMS is in public beta, and your feedback is most welcome, *click here to contact*.
 
 ---
+---
 
 # Instruction block
 * SMS to 96195.24420 
+
+---
+
+## Instruction Find route
+### Title
+* Routes between bus stops / areas
+
+### Instruction
+
+### Examples
+* For example: "churchgate to mahim" (or "malad w to bandra talkies", "vikhroli e to ghatkopar w", etc.)
+
+---
 
 ## Instruction Find route
 ### Title
