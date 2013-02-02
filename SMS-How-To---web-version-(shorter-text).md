@@ -7,11 +7,11 @@ Languages:
 * Gujarati (not yet worked on)
 * Tamil (not yet worked on)
 * Urdu (not yet worked on)
-* German
-* French
-* Dutch
-* Japanese
-* Spanish
+* German (work in progress)
+* French (work in progress)
+* Dutch (work in progress)
+* Japanese (work in progress)
+* Spanish (work in progress)
 
 ---
 # INTRODUCTION BLOCK
