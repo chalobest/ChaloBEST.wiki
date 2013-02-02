@@ -46,6 +46,7 @@ Languages:
 # Instruction block
 * SMS to 96195.24420 (*)
 * ९६१९५२४४२० (*)
+* SMS aan 96195.24420 (*)
 
 ---
 
@@ -67,12 +68,15 @@ Languages:
 ## INSTRUCTION - BUSES & FREQUENCIES PER STOP
 ### Title
 * All busses + frequencies per stop
+* Alle busen + frequenties per stop
 
 ### Instruction
 * Send the stop name.
+* Verstuur de halte naam. (Vaak de buurtnaam of een oriëntatiepunt)
 
 ### Examples
 * Example: "mahim" (or "borivali w", "bhandup", etc.)
+* Bijvoorbeeld: "mahim" (of "borivali w", "bhandup", etc.)
 
 
 ---
@@ -80,13 +84,15 @@ Languages:
 ## INSTRUCTION - BUS & ROUTE FREQUENCY
 ### Title
 * Bus route & frequency
+* Busroute & frequentie
 
 ### Instruction
 * Send the bus number (plus letters if it has any).
+* Verstuur het busnummer (plus eventuele letters).
 
 ### Examples
 * Example: "21" (Other bus types: "92L","C-52","AS-440")
-
+* Bijvoorbeeld: "21" (Andere bustypen: "92L","C-52","AS-440")
 
 ---
 ---
