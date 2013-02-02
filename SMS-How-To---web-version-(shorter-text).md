@@ -1,7 +1,7 @@
 Please note that this is a revised set of instructions based on shorter/sharper instruction text for more web usability (and potentially useful for stickers too). This is an experiment since Indian languages may not be able to accommodate such brevity.
 
 Languages: 
-* English (not yet finalised)
+* English **(not yet finalised)**
 * Hindi (not yet reworded)
 * Marathi (not yet reworded)
 * Gujarati (not yet reworded)
@@ -9,7 +9,7 @@ Languages:
 * Urdu (not yet reworded)
 * German (not yet reworded)
 * French (not yet reworded)
-* Dutch (work in progress)
+* Dutch (WIP)
 * Japanese (not yet reworded)
 * Spanish (not yet reworded)
 
