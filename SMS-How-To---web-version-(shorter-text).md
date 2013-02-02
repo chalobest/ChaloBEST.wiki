@@ -1,10 +1,32 @@
+Please note that this is a revised set of instructions based on shorter/sharper instruction text for more web usability (and potentially useful for stickers too). This is an experiment since Indian languages may not be able to accommodate such brevity.
+
 Languages: 
-* English
+* English (not yet finalised)
+* Hindi (not yet worked on)
+* Marathi (not yet worked on)
+* Gujarati (not yet worked on)
+* Tamil (not yet worked on)
+* Urdu (not yet worked on)
+* German
+* French
+* Dutch
+* Japanese
+* Spanish
 
 ---
 # INTRODUCTION BLOCK
 ## Language
 * English
+* हिन्दी
+* मराठी
+* ગુજરાતી
+* தமிழ்
+* اُردُو
+* Deutsch
+* Français
+* Nederlands
+* 日本国
+* Español
 
 ## Title
 * SMS service
