@@ -34,7 +34,7 @@ Languages:
 
 ## Contents
 * Receive information by SMS about bus stops, bus numbers and routing on BEST.
-* Ontvang informatie per SMS over bushaltes, bussen en busroutes van BEST (Mumbai).
+* Ontvang informatie per SMS over bushaltes, bussen en busroutes van de BEST (Mumbai).
 
 ## Disclaimer
 * *ChaloBEST SMS is in public beta, and your feedback is most welcome, >click here to contact<.
