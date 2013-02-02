@@ -35,7 +35,7 @@ Languages:
 * Receive information by SMS about bus stops, bus numbers and routing on BEST.
 
 ## Disclaimer
-* *ChaloBEST SMS is in public beta, and your feedback is most welcome, *click here to contact*.
+* *ChaloBEST SMS is in public beta, and your feedback is most welcome, >click here to contact<.
 
 ---
 ---
