@@ -1,14 +1,14 @@
 Languages: 
 * English
 
-#Introduction block
-##Language
+# Introduction block
+## Language
 * English
-##Title
+## Title
 * SMS service
-##Contents
+## Contents
 * Receive information by SMS about bus stops, bus numbers and routing on BEST.
-##Disclaimer
+## Disclaimer
 ChaloBEST SMS is in public beta, and your feedback is most welcome, *click here to contact*.
 
 #Instruction block
