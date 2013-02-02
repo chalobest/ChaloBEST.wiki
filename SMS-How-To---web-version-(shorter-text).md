@@ -2,7 +2,7 @@ Languages:
 * English
 
 ---
-# Introduction block
+# INTRODUCTION BLOCK
 ## Language
 * English
 
@@ -48,6 +48,19 @@ Languages:
 
 ---
 
+## INSTRUCTION - BUS & ROUTE FREQUENCY
+### Title
+* Bus route & frequency
+
+Send the bus number (plus letters if it has any).
+Example: "21"
+(Other bus types: "92L","C-52","AS-440")
+
+### Instruction
+* Send the route (bus) name.
+
+### Examples
+* Example: "21" (Other bus types: "92L","C-52","AS-440")
 
 
 ---
