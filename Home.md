@@ -1,17 +1,19 @@
-[[ChaloBEST | http://chalobest.in]] began in January 2011 as a studio-based learning experiment at [[Homi Bhabha Centre for Science Education (HBCSE) | http://www.hbcse.tifr.res.in]] to make Mumbai's transportion data available over the web, SMS, smartphones, and print media using free and open source software, public databases, and community crowd-sourcing. 
+[[ChaloBEST | http://chalobest.in]] began in January 2011 as a studio-based learning experiment at [[Homi Bhabha Centre for Science Education (HBCSE) | http://www.hbcse.tifr.res.in]] to make transportation data publicly available over the web, SMS, smartphones, and print media using free and open source software, geospatial web databases, and community crowd-sourcing. 
 
-From February to September 2012 we were supported by the [[Indian Institute of Human Settlements (IIHS) | http://iihs.co.in]] as first-prize winners in the [[Sankranti Transform Urban India | http://transformurbanindia.com]] competition held at the [[India Urban Conference 2011 | http://iuc2011.in]] in November 2011. 
+In 2012 we were supported by the [[Indian Institute of Human Settlements (IIHS) | http://iihs.co.in]] as first-prize winners in the [[Sankranti Transform Urban India | http://transformurbanindia.com]] competition held at the [[India Urban Conference 2011 | http://iuc2011.in]]. For a quick intro, see our [[YouTube ChaloBEST Pitch | http://www.youtube.com/watch?v=lRosKYm5TZI]] from November 2011. 
 
-For an intro in less than ten minutes, see our [[prize-winning talk on YouTube | http://www.youtube.com/watch?v=lRosKYm5TZI]]. ChaloBEST has been made possible through the kind assistance of officials of [[BEST (Brihanmumbai Electric Supply & Transport Undertaking) | http://bestundertaking.com]] since 2010. 
+Since December 2012 we have continuing support from [[Topomancy LLC | http://topomancy.com]] and large group of volunteers and enthusiasts. ChaloBEST has been made possible through the kind assistance of officials of [[BEST (Brihanmumbai Electric Supply & Transport Undertaking) | http://bestundertaking.com]] to our students and mentors since January 2011. 
 
 
 # Current Documentation
 
 ## Data Processing
-* [[BEST Database]] for documentation of the database schemas, models, and post-processing.
-* [[BEST Log]] for logs of anomalies in the database, for feedback to BEST Traffic Planning Department.
-* [[GTFS]] for documentation on how we are creating a feed in General Transit Feed Specification
-(https://developers.google.com/transit/gtfs/reference) .
+* [[DatabaseImport]] for step-by-step docs on how we import, check and transform BEST route, stop, and schedule data into the ChaloBEST database. 
+* [[BEST Log]] for logs of anomalies found in the database, for feedback to BEST.
+* [[GTFS]] for how we have created a feed in [[General Transit Feed Specification
+| https://developers.google.com/transit/gtfs/reference]] for use with OpenTripPlanner and GoogleTransit.
+* [[BEST Database]] for documentation of the database schemas, models, and post-processing (outdated).
+
 
 ## API & Web Services
 * [[Back End]] for documentation on back-end functions and the application programming interface (API) for
@@ -22,7 +24,7 @@ transport and multi-modal routing.
 ## SMS Services
 * [[SMS How-To]] for language translations of ChaloBEST SMS how-to instructions for our RapidSMS
 application instance at [[http://sms.chalobest.in]]
-* [[SMS Queries]] documents the query syntax for the SMS service (needs to be updated).
+* [[SMS Queries]] documents the query syntax for the SMS service (very outdated, needs to be updated).
 
 ## Android Application
 * [[Mobile Dev]] for guidelines for J2ME and Android smartphone development by [[MacGregor Tech | http://mgtech.in]] since January 2012.
@@ -34,10 +36,10 @@ application instance at [[http://sms.chalobest.in]]
 * [[Graphic Design]] for notes and ideas on overall graphic design and principles of ChaloBEST.
 
 # Proposals & Agreements
-* [[Memorandum of Understanding]] by the project partners in January 2012, and updated subsequently.
-* [[The Problem]]: Sustainable Mobility in Mumbai
-* [[The Solution]]: Free & Open Source SMS, Web, Android, Print Media
-* [[Mobiles4Good]] for our short-listed entry to the [[Vodafone Mobiles4Good | http://mobilesforgood.mbillionth.in/]] competition, April 2011.
+* [[Memorandum of Understanding]] by the project partners in January 2012, updated to October 2012.
+* [[Mobiles4Good]] for our short-listed entry to the [[Vodafone Mobiles4Good | http://mobilesforgood.mbillionth.in/]] competition, April 2012.
+* [[The Problem]]: "Sustainable Mobility in Mumbai", our problem statement from October 2011. 
+* [[The Solution]]: "Free & Open Source SMS, Web, Android, Print Media", our proposed answer, from October 2011. 
 * [[Sankranti Proposal]] for our first prize-winning pitch in the [[Sankranti Transform Urban India | http://transformurbanindia.com]] at the [[India Urban Conference | http://iuc2011.in]], November 2011.
 
 
