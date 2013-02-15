@@ -5,12 +5,12 @@ This page is for documenting step-by-step how we go from raw BEST datasets for r
 The BEST datasets are officially updated every four months of the year, with effect from 1 March, 1 July, and 1 November annually. BEST has shared these datasets with us reliably since January 2011. 
 
 Data comes in spreadsheet (xlsx) format with the following interlinked tables, on which ChaloBEST database depends for complete import:
-* RouteAtlas
-* RouteDetails
-* RouteMaster
-* StopMaster
-* AreaMaster
-* RoadMaster
+* **RouteAtlas** contains schedules of every current bus route in detail, especially time, date, and route variations. 
+* **RouteDetails** contains the current list of all routes with with a 4 digit code, all stops in each route with a 4 digit code, and distance between major stops every 1km or so. 
+* **RouteMaster** contains a formatted list of all current routes, with mappings between the 4 digit code found in RouteDetails and its matching alias in RouteAtlas. 
+* **StopMaster** contains the current list of all bus stops with a 4 digit code each, and an area code of 4 digits for the area in which the stop falls, and a road code of 4 digits for the road on which the stop falls.
+* **AreaMaster** contains the current list of areas in Mumbai with a 4 digit code each. 
+* **RoadMaster** contains the current list of areas in Mumbai with a 4 digit code each. 
 
 ## 2. **MatchStops** of First/Last Stops in RouteAtlas 
 * http://chalobest.in/matchstops
@@ -36,11 +36,17 @@ Data comes in spreadsheet (xlsx) format with the following interlinked tables, o
 * Error Log for BEST
 * Questions for BEST
 
-## 8. UniqueRoutes Import
+## 9. UniqueRoutes Import
 
-## 9. Stops, Areas, Roads Import
+As given in RouteAtlas, every route has unique variations, from the full extent of the From-To route to midway stops and morning and night routes while buses are shunted between home depots. Therefore every Route has several UniqueRoutes. 
+
+## 10. Stops, Areas, Roads Import
+
+Import of StopMaster, AreaMaster and RoadMaster as given by BEST, with foreign keys for StopCode, AreaCode and RoadCode which link them together. 
 
 ## 10. Fix Missing Values in RouteAtlas
+
+As given in RouteAtlas, in many instances the Headway/Frequency and Runtime for UniqueRoutes are missing for some variations. What we do in this case is to copy up and down... back and forth...
 
 ## 11. Convert to GTFS
 
