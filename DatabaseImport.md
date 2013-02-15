@@ -12,15 +12,36 @@ Data comes in spreadsheet (xlsx) format with the following interlinked tables, o
 * AreaMaster
 * RoadMaster
 
-## 2. Match First/Last Stops in RouteAtlas using ChaloBEST MatchStops
-
+## 2. **MatchStops** of First/Last Stops in RouteAtlas 
 http://chalobest.in/matchstops
 
-## 3. Geo-Locate Bus Stops using ChaloBEST EditStops
-
+## 3. **EditStops** to Geo-Locate StopMaster
 http://chalobest.in/editstops
 
-## 4. Track Progress in 
+## 4. **EditStops** to add Marathi and Alternative Stop Names
+http://chalobest.in/editstops
 
-## 5. Localise Latest Stops, Areas, and Road Names into Marathi 
+## 5. **Stats** to Track Progress of StopMapping
+http://chalobest.in/stats
+
+## 6. **ChaloBEST Admin** to add Marathi Areas and Road Names 
+http://chalobest.in/admin/mumbai/area/
+http://chalobest.in/admin/mumbai/road/
+http://chalobest.in/admin/mumbai/stop/
+
+## 7. **ChaloBEST Admin** to add and verify Holidays
+
+## 8. Database Checking and Reporting
+
+Error Log and Questions for BEST
+
+## 8. UniqueRoutes Import
+
+## 9. Stops, Areas, Roads Import
+
+## 10. Fix Missing Values in RouteAtlas
+
+## 11. Convert to GTFS
+
+## 12. GTFS Error Checking
 
