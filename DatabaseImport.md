@@ -50,5 +50,17 @@ As given in RouteAtlas, in many instances the Headway/Frequency and Runtime for 
 
 ## 11. Convert to GTFS
 
-## 12. GTFS Error Checking
+* http://gtfs.chalobest.in
 
+## 12. GTFS Validation & Error Checking
+
+* GTFS Validation Results http://gtfs.chalobest.in/gtfs_0.9.5.log.html
+
+## 13. Deploy OpenTripPlanner
+
+* http://trip.chalobest.in
+* Amalgamate Mumbai Suburban Railways schedules/timetable
+
+## 14. Build ChaloBEST Android Application
+
+* http://droid.chalobest.in
