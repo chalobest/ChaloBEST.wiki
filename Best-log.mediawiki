@@ -493,25 +493,19 @@ These five routes have no neighbouring or any other values by which to calculate
 
 * The area code of nearby stops as given in RouteDetail allows us to check the area code and insert the missing value. 
 
- 3899    DAVA BAZAR(KALBADEVI)        0    641    0    CD
-should be changed to 
+ 3899    DAVA BAZAR(KALBADEVI)        0    641    0    CD   should be changed to 
  3899    DAVA BAZAR(KALBADEVI)        0    641    150    CD
 
- 4379    CRISIL HOUSE    U    0    229    0    VKD
-should be changed to
- 4379    CRISIL HOUSE    U    0    229    118    VKD
-
- 4551    SAFED POOL    U    0    374    0    KLD
-should be changed to 
+ 4551    SAFED POOL    U    0    374    0    KLD    should be changed to 
  4551    SAFED POOL    U    0    374    170    KLD
 
- 4723	RUTU PARK		0	0	64	MUL
-should be changed to 
+
+ 4723	RUTU PARK		0	0	64	MUL  should be changed to 
  4723	RUTU PARK		0	762	64	MUL
 
-2312    OM NGR.(WARE HOUSE)        0    0    3    MLD
-should be changed to 
-2312    OM NGR.(WARE HOUSE)        0    29    3    MLD
+
+ 2312    OM NGR.(WARE HOUSE)        0    0    3    MLD   should be changed to 
+ 2312    OM NGR.(WARE HOUSE)        0    29    3    MLD
 
 === Stops with null Depot Code ===
 
