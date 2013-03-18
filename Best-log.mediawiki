@@ -13,18 +13,14 @@ This documents corrections made by hand to Atlas/UniqueRoutes in the web admin, 
 
 == Atlas entry invalid ==
 
-1692	2	2	2	SD	WLD	Worli Village	7.4	20.45	Veer Kotwal Udyan	8	21.05	3.2	20	25				21	21	26		Worli  Village	15	FW
+1692	Worli Village	7.4	20.45	Veer Kotwal Udyan 
+
 alias field should be blank..
-
-	2	2	2	SD	WLD	Worli Village	7.4	20.45	Veer Kotwal Udyan	  8	21.05	3.2	20	25				21	21	26		Worli   Village	15	FW
-
-
 
   Route 258 has two uniqueroutes which have same from and to stop combinations but different schedules.
   Can have only one.. Also the to_stop is actually the second last stop as indicated by routed details for this route.
 
-
-  372: Shivaji Nagar Depot to Shivaji Nagar Terminus   has one entry with no schedule_type, (assigning full week)
+  372: Shivaji Nagar Depot to Shivaji Nagar Terminus has one entry with no schedule_type, (assigning full week)
 
 == Atlas Alias entries but no corresponding entry RouteDetails or RouteMaster.. ==
 
