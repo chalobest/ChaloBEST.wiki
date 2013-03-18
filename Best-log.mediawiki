@@ -12,20 +12,16 @@ This documents corrections made by hand to Atlas/UniqueRoutes in the web admin, 
 
 
 == Atlas entry invalid ==
-
-1692	Worli Village	7.4	20.45	Veer Kotwal Udyan 
-
-alias field should be blank..
-
   Route 258 has two uniqueroutes which have same from and to stop combinations but different schedules.
   Can have only one.. Also the to_stop is actually the second last stop as indicated by routed details for this route.
 
   372: Shivaji Nagar Depot to Shivaji Nagar Terminus has one entry with no schedule_type, (assigning full week)
 
-== Atlas Alias entries but no corresponding entry RouteDetails or RouteMaster.. ==
+== Atlas Alias entries but no corresponding entry in RouteDetails or RouteMaster.. ==
 
   394R - This, most probably could be 3940, because there is a 3940 entry in RouteDetails. And nothing for 3944. 
-  1692 - This is the extra bus service for 1690, running on MS. But does not have entry in RouteDetails (we know that it is the same routedetail as for 1690 though)
+  1692 - This is the extra bus service for 1690, running on MS. But does not have entry in RouteDetails (we know that it is the same routedetail as for 1690 though, have added its routedetails entry by replicating 1690)
+
   191 - Not found. Closest route code to it '0191' is 19 Limited. 
   55 - This, mostly should be 55R, because a 0554 entry in RouteDetails exists. And nothing for 0550.
 
