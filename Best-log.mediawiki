@@ -20,10 +20,11 @@ This documents corrections made by hand to Atlas/UniqueRoutes in the web admin, 
 == Atlas Alias entries but no corresponding entry in RouteDetails or RouteMaster.. ==
 
   394R - This, most probably could be 3940, because there is a 3940 entry in RouteDetails. And nothing for 3944. 
-  1692 - This is the extra bus service for 1690, running on MS. But does not have entry in RouteDetails (we know that it is the same routedetail as for 1690 though, have added its routedetails entry by replicating 1690)
-
-  191 - Not found. Closest route code to it '0191' is 19 Limited. 
+  1692 - This is the extra bus service for 1690, running on MS. But does not have entry in RouteDetails 
+  (we know that it is the same routedetail as for 1690 though, have added its routedetails entry by 
+  replicating 1690)
   55 - This, mostly should be 55R, because a 0554 entry in RouteDetails exists. And nothing for 0550.
+  191 - Not found. Closest route code to it '0191' is 19 Limited. 
 
 == Routes having wrong code ==
 
