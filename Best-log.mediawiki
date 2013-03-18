@@ -28,9 +28,9 @@ alias field should be blank..
 
 == Atlas entries but no corresponding entry routedetails or route master.. ==
 
-394R,
-191,
-1692
+  394R,
+  191,
+  1692
 
 == Routes having wrong code ==
 
