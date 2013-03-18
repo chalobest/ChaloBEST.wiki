@@ -28,9 +28,9 @@ alias field should be blank..
 
 == Atlas entries but no corresponding entry routedetails or route master.. ==
 
-394R	3	2	3	SD	GKD	Vikhroli Station(E)	6	24.05	Kannamwar Nagar No.2	5.5	23.54	1.9	14	 			8	5	8	5	5	Vikhroli Station(E)	15	MS&HOL
-	2	2	2	SD	GKD	Vikhroli Station(E)	6	24	Kannamwar Nagar No.2	5.5	23.5	1.9	14				8	8	8	8	8	Vikhroli Station(E)	15	SUN
-
+394R,
+191,
+1692
 
 == Routes having wrong code ==
 
