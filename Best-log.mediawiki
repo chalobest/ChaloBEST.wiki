@@ -26,11 +26,12 @@ alias field should be blank..
 
   372: Shivaji Nagar Depot to Shivaji Nagar Terminus   has one entry with no schedule_type, (assigning full week)
 
-== Atlas entries but no corresponding entry routedetails or route master.. ==
+== Atlas Alias entries but no corresponding entry RouteDetails or RouteMaster.. ==
 
-  394R,
-  191,
-  1692
+  394R - This, most probably could be 3940, because there is a 3940 entry in RouteDetails. And nothing for 3944. 
+  191 - Not found. Closest route code to it '0191' is 19 Limited. 
+  1692 - This is the extra bus service for 1690, running on MS. But does not have entry in RouteDetails (we know that it is the same routedetail as for 1690 though)
+  55 - This, mostly should be 55R, because a 0554 entry in RouteDetails exists. And nothing for 0550.
 
 == Routes having wrong code ==
 
