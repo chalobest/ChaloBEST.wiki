@@ -30,6 +30,16 @@ This documents corrections made by hand to Atlas/UniqueRoutes in the web admin, 
 
 6310 631: Kurla Stn(W) to Kurla Stn(W) ViaMasrani Estate  is actually a ring route.. but code is given as 0, not 4.
 
+To be changed: 
+Atlas.Alias 631 -> 631R
+RouteMaster: Routecode 6310-> 6314
+RouteDetails: Routecode 6310-> 6314 (for all the routedetails entries having 6310.)
+
+   
+
+
+6410 -  AGARKAR CHK. - MALPA DONGRI NO.3 should have route code as '6414'  - Verified by looking at routedetails and atlas
+
 
 == Routes having fuzzzy stop mismatch in atlas ==
 
