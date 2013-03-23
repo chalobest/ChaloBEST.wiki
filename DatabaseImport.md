@@ -14,6 +14,86 @@ Data comes in spreadsheet (xlsx) format with the following interlinked tables, o
 
 
 ## 2. Stops, Areas, Roads, Route Import
+### Data import process
+#### Clean csv files
+##### Remove extra headers and footers, 
+      make sure order of columns is the same as the older versions of the
+      csv files.
+
+##### Atlas.csv
+###### Remove Erroneous 'AM N PM' 
+###### and extra cruft mostly in the last 10 lines or so.. 
+       In the AM,N,PM columns and others
+       Mostly containing 'TR' 'I' 'PS' values.
+       Ctrl+F for these patterns when in the excel sheet is usually enough.
+
+##### Put csv files in db_csv_files/       
+      Relative Location of this folder:
+          Chalobest/db_csv_files
+          Chalobest/chaloBEST
+
+#### Two main scripts used for imports
+     imports/import_atlas.py
+     imports/data_mapper.py
+
+     import_atlas is used for the Atlas.csv.
+     Its a separate file because its easily the most fuzzy and error prone import we have in ChaloBEST.
+
+     Data mapper is used to import the rest of the BEST csv data files.
+     The structure of Data mapper:
+       - CsvLoader('')
+          This function creates an import process skeleton.
+          Generates <table>_error.json file
+          for any errors encountered in the errors/ folder.
+
+       - #_save() methods
+              - Which take in data one row at a time.
+                This allows us to tweak any one save file process,
+                if the need arises.
+              - route_save(), road_save()
+
+       - helper functions
+
+       - fire_up()
+            - This function simply calls CsvLoader() for each csv file present.
+              Uses a saveorder dict for ordering the table imports.
+              runs the helper functions
+              and initiates importUniqueRoute process
+              calls the postload cleanup functions
+              and the fix_missing_data scripts ().
+              In an ideal world, this should be the only function to call.
+
+#### fire up the django shell
+     from imports import data_mapper as dm
+     from imports import imoprt_atlas as ia
+     dm.fire_up()
+
+     This will produce a bunch of stats and log files for manual cleaning.
+
+     The Atlas import is a bit non automatable given the nature of anomalies
+     in it. It will have to be done manually, the code steps generate various files.
+
+     The import process is composed of
+       1. CsvToJson()
+          Creates a json file out of the csv file.
+       2. processJson()
+          - Description -
+              - Creates a AtlasCopied.json (with empty
+              - fields from the csv being replaced with values above them )
+          - Requires -
+              - routeMapping.json
+                -  Which is a dictionary of routecode and route Alias
+                -  Needed for linking the atlas to the Route table.
+
+       3. groupUnique()
+       4. importUniqueroutes()
+
+     dm.CsvLoader('Csv file name') loads the csv files individually, in case one needs it.
+
+
+
+
+
 
 Import of StopMaster, AreaMaster and RoadMaster as given by BEST, with foreign keys for StopCode, AreaCode and RoadCode which link them together.
 
