@@ -12,9 +12,8 @@ Data comes in spreadsheet (xlsx) format with the following interlinked tables, o
 * **AreaMaster** contains the current list of areas in Mumbai with a 4 digit code each. 
 * **RoadMaster** contains the current list of areas in Mumbai with a 4 digit code each. 
 
+## 2. Manual Inspection & Cleanup 
 
-## 2. Stops, Areas, Roads, Route Import
-### Data import process
 #### Clean csv files
 ##### Remove extra headers and footers, 
       make sure order of columns is the same as the older versions of the
@@ -27,7 +26,10 @@ Data comes in spreadsheet (xlsx) format with the following interlinked tables, o
        Mostly containing 'TR' 'I' 'PS' values.
        Ctrl+F for these patterns when in the excel sheet is usually enough.
 
-##### Put csv files in db_csv_files/       
+
+
+## 3. Stops, Areas, Roads, Route Import
+#### Put csv files in db_csv_files/       
       Relative Location of this folder:
           Chalobest/db_csv_files
           Chalobest/chaloBEST
@@ -37,7 +39,11 @@ Data comes in spreadsheet (xlsx) format with the following interlinked tables, o
      imports/data_mapper.py
 
      import_atlas is used for the Atlas.csv.
-     Its a separate file because its easily the most fuzzy and error prone import we have in ChaloBEST.
+
+Atlas is a separate file because its easily the most fuzzy and error prone import we have in ChaloBEST.
+
+Import of StopMaster, AreaMaster and RoadMaster as given by BEST, with foreign keys for StopCode, AreaCode and RoadCode which link them together.
+
 
      Data mapper is used to import the rest of the BEST csv data files.
      The structure of Data mapper:
@@ -70,9 +76,6 @@ Data comes in spreadsheet (xlsx) format with the following interlinked tables, o
 
      This will produce a bunch of stats and log files for manual cleaning.
      dm.CsvLoader('Csv file name') loads the csv files individually, in case one needs it.
-
-
-Import of StopMaster, AreaMaster and RoadMaster as given by BEST, with foreign keys for StopCode, AreaCode and RoadCode which link them together.
 
 
 ## 3. UniqueRoutes Import
