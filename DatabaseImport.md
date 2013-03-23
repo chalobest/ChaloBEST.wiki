@@ -12,37 +12,41 @@ Data comes in spreadsheet (xlsx) format with the following interlinked tables, o
 * **AreaMaster** contains the current list of areas in Mumbai with a 4 digit code each. 
 * **RoadMaster** contains the current list of areas in Mumbai with a 4 digit code each. 
 
-## 2. **MatchStops** of First/Last Stops in RouteAtlas 
+
+## 2. Stops, Areas, Roads, Route Import
+
+Import of StopMaster, AreaMaster and RoadMaster as given by BEST, with foreign keys for StopCode, AreaCode and RoadCode which link them together.
+
+
+## 3. UniqueRoutes Import
+
+As given in RouteAtlas, every route has unique variations, from the full extent of the From-To route to midway stops and morning and night routes while buses are shunted between home depots. Therefore every Route has several UniqueRoutes. 
+
+
+## 4. **MatchStops** of First/Last Stops in RouteAtlas 
 * http://chalobest.in/matchstops
 
-## 3. **EditStops** to Geo-Locate StopMaster
+
+## 5. **EditStops** to Geo-Locate StopMaster
 * http://chalobest.in/editstops
 
-## 4. **EditStops** to add Marathi and Alternative Stop Names
+## 6. **EditStops** to add Marathi and Alternative Stop Names
 * http://chalobest.in/editstops
 
-## 5. **Stats** to Track Progress of StopMapping
+## 7. **Stats** to Track Progress of StopMapping
 * http://chalobest.in/stats
 
-## 6. **ChaloBEST Admin** to add Marathi Areas and Road Names 
+## 8. **ChaloBEST Admin** to add Marathi Areas and Road Names 
 * Areas Admin http://chalobest.in/admin/mumbai/area/
 * Roads Admin http://chalobest.in/admin/mumbai/road/
 * Stops Admin http://chalobest.in/admin/mumbai/stop/
 
-## 7. **ChaloBEST Admin** to add and verify Holidays
+## 9. **ChaloBEST Admin** to add and verify Holidays
 * Holidays Admin http://chalobest.in/admin/mumbai/holiday/
 
-## 8. Database Checking and Reporting
+## 10. Database Checking and Reporting
 * Error Log for BEST
 * Questions for BEST
-
-## 9. UniqueRoutes Import
-
-As given in RouteAtlas, every route has unique variations, from the full extent of the From-To route to midway stops and morning and night routes while buses are shunted between home depots. Therefore every Route has several UniqueRoutes. 
-
-## 10. Stops, Areas, Roads Import
-
-Import of StopMaster, AreaMaster and RoadMaster as given by BEST, with foreign keys for StopCode, AreaCode and RoadCode which link them together. 
 
 ## 11. Fix Missing Values in RouteAtlas
 
