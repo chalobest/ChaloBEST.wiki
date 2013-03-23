@@ -69,6 +69,15 @@ Data comes in spreadsheet (xlsx) format with the following interlinked tables, o
      dm.fire_up()
 
      This will produce a bunch of stats and log files for manual cleaning.
+     dm.CsvLoader('Csv file name') loads the csv files individually, in case one needs it.
+
+
+Import of StopMaster, AreaMaster and RoadMaster as given by BEST, with foreign keys for StopCode, AreaCode and RoadCode which link them together.
+
+
+## 3. UniqueRoutes Import
+
+As given in RouteAtlas, every route has unique variations, from the full extent of the From-To route to midway stops and morning and night routes while buses are shunted between home depots. Therefore every Route has several UniqueRoutes. 
 
      The Atlas import is a bit non automatable given the nature of anomalies
      in it. It will have to be done manually, the code steps generate various files.
@@ -88,19 +97,6 @@ Data comes in spreadsheet (xlsx) format with the following interlinked tables, o
        3. groupUnique()
        4. importUniqueroutes()
 
-     dm.CsvLoader('Csv file name') loads the csv files individually, in case one needs it.
-
-
-
-
-
-
-Import of StopMaster, AreaMaster and RoadMaster as given by BEST, with foreign keys for StopCode, AreaCode and RoadCode which link them together.
-
-
-## 3. UniqueRoutes Import
-
-As given in RouteAtlas, every route has unique variations, from the full extent of the From-To route to midway stops and morning and night routes while buses are shunted between home depots. Therefore every Route has several UniqueRoutes. 
 
 
 ## 4. **MatchStops** of First/Last Stops in RouteAtlas 
