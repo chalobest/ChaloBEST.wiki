@@ -174,23 +174,23 @@ RouteDetails: Routecode 6310-> 6314 (for all the routedetails entries having 631
 == Stop Name Mismatch Errors from Fix_distances() ==
 Nov2012
 ----
-UniqueRoute 2550: 133R: Colaba Bus Station to Colaba Bus Stn Via Naik Chowk from 2687 to 2687 ran off the end while measuring distance!
-UniqueRoute 2579: 511Ltd: Mulund Bus Station(W) to Nerul Bus Station from 1018 to 1018 ran off the end while measuring distance!
-UniqueRoute 2579: 511Ltd: Mulund Bus Station(W) to Nerul Bus Station from 1018 to 1018 still has no distance!
-UniqueRoute 2735: 209R: Borivli Station(E) to Via Sudhindra Nagar from 3186 to 1388 ran off the end while measuring distance!
-UniqueRoute 3023: 259: Oshiwara Depot to Gorai Depot from 1365 to 1365 ran off the end while measuring distance!
-UniqueRoute 3023: 259: Oshiwara Depot to Gorai Depot from 1365 to 1365 still has no distance!
-UniqueRoute 3041: 250: Andheri Station(W) to Via Gilbert Hill  from 3430 to 3658 ran off the end while measuring distance!
-UniqueRoute 3097: 523Ltd: Dindoshi Bus Station to Airoli Bus Station from 574 to 574 ran off the end while measuring distance!
-UniqueRoute 3110: AS-388: Poisar Depot to Gharkopar Depot from 1230 to 1230 ran off the end while measuring distance!
-UniqueRoute 3110: AS-388: Poisar Depot to Gharkopar Depot from 1230 to 1230 still has no distance!
-UniqueRoute 3125: A-75Exp: Colaba Depot to Jay Coach from 4 to 5 ran off the end while measuring distance!
-UniqueRoute 3146: 58: Anik Depot to Priyadarshani from 297 to 171 ran off the end while measuring distance!
-UniqueRoute 3202: 132R: Colaba Bus Station to Colaba Bus Stn Via Naik Chowk from 2687 to 2687 ran off the end while measuring distance!
-UniqueRoute 3204: 106Ext: Churchgate to R.C.Church from 37 to 37 ran off the end while measuring distance!
-UniqueRoute 3225: 371: Bandra Bus Stn(W) to Bandra Bus Station(W) from 900 to 900 ran off the end while measuring distance!
-UniqueRoute 3240: Fort Ferry-2: Chh.Shivaji Terminus to Via Churchgate from 4666 to 897 ran off the end while measuring distance!
-UniqueRoute 3283: 44: Colaba Depot to Worli Depot from 4 to 4 ran off the end while measuring distance!
+  UniqueRoute 2550: 133R: Colaba Bus Station to Colaba Bus Stn Via Naik Chowk from 2687 to 2687 ran off the end while measuring distance!
+  UniqueRoute 2579: 511Ltd: Mulund Bus Station(W) to Nerul Bus Station from 1018 to 1018 ran off the end while measuring distance!
+  UniqueRoute 2579: 511Ltd: Mulund Bus Station(W) to Nerul Bus Station from 1018 to 1018 still has no distance!
+  UniqueRoute 2735: 209R: Borivli Station(E) to Via Sudhindra Nagar from 3186 to 1388 ran off the end while measuring distance!
+  UniqueRoute 3023: 259: Oshiwara Depot to Gorai Depot from 1365 to 1365 ran off the end while measuring distance!
+  UniqueRoute 3023: 259: Oshiwara Depot to Gorai Depot from 1365 to 1365 still has no distance!
+  UniqueRoute 3041: 250: Andheri Station(W) to Via Gilbert Hill  from 3430 to 3658 ran off the end while measuring distance!
+  UniqueRoute 3097: 523Ltd: Dindoshi Bus Station to Airoli Bus Station from 574 to 574 ran off the end while measuring distance!
+  UniqueRoute 3110: AS-388: Poisar Depot to Gharkopar Depot from 1230 to 1230 ran off the end while measuring distance!
+  UniqueRoute 3110: AS-388: Poisar Depot to Gharkopar Depot from 1230 to 1230 still has no distance!
+  UniqueRoute 3125: A-75Exp: Colaba Depot to Jay Coach from 4 to 5 ran off the end while measuring distance!
+  UniqueRoute 3146: 58: Anik Depot to Priyadarshani from 297 to 171 ran off the end while measuring distance!
+  UniqueRoute 3202: 132R: Colaba Bus Station to Colaba Bus Stn Via Naik Chowk from 2687 to 2687 ran off the end while measuring distance!
+  UniqueRoute 3204: 106Ext: Churchgate to R.C.Church from 37 to 37 ran off the end while measuring distance!
+  UniqueRoute 3225: 371: Bandra Bus Stn(W) to Bandra Bus Station(W) from 900 to 900 ran off the end while measuring distance!
+  UniqueRoute 3240: Fort Ferry-2: Chh.Shivaji Terminus to Via Churchgate from 4666 to 897 ran off the end while measuring distance!
+  UniqueRoute 3283: 44: Colaba Depot to Worli Depot from 4 to 4 ran off the end while measuring distance!
 
 
 July2012 
