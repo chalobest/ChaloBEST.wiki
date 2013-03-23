@@ -46,7 +46,7 @@ The structure of Data mapper:
           Generates <table>_error.json file
           for any errors encountered in the errors/ folder.
 
-       - #_save() methods
+       - *_save() methods
               - Which take in data one row at a time.
                 This allows us to tweak any one save file process,
                 if the need arises.
@@ -65,8 +65,11 @@ The structure of Data mapper:
 
 ### fire up the django shell
      from imports import data_mapper as dm
-     from imports import imoprt_atlas as ia
+     from imports import import_atlas as ia
+     from imports import fix_missing_atlas_data as fixes
      dm.fire_up()
+     fixes.do()
+
 
      This will produce a bunch of stats and log files for manual cleaning.
      dm.CsvLoader('Csv file name') loads the csv files individually, in case one needs it.
