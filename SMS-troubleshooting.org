@@ -9,9 +9,15 @@
    or race condition ) may be created for the modem port
 ** Get the log
    Run the following commands as root or under sudo 
+*** Go to the directory
 #+BEGIN_EXAMPLE
-   cd /srv/smsBEST/gateway tail -f rapidsms.log
+   cd /srv/smsBEST/gateway 
 #+END_EXAMPLE
+*** Get the log ( live running )
+#+BEGIN_EXAMPLE
+   tail -f rapidsms.log
+#+END_EXAMPLE
+
 
    This will tell you wha the situation is.Send an sms to the
    ChaloBEST number, you should see it and its reply in the log.  The
@@ -76,3 +82,42 @@ pid kill <pid>
       This will restart the runrouter process
 
    
+* If you still get error messages ( advanced troubleshooting )
+  Note of caution: The following steps are to be performed in the
+  server room of HBCSE, please be careful.If you are having confusion
+  or doubt as to what is to be done, please ask someone who knows the
+  process to be along. Taking one of the administrators for this task
+  is highly recommended.
+
+  Please do the process of stopping runrouter and minicom, before
+  attempting the following
+
+
+** Check for network
+   Simply call the number up, if its rings, the sim is receiving
+   network. 
+** Remove and plug in the antenna
+   CAUTION: DO NOT DO THIS ALONE FOR THE FIRST TIME !  
+
+   Please do it   along with someone, who has done it already before attemting this
+   yourself, to be safe.
+   
+   The antenna is a coaxial cable screwed on to the modem, to the
+   left.Unscrew it and re fit it.
+
+   After this again call the number again, to make sure that sim is receiving network
+
+** Restart modem
+   CAUTION: DO NOT DO THIS ALONE FOR THE FIRST TIME !  
+
+   If you are doing this for the first time, please take some one who knows setup along.
+   
+   The modem is kept on top of a power supply, remove the cable
+   attached to the power supply and reattach it.This will reboot the
+   modem.
+
+* Note of caution
+  The advanced troubleshooting' section should be done ideally with
+  someone who knows and is experienced with the procedures.
+
+  I will also be putting pictures of the setup later
