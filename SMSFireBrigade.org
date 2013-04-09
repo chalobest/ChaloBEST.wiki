@@ -1,5 +1,4 @@
 
-
 * Before troubleshooting
 
 Whenever SMS services goes down on +91.96195.24420, call this Fire Brigade and run through the steps as below:
@@ -38,7 +37,7 @@ You should do folloing as root or as sudo.
 ** stop supervisor
    The runrouter cannot be stopped ny simply killing it, as it is
    goverened by supervisor.This restarts the process, on its absence.
-   To stop runrouter
+   To stop runrouter, we have to stop supervisor first.
 #+BEGIN_EXAMPLE
  /etc/init.d/supervisor stop
 #+END_EXAMPLE
@@ -58,7 +57,7 @@ ps aux | grep "runrouter"
 pid kill <pid>
 #+END_EXAMPLE
    Make sure that the process is gone, by running the find command
-   said above once more.If it still appears, make sure you have 
+   said above once more.If it still appears, make sure you have stopped supervisor.
 ** Minicom procedures
    Now we troubleshoot through minicom
 *** Goto minicom
