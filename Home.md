@@ -22,6 +22,7 @@ ChaloBEST and [[BusRoutes.in | http://busroutes.in]].
 transport and multi-modal routing.
 
 ## SMS Services
+* [[SMSFireBrigade]] for emergency fire drill instructions to invoke whenever ChaloBEST SMS goes down. 
 * [[SMS How-To]] for language translations of ChaloBEST SMS how-to instructions for our RapidSMS
 application instance at [[http://sms.chalobest.in]]
 * [[SMS Queries]] documents the query syntax for the SMS service (very outdated, needs to be updated).
