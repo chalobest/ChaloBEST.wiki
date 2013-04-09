@@ -1,6 +1,9 @@
-Whenever SMS services goes down on +91.96195.24420, call this Fire Brigade and run through the steps as below:
+
 
 * Before troubleshooting
+
+Whenever SMS services goes down on +91.96195.24420, call this Fire Brigade and run through the steps as below:
+
 ** Pre-requisite
    ssh access to atlas with root.Since some
    of the processes run as 'root'.Root ( or sudo ) access to atlas is a
