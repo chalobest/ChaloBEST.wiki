@@ -1,0 +1,365 @@
+* ChaloBEST arrest API
+This page hereby lists the ChaloBEST arrest API and how to access its data.
+** Introduction
+The Arrest is a simplified API to access data.The data is sent in the
+form of REST based queries to the API and GeoJSON files are returned.
+
+The Github URL of Arrest API is as follows:
+
+[[https://github.com/schuyler/arrest]]
+
+** Available Urls
+Some of the URLs available for data access are as follows( this list is still being complied and is only partial):
+
+#+BEGIN_EXAMPLE
+chalobest.in/1.0/areas/
+chalobest.in/1.0/area/<area-slug>/
+chalobest.in/1.0/stop/<stop-slug>/
+chalobest.in/1.0/route/<route-code> 
+chalobest.in/1.0/routes/
+chalobest.in/1.0/areas/ 
+chalobest.in/1.0/stops/
+chalobest.in/1.0/stops_near/
+#+END_EXAMPLE
+
+** Accessing  data
+Data can be accessed using either in its entirety by passing the URL for areas or by passing a parameter in the URL
+
+*** Passing Areas
+You can get list of areas and area by using singlar or plural word for it
+
+For example running the following URL:
+
+#+BEGIN_EXAMPLE
+chalobest.in/1.0/areas/
+#+END_EXAMPLE
+
+Gives you list of all the areas
+
+Passing a single area in the area URL stated above gives you a GeoJSON of that particular area.For example passing the following URL
+
+#+BEGIN_EXAMPLE
+chalobest.in/1.0/area/hajiali/
+#+END_EXAMPLE
+
+Gives you
+
+#+BEGIN_EXAMPLE
+{
+  "stops": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            72.81132584833173,
+            18.977961778331164
+          ]
+        },
+        "type": "Feature",
+        "properties": {
+          "area_url": "/area/hajiali/",
+          "direction": "",
+          "code": 1127,
+          "official_name": "VATSALABAI DESAI CHK.",
+          "road_mr": "\u0915\u0947\u0936\u0935\u0930\u093e\u0935 \u0916\u093e\u0921\u0947 \u092e\u093e\u0930\u094d\u0917",
+          "area_mr": "\u0939\u093e\u091c\u0940\u0905\u0932\u0940",
+          "id": 870,
+          "display_name": "Vatsalabai Desai Chk.",
+          "area": "Haji Ali",
+          "url": "/stop/vatsalabai-desai-chk",
+          "slug": "vatsalabai-desai-chk",
+          "name_mr": "\u0935\u0924\u094d\u0938\u0932\u093e\u092c\u093e\u0907 \u0926\u0947\u0938\u093e\u0907 \u091a\u094c\u0915",
+          "routes": "77, 124, 351, 810 Ltd, 811 Ltd",
+          "alternative_names": "",
+          "road": "Keshavrao Khadey Marg"
+        }
+      },
+      {
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            72.81189413208284,
+            18.979067863224465
+          ]
+        },
+        "type": "Feature",
+        "properties": {
+          "area_url": "/area/hajiali/",
+          "direction": "",
+          "code": 447,
+          "official_name": "VATSALABAI DESAI CHK.",
+          "road_mr": "\u0932\u093e\u0932\u093e \u0932\u091c\u092a\u0924\u0930\u093e\u0907 \u092e\u093e\u0930\u094d\u0917",
+          "area_mr": "\u0939\u093e\u091c\u0940\u0905\u0932\u0940",
+          "id": 377,
+          "display_name": "Vatsalabai Desai Chk.",
+          "area": "Haji Ali",
+          "url": "/stop/vatsalabai-desai-chk_2",
+          "slug": "vatsalabai-desai-chk_2",
+          "name_mr": "\u0935\u0924\u094d\u0938\u0932\u093e\u092c\u093e\u0907 \u0926\u0947\u0938\u093e\u0907 \u091a\u094c\u0915",
+          "routes": "AS-2, AS-4, AS-9, 28, 28, 33, 37, 57, A-74 Exp, A-75 Exp, A-76 Exp, 80 Ltd, 81 Ltd, 81 Ltd, 83, 84 Ltd, 85, 85, 86, 87 Ltd, 88, 89, 91 Ltd, 92 Ltd, 93 Ltd, 125, 151, 166, 305, 357, 385, 521 Ltd, AS-592",
+          "alternative_names": "",
+          "road": "Lala Lajpatrai Marg"
+        }
+      },
+      {
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            72.80954128929103,
+            18.97720210449585
+          ]
+        },
+        "type": "Feature",
+        "properties": {
+          "area_url": "/area/hajiali/",
+          "direction": "",
+          "code": 4338,
+          "official_name": "VATSALABAI DESAI CHK",
+          "road_mr": "\u092a\u0902. \u092e\u0926\u0928 \u092e\u094b\u0939\u0928 \u092e\u093e\u0932\u0935\u093f\u092f\u093e \u092e\u093e\u0930\u094d\u0917",
+          "area_mr": "\u0939\u093e\u091c\u0940\u0905\u0932\u0940",
+          "id": 2914,
+          "display_name": "Vatsalabai Desai Chk",
+          "area": "Haji Ali",
+          "url": "/stop/vatsalabai-desai-chk_3",
+          "slug": "vatsalabai-desai-chk_3",
+          "name_mr": "\u0935\u0924\u094d\u0938\u0932\u093e\u092c\u093e\u0908 \u0926\u0947\u0938\u093e\u0908 \u091a\u094c\u0915",
+          "routes": "63, 133, 155",
+          "alternative_names": "",
+          "road": "Pt.Madan Mohan Malviya Marg"
+        }
+      },
+      {
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            72.81152183216838,
+            18.977333998584104
+          ]
+        },
+        "type": "Feature",
+        "properties": {
+          "area_url": "/area/hajiali/",
+          "direction": "",
+          "code": 993,
+          "official_name": "VATSALABAI DESAI CHK/SAHAKAR NIVAS",
+          "road_mr": "\u092a\u0902. \u092e\u0926\u0928 \u092e\u094b\u0939\u0928 \u092e\u093e\u0932\u0935\u093f\u092f\u093e \u092e\u093e\u0930\u094d\u0917",
+          "area_mr": "\u0939\u093e\u091c\u0940\u0905\u0932\u0940",
+          "id": 776,
+          "display_name": "Vatsalabai Desai Chk/Sahakar Nivas",
+          "area": "Haji Ali",
+          "url": "/stop/vatsalabai-desai-chksahakar-nivas",
+          "slug": "vatsalabai-desai-chksahakar-nivas",
+          "name_mr": "\u0935\u0924\u094d\u0938\u0932\u093e\u092c\u093e\u0907 \u0926\u0947\u0938\u093e\u0907 \u091a\u094c\u0915",
+          "routes": "AS-9, A-75 Exp, 85, 85, 87 Ltd, 89, 91 Ltd, 92 Ltd, 124, 125, 132, 155, 166, 305, 351, 357, 385, 521 Ltd, AS-592",
+          "alternative_names": "",
+          "road": "Pt.Madan Mohan Malviya Marg"
+        }
+      },
+      {
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            72.81411821049477,
+            18.986079357940383
+          ]
+        },
+        "type": "Feature",
+        "properties": {
+          "area_url": "/area/hajiali/",
+          "direction": "",
+          "code": 448,
+          "official_name": "LALA LAJPATRAI COLLEGE",
+          "road_mr": "\u0932\u093e\u0932\u093e \u0932\u091c\u092a\u0924\u0930\u093e\u0907 \u092e\u093e\u0930\u094d\u0917",
+          "area_mr": "\u0939\u093e\u091c\u0940\u0905\u0932\u0940",
+          "id": 378,
+          "display_name": "Lala Lajpatrai College",
+          "area": "Haji Ali",
+          "url": "/stop/lala-lajpatrai-college",
+          "slug": "lala-lajpatrai-college",
+          "name_mr": "\u0932\u093e\u0932\u093e \u0932\u091c\u092a\u0924\u0930\u093e\u092f \u092e\u0939\u093e\u0935\u093f\u0926\u094d\u092f\u093e\u0932\u092f",
+          "routes": "28, 28, 33, 37, 57, 81 Ltd, 81 Ltd, 83, 85, 85, 86, 88, 89, 91 Ltd, 125, 151, 166, 305, 357, 385",
+          "alternative_names": "",
+          "road": "Lala Lajpatrai Marg"
+        }
+      }
+    ]
+  },
+  "area": {
+    "code": 131,
+    "display_name": "Haji Ali",
+    "name": "HAJIALI",
+    "url": "/area/hajiali/",
+    "slug": "hajiali",
+    "id": 116,
+    "name_mr": "\u0939\u093e\u091c\u0940\u0905\u0932\u0940"
+  }
+}
+{
+  "stops": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            72.81132584833173,
+            18.977961778331164
+          ]
+        },
+        "type": "Feature",
+        "properties": {
+          "area_url": "/area/hajiali/",
+          "direction": "",
+          "code": 1127,
+          "official_name": "VATSALABAI DESAI CHK.",
+          "road_mr": "\u0915\u0947\u0936\u0935\u0930\u093e\u0935 \u0916\u093e\u0921\u0947 \u092e\u093e\u0930\u094d\u0917",
+          "area_mr": "\u0939\u093e\u091c\u0940\u0905\u0932\u0940",
+          "id": 870,
+          "display_name": "Vatsalabai Desai Chk.",
+          "area": "Haji Ali",
+          "url": "/stop/vatsalabai-desai-chk",
+          "slug": "vatsalabai-desai-chk",
+          "name_mr": "\u0935\u0924\u094d\u0938\u0932\u093e\u092c\u093e\u0907 \u0926\u0947\u0938\u093e\u0907 \u091a\u094c\u0915",
+          "routes": "77, 124, 351, 810 Ltd, 811 Ltd",
+          "alternative_names": "",
+          "road": "Keshavrao Khadey Marg"
+        }
+      },
+      {
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            72.81189413208284,
+            18.979067863224465
+          ]
+        },
+        "type": "Feature",
+        "properties": {
+          "area_url": "/area/hajiali/",
+          "direction": "",
+          "code": 447,
+          "official_name": "VATSALABAI DESAI CHK.",
+          "road_mr": "\u0932\u093e\u0932\u093e \u0932\u091c\u092a\u0924\u0930\u093e\u0907 \u092e\u093e\u0930\u094d\u0917",
+          "area_mr": "\u0939\u093e\u091c\u0940\u0905\u0932\u0940",
+          "id": 377,
+          "display_name": "Vatsalabai Desai Chk.",
+          "area": "Haji Ali",
+          "url": "/stop/vatsalabai-desai-chk_2",
+          "slug": "vatsalabai-desai-chk_2",
+          "name_mr": "\u0935\u0924\u094d\u0938\u0932\u093e\u092c\u093e\u0907 \u0926\u0947\u0938\u093e\u0907 \u091a\u094c\u0915",
+          "routes": "AS-2, AS-4, AS-9, 28, 28, 33, 37, 57, A-74 Exp, A-75 Exp, A-76 Exp, 80 Ltd, 81 Ltd, 81 Ltd, 83, 84 Ltd, 85, 85, 86, 87 Ltd, 88, 89, 91 Ltd, 92 Ltd, 93 Ltd, 125, 151, 166, 305, 357, 385, 521 Ltd, AS-592",
+          "alternative_names": "",
+          "road": "Lala Lajpatrai Marg"
+        }
+      },
+      {
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            72.80954128929103,
+            18.97720210449585
+          ]
+        },
+        "type": "Feature",
+        "properties": {
+          "area_url": "/area/hajiali/",
+          "direction": "",
+          "code": 4338,
+          "official_name": "VATSALABAI DESAI CHK",
+          "road_mr": "\u092a\u0902. \u092e\u0926\u0928 \u092e\u094b\u0939\u0928 \u092e\u093e\u0932\u0935\u093f\u092f\u093e \u092e\u093e\u0930\u094d\u0917",
+          "area_mr": "\u0939\u093e\u091c\u0940\u0905\u0932\u0940",
+          "id": 2914,
+          "display_name": "Vatsalabai Desai Chk",
+          "area": "Haji Ali",
+          "url": "/stop/vatsalabai-desai-chk_3",
+          "slug": "vatsalabai-desai-chk_3",
+          "name_mr": "\u0935\u0924\u094d\u0938\u0932\u093e\u092c\u093e\u0908 \u0926\u0947\u0938\u093e\u0908 \u091a\u094c\u0915",
+          "routes": "63, 133, 155",
+          "alternative_names": "",
+          "road": "Pt.Madan Mohan Malviya Marg"
+        }
+      },
+      {
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            72.81152183216838,
+            18.977333998584104
+          ]
+        },
+        "type": "Feature",
+        "properties": {
+          "area_url": "/area/hajiali/",
+          "direction": "",
+          "code": 993,
+          "official_name": "VATSALABAI DESAI CHK/SAHAKAR NIVAS",
+          "road_mr": "\u092a\u0902. \u092e\u0926\u0928 \u092e\u094b\u0939\u0928 \u092e\u093e\u0932\u0935\u093f\u092f\u093e \u092e\u093e\u0930\u094d\u0917",
+          "area_mr": "\u0939\u093e\u091c\u0940\u0905\u0932\u0940",
+          "id": 776,
+          "display_name": "Vatsalabai Desai Chk/Sahakar Nivas",
+          "area": "Haji Ali",
+          "url": "/stop/vatsalabai-desai-chksahakar-nivas",
+          "slug": "vatsalabai-desai-chksahakar-nivas",
+          "name_mr": "\u0935\u0924\u094d\u0938\u0932\u093e\u092c\u093e\u0907 \u0926\u0947\u0938\u093e\u0907 \u091a\u094c\u0915",
+          "routes": "AS-9, A-75 Exp, 85, 85, 87 Ltd, 89, 91 Ltd, 92 Ltd, 124, 125, 132, 155, 166, 305, 351, 357, 385, 521 Ltd, AS-592",
+          "alternative_names": "",
+          "road": "Pt.Madan Mohan Malviya Marg"
+        }
+      },
+      {
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            72.81411821049477,
+            18.986079357940383
+          ]
+        },
+        "type": "Feature",
+        "properties": {
+          "area_url": "/area/hajiali/",
+          "direction": "",
+          "code": 448,
+          "official_name": "LALA LAJPATRAI COLLEGE",
+          "road_mr": "\u0932\u093e\u0932\u093e \u0932\u091c\u092a\u0924\u0930\u093e\u0907 \u092e\u093e\u0930\u094d\u0917",
+          "area_mr": "\u0939\u093e\u091c\u0940\u0905\u0932\u0940",
+          "id": 378,
+          "display_name": "Lala Lajpatrai College",
+          "area": "Haji Ali",
+          "url": "/stop/lala-lajpatrai-college",
+          "slug": "lala-lajpatrai-college",
+          "name_mr": "\u0932\u093e\u0932\u093e \u0932\u091c\u092a\u0924\u0930\u093e\u092f \u092e\u0939\u093e\u0935\u093f\u0926\u094d\u092f\u093e\u0932\u092f",
+          "routes": "28, 28, 33, 37, 57, 81 Ltd, 81 Ltd, 83, 85, 85, 86, 88, 89, 91 Ltd, 125, 151, 166, 305, 357, 385",
+          "alternative_names": "",
+          "road": "Lala Lajpatrai Marg"
+        }
+      }
+    ]
+  },
+  "area": {
+    "code": 131,
+    "display_name": "Haji Ali",
+    "name": "HAJIALI",
+    "url": "/area/hajiali/",
+    "slug": "hajiali",
+    "id": 116,
+    "name_mr": "\u0939\u093e\u091c\u0940\u0905\u0932\u0940"
+  }
+}
+#+END_EXAMPLE
+
+** Disclaimer
+   The information here is correct uo to the knowledge of author and may not be exhausted.This page will get frequently updated, so please check regularly
+
+
+
+
+
+
+
+
+
+
+
+
