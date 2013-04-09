@@ -350,16 +350,4 @@ Gives you
 #+END_EXAMPLE
 
 ** Disclaimer
-   The information here is correct uo to the knowledge of author and may not be exhausted.This page will get frequently updated, so please check regularly
-
-
-
-
-
-
-
-
-
-
-
-
+   The information here is correct uo to the knowledge of author and may not be exhaustive.This page will get frequently updated, so please check regularly
