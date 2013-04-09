@@ -1,4 +1,3 @@
-
 * Before troubleshooting
 
 Whenever SMS services goes down on +91.96195.24420, call this Fire Brigade and run through the steps as below:
@@ -56,7 +55,7 @@ ps aux | grep "runrouter"
 #+BEGIN_EXAMPLE
 pid kill <pid>
 #+END_EXAMPLE
-   Make sure that the process is gone, by running the find command
+   Make sure that the process is gone, by running the ps aux command
    said above once more.If it still appears, make sure you have stopped supervisor.
 ** Minicom procedures
    Now we troubleshoot through minicom
@@ -125,3 +124,5 @@ pid kill <pid>
   someone who knows and is experienced with the procedures.
 
   I will also be putting pictures of the setup later
+* Mailing List
+If any doubts or questions, please send e mail on mailing list for further clarification
