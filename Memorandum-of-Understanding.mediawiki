@@ -14,6 +14,7 @@ This [[Memorandum of Understanding]] is inclusive of the [[Project Agreement]] s
 * Subhodip Biswas
 * Ganesh Gajare
 * Johnson Chetty
+* Kabir Kukreti
 
 = ChaloBEST Entity = 
 * From January to April 2012, ChaloBEST will be funded by an implementation grant from [http://iihs.co.in Indian Institute of Human Settlements (IIHS)]. The receiving entity for this grant will be [http://sparcsys.com Sparc Systems Ltd.], one of the founding partners of ChaloBEST.  
