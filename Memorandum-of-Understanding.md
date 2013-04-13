@@ -2,7 +2,7 @@ Signed on 14 January 2012, Updated 22 February 2012 and 21 July 2012
 
 This [[Memorandum of Understanding]] is inclusive of the [[Project Agreement]] signed in July 2011 to govern the collaboration. All recipients of funding and recognised partners of ChaloBEST agree to abide by the terms and conditions stated in the [[Project Agreement]] as well as those stated below. 
 
-= Partners to Agreement = 
+Partners to Agreement
 * Shekhar Krishnan, [http://topomancy.com Topomancy LLC] 
 * Sanjay Bhangar, [http://camputer.org CAMP (Critical Arts & Media Practice)]
 * Dr G. Nagarjuna, [http://gnowledge.org Gnowledge Lab], [http://www.hbcse.tifr.res.in Homi Bhabha Centre for Science Education]
