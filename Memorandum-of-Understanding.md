@@ -1,14 +1,18 @@
-This [[Memorandum of Understanding]] is inclusive of the [[Project Agreement]] signed in July 2011 to govern the collaboration. All recipients of funding and recognised partners of ChaloBEST agree to abide by the terms and conditions stated in the [[Project Agreement]] as well as those stated below. 
+This [[Memorandum of Understanding]] is inclusive of the [[Project Agreement]] signed in July 2011 to govern the ChaloBEST collaboration. 
 
-# Partners to Agreement
+This MoU was first signed in January 2012 to govern expenditure of the IIHS Sankranti Transform Urban India prize and grant won by ChaloBEST in November 2011. Since then new signatories have joined in July and December 2012 and April 2013. 
+
+All individuals recipients of funding and recognised partners of ChaloBEST agree to abide by the terms and conditions stated as stated below. 
+
+# ChaloBEST Partners
 * Shekhar Krishnan, [http://topomancy.com Topomancy LLC] 
 * Sanjay Bhangar, [http://camputer.org CAMP (Critical Arts & Media Practice)]
 * Dr G. Nagarjuna, [http://gnowledge.org Gnowledge Lab], [http://www.hbcse.tifr.res.in Homi Bhabha Centre for Science Education]
 * Puneet Neb and Jude Terence D'Souza, [http://sparcsys.com Sparc Systems Ltd]
 * Jamie Taleyarkhan, [http://mgtech.in MacGregor TechKnowlogy Pvt Ltd]
+* Chitra Venkataramani
 * Arun Ganesh and Yuvi Panda, [http://busroutes.in BusRoutes.In]
 * Swapnil Hajare, [http://indictranstech.com New IndicTrans Technologies Pvt Ltd]
-* Chitra Venkataramani
 * Subhodip Biswas
 * Ganesh Gajare
 * Johnson Chetty
