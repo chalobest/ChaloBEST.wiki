@@ -2,7 +2,7 @@ This [[Memorandum of Understanding]] is inclusive of the [[Project Agreement]] s
 
 This MoU was first signed in January 2012 to govern expenditure of the IIHS Sankranti Transform Urban India prize and grant won by ChaloBEST in November 2011. Since then new signatories have joined in July and December 2012 and April 2013. 
 
-All individuals recipients of funding and recognised partners of ChaloBEST agree to abide by the terms and conditions stated as stated below. 
+All individuals recipients of funding and recognised partners of ChaloBEST agree to abide by the terms and conditions as stated below. 
 
 # ChaloBEST Partners
 * Shekhar Krishnan, [http://topomancy.com Topomancy LLC] 
