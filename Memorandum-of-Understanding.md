@@ -5,14 +5,14 @@ This MoU was first signed in January 2012 to govern expenditure of the IIHS Sank
 All individuals recipients of funding and recognised partners of ChaloBEST agree to abide by the terms and conditions as stated below. 
 
 # ChaloBEST Partners
-* Shekhar Krishnan, [http://topomancy.com Topomancy LLC] 
-* Sanjay Bhangar, [http://camputer.org CAMP (Critical Arts & Media Practice)]
-* Dr G. Nagarjuna, [http://gnowledge.org Gnowledge Lab], [http://www.hbcse.tifr.res.in Homi Bhabha Centre for Science Education]
-* Puneet Neb and Jude Terence D'Souza, [http://sparcsys.com Sparc Systems Ltd]
-* Jamie Taleyarkhan, [http://mgtech.in MacGregor TechKnowlogy Pvt Ltd]
+* Shekhar Krishnan, http://topomancy.com Topomancy LLC 
+* Sanjay Bhangar, http://camputer.org CAMP (Critical Arts & Media Practice)
+* Dr G. Nagarjuna, http://gnowledge.org Gnowledge Lab, http://www.hbcse.tifr.res.in Homi Bhabha Centre for Science Education
+* Puneet Neb and Jude Terence D'Souza, http://sparcsys.com Sparc Systems Ltd
+* Jamie Taleyarkhan, http://mgtech.in MacGregor TechKnowlogy Pvt Ltd
 * Chitra Venkataramani
-* Arun Ganesh and Yuvi Panda, [http://busroutes.in BusRoutes.In]
-* Swapnil Hajare, [http://indictranstech.com New IndicTrans Technologies Pvt Ltd]
+* Arun Ganesh and Yuvi Panda, http://busroutes.in BusRoutes.In
+* Swapnil Hajare, http://indictranstech.com New IndicTrans Technologies Pvt Ltd
 * Subhodip Biswas
 * Ganesh Gajare
 * Johnson Chetty
