@@ -36,12 +36,17 @@ application instance at [[http://sms.chalobest.in]]
 * [[User Studies]] for usability research and design concepts from [[UserINNOV | http://userinnov.com]].
 * [[Graphic Design]] for notes and ideas on overall graphic design and principles of ChaloBEST.
 
-# Proposals & Agreements
+# Proposals & Official Stuff
+## Grant Applications
+* [[UNHabitatYouthFund]] for our draft application to the UN Habitat Youth Fund grant programme, April 2013. 
+* [[Sankranti Proposal]] for our first prize-winning pitch in the Sankranti Transform Urban India | http://transformurbanindia.com at the India Urban Conference http://iuc2011.in, November 2011.
+* [[Mobiles4Good]] for our short-listed entry to the Vodafone Mobiles4Good http://mobilesforgood.mbillionth.in/ competition, April 2012, which we did not win. 
+* [[The Problem]]: "Sustainable Mobility in Mumbai", our original and first problem statement from October 2011. 
+* [[The Solution]]: "Free & Open Source SMS, Web, Android, Print Media", our proposed answer to the problem, from October 2011. 
+
+## Memorandums & Agreements
 * [[Memorandum of Understanding]] by the project partners in January 2012, updated to October 2012.
-* [[Mobiles4Good]] for our short-listed entry to the [[Vodafone Mobiles4Good | http://mobilesforgood.mbillionth.in/]] competition, April 2012.
-* [[The Problem]]: "Sustainable Mobility in Mumbai", our problem statement from October 2011. 
-* [[The Solution]]: "Free & Open Source SMS, Web, Android, Print Media", our proposed answer, from October 2011. 
-* [[Sankranti Proposal]] for our first prize-winning pitch in the [[Sankranti Transform Urban India | http://transformurbanindia.com]] at the [[India Urban Conference | http://iuc2011.in]], November 2011.
+* [[Project Agreement]] by the partners in July 2011, now subsumed and superseded by the [[Memorandum of Understanding]] in January 2012.
 
 
 # Studio & Workshop Notes
@@ -53,7 +58,6 @@ earlier known as SMS-BEST, in January 2011.
 # Old & Outdated Stuff
 * [[Old SMS How To]] for SMS instructions in multiple languages, outdated since we simplified syntax in Feb 2012. 
 * [[SmartShehar Dev]] for feedback and reports on the proprietary app developed by Chetan Temkar, [[SmartShehar |http://smartshehar.com]] with ChaloBEST support from July to December 2011.
-* [[Project Agreement]] by the partners in July 2011, now subsumed and superseded by the [[Memorandum of Understanding]] in January 2012.
 * [[LED Displays]] for a project proposal on SMS and web-enabled LED displays powered by ChaloBEST
 services.
 * [[Older Stuff]] for outdated documentation and notes on the project from early 2011 when we got started. 
