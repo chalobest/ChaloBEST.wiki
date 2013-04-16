@@ -50,7 +50,7 @@ Public agencies have been slow to adopt new strategies for engaging commuters, e
 We aim to empower citizens through mobile technologies by providing up-to-date transit and routing information across the digital divide of SMS, web, smartphone, print and word-of-mouth media. Our approach is based on youth leadership, community participation, open and public data shared by official bodies, and free and open source software which can be deployed at marginal cost. 
 
 ## D4. Outcomes
-** Please give a short description (less than 1000 characters) of the immediate outcomes of your project. The outcomes are the effects or changes that your project intends to bring about among the target group or in the community. Please indicate how you intend to evaluate these outcomes.**
+**Please give a short description (less than 1000 characters) of the immediate outcomes of your project. The outcomes are the effects or changes that your project intends to bring about among the target group or in the community. Please indicate how you intend to evaluate these outcomes.**
 
 We aim for more efficient and increased usage of public transportation in Mumbai through testing and feedback on ChaloBEST apps and services by a selected beta tester community first, scaling up to the commuting public at large. Our registration and tracking systems for ChaloBEST users will allow us to store and analyse their queries and usage patterns for evaluating the efficacy of our prototypes. 
 
