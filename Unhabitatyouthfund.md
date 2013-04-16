@@ -13,7 +13,7 @@ All of our funded work to date has been performed by students, part-time contrib
 
 ChaloBEST uses technology to bridge the digital divide in urban transportation, by promoting use of public transit by the majority of citizens without access to private vehicles. ChaloBEST aims to reduce costs of travel, revitalise our environment and public spaces, and end growing class divisions in mobility in Indian cities. 
 
-#B2. Facilitating Organisation
+## B2. Facilitating Organisation
 **Please give a short description of the facilitating organization’s mission (Max 50 words)**
 
 FSF India strives to ensure that free and open source software (FOSS) forms a genuine and viable alternative to proprietary software for all kinds of applications. Our mission is pursued via computing in Indian languages, building educational infrastructure, and  providing platforms for citizens and communities to build solutions using FOSS. 
