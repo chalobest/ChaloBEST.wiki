@@ -43,7 +43,7 @@ All of our voluntary and funded work to date has been performed by students, par
 
 Our problem is defined by a simple question faced by urban citizens on an everyday basis -- “how do I get to my destination?”. How this question is answered in every developing city will determine the sustainability and social justice of urban environments and economies for decades to come, with effects on everything from resource consumption to climate change. 
 
-In developing cities, growing wealth and rapid increase in vehicle ownership has led to increased traffic congestion, pollution, and everyday stress in public spaces. “Car culture” has overtaken public transit, especially for aspiring middle-class youth, contirbuting to neglect of civic infrastructure and increasing inequalities in access to mobility. 
+In developing cities, growing wealth and rapid increase in vehicle ownership has led to increased traffic congestion, pollution, and everyday stress in public spaces. “Car culture” has overtaken public transit, especially for aspiring middle-class youth, leading to neglect of civic infrastructure and increasing inequalities in access to mobility. 
 
 Public agencies have been slow to adopt new strategies for engaging commuters, especially through public information and mobile technologies. To solve this problem, for the “hardware” of routes, busses, trains, roads and stops, ChaloBEST makes “software” for communicating up-to-date transit information and interacting between commuters and transit agencies. 
 
@@ -97,7 +97,7 @@ We also run the risk that we may no longer continue receiving and sharing data w
 ## D9. Innovation
 **Please give a short description (less than 1000 characters) of why your project is different from other projects. Please indicate how the new ideas, methods or technologies you are using will add value to the project.**
 
-ChaloBEST is designed to be replicable and scalable at low or no capital costs, using open source software, generic server and telecom infrastructure, and free documentation available online. Almost our entire funding outlay has been on paying people, growing a community of young developers and designers by providing opportunities for paid work in the public good. 
+ChaloBEST is designed to be a low-cost, youth-driven technology resource for use in Mumbai and any developing city. Since we work with open data, free software, and generic hardware, almost our entire funding outlay has been on paying people, growing a community of young developers and designers by providing opportunities for paid work in the public good. 
 
 We build an ecosystem to foster collaboration between citizens, technologists and officials. ChaloBEST works on existing devices using open standards, rather than creating closed systems like most commercial proprietary products. Our work is based on state-of-the-art open source projects used all over the world, and can be transferred to other developing cities in India and the South with marginal investment. 
 
