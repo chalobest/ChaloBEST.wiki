@@ -11,7 +11,7 @@ All of our funded work to date has been performed by postgraduate students, part
 ## C5. Targetting Disadvantaged Youth
 **Does the project specifically target disadvantaged young people aged 15-32 years? If yes, please describe type of disadvantage how: (Max 50 words)**
 
-ChaloBEST uses technology to bridge the digital divide in urban mobility, by providing information on public transit for the majority of citizens in their own languages and media. ChaloBEST aims to end growing class divisions in public transportation in Mumbai using low-cost technologies and free and open strategies to reclaim pride in public transit and  justice in urban mobility. 
+ChaloBEST uses technology to bridge the digital divide in developing cities, by providing information on public transit for the majority of citizens, both urban poor and elites. ChaloBEST aims to end growing class and ability divisions in urban transportation with low-cost and user-friendly tools which work with multiple languages, media and devices. Our objective is ensuring transportation justice by popularising public transit, easing financial pressures on poor and disadvantaged families. 
 
 ## B2. Facilitating Organisation
 **Please give a short description of the facilitating organization’s mission (Max 50 words)**
