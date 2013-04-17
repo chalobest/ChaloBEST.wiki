@@ -6,12 +6,12 @@ ChaloBEST is an multi-disciplinary collaboration of developers, designers, resea
 ## A6. Youth Involvement
 **Do young people aged 15-32 years take part in the governance of the organization and the management of its activities? If yes, please describe how: (Max 50 words)**
 
-All of our funded work to date has been performed by students, part-time contributors and hackers in their late twenties and early thirties. ChaloBEST is managed through consensus-based decision-making on our mailing list, code repository and issue tracker. All team members are party to a memorandum signed in January 2012. 
+All of our funded work to date has been performed by postgraduate students, part-time contributors and hackers in their late twenties and early thirties. ChaloBEST is managed through non-hierarchical consensus, and is led by young developers and designers. All team members undertaking paid work are signatories to a memorandum which has guided our governance and decision-making since June 2011. 
 
 ## C5. Targetting Disadvantaged Youth
 **Does the project specifically target disadvantaged young people aged 15-32 years? If yes, please describe type of disadvantage how: (Max 50 words)**
 
-ChaloBEST uses technology to bridge the digital divide in urban transportation, by promoting use of public transit by the majority of citizens without access to private vehicles. ChaloBEST aims to reduce costs of travel, revitalise our environment and public spaces, and end growing class divisions in mobility in Indian cities. 
+ChaloBEST uses technology to bridge the digital divide in urban mobility, by providing information on public transit for the majority of citizens in their own languages and media. ChaloBEST aims to end growing class divisions in public transportation in Mumbai using low-cost technologies and free and open strategies to reclaim pride in public transit and  justice in urban mobility. 
 
 ## B2. Facilitating Organisation
 **Please give a short description of the facilitating organization’s mission (Max 50 words)**
