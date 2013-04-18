@@ -8,15 +8,15 @@ ChaloBEST is an multi-disciplinary collaboration of developers, designers, resea
 
 All of our funded work to date has been performed by postgraduate students, part-time contributors and hackers in their late twenties and early thirties. ChaloBEST is managed through non-hierarchical consensus, and is led by young developers and designers. All team members undertaking paid work are signatories to a memorandum which has guided our governance and decision-making since June 2011. 
 
-## C5. Targetting Disadvantaged Youth
-**Does the project specifically target disadvantaged young people aged 15-32 years? If yes, please describe type of disadvantage how: (Max 50 words)**
-
-ChaloBEST uses technology to bridge the digital divide in developing cities, by providing information on public transit for the majority of citizens, both urban poor and elites. ChaloBEST aims to end growing class and ability divisions in urban mobility with low-cost and user-friendly tools which work with multiple languages, media and devices. Our objective is transportation justice by making sustainable transit as aspirational as private vehicles, easing financial pressures on poor families. 
-
 ## B2. Facilitating Organisation
 **Please give a short description of the facilitating organization’s mission (Max 50 words)**
 
 FSF India strives to ensure that free and open source software (FOSS) forms a genuine and viable alternative to proprietary software for all kinds of applications. Our mission is pursued via computing in Indian languages, building educational infrastructure, and  providing platforms for citizens and communities to build solutions using FOSS. 
+
+## C5. Targetting Disadvantaged Youth
+**Does the project specifically target disadvantaged young people aged 15-32 years? If yes, please describe type of disadvantage how: (Max 50 words)**
+
+ChaloBEST uses technology to bridge the digital divide in developing cities, by providing information on public transit for the majority of citizens, both urban poor and elites. ChaloBEST aims to end growing class and ability divisions in urban mobility with low-cost, user-friendly tools via multiple languages, media and devices. Our objective is transportation justice by making public transit both sustainable and aspirational, easing financial pressures on poor families. 
 
 ## D1. Goal of project
 **Please give a short description of the overall, long-term, development goal towards which the project is expected to contribute. (Max 500 characters)**
@@ -52,7 +52,7 @@ We aim to empower citizens through mobile technologies by providing up-to-date t
 ## D4. Outcomes
 **Please give a short description (less than 1000 characters) of the immediate outcomes of your project. The outcomes are the effects or changes that your project intends to bring about among the target group or in the community. Please indicate how you intend to evaluate these outcomes.**
 
-We aim for more efficient and increased usage of public transportation in Mumbai through testing and feedback on ChaloBEST apps and services by a selected beta tester community first, scaling up to the commuting public at large. Our registration and tracking systems for ChaloBEST users will allow us to store and analyse their queries and usage patterns for evaluating the efficacy of our prototypes. 
+We aim for more efficient and increased usage of public transportation in Mumbai through testing and feedback on ChaloBEST apps and services by a selected beta tester community first, scaling up to the commuting public at large. Our registration and tracking systems for ChaloBEST users will allow us to store and analyse their usage and travel patterns for evaluating the efficacy of our prototypes. 
 
 We also aim to promote greater consciousness and participation of citizens in public infrastructure, by closing the knowledge gap between official transit agencies and the average commuter-citizen on the street. Through our beta tester programme and public media campaign (see Activities below) we will disseminate media to promote our services, solicit feedback, and monitor progress via ChaloBEST and popular social media, blogging and networking sites. 
 
@@ -79,7 +79,7 @@ We will evaluate results and efficacy of these outputs based on numbers and qual
 ## D7. Organizational capacity
 **Please give a short description (less than 1000 characters) of your organizations ability to successfully complete the project, including your ability to coordinate staff and volunteers, manage and account for money, and evaluate and report on your project. Please indicate any previous experience in managing projects and any support you expect to receive from partner organizations.**
 
-ChaloBEST has been in existence since Jan 2011 and since then has received more than USD $10,000 in funds for succesful completion of project deliverables. Our team of partners comprises fifteen core members of different age groups, of whom eleven are below the age of 32, many of whom have studied or worked together. 
+ChaloBEST has been in existence since Jan 2011 and since then has received more than USD $12,500 in funds for succesful completion of project deliverables. Our team of partners comprises fifteen core members of different age groups, of whom eleven are below the age of 32, many of whom have studied or worked together. 
 
 We run a mailing list with around fifty subscribers where decisions, plans and ideas are circulated to a wider community. Work is decentralised and based on voluntary interest. We are governed by a partner memorandum since June 2011, revised subsequently in January 2012, to which anyone undertaking paid work must be signatory. 
 
@@ -103,7 +103,6 @@ We build an ecosystem to foster collaboration between citizens, technologists an
 
 We aim to serve all classes of users, in multiple languages, both with and without data connections, with either basic mobiles and smartphones. This approach is meant to reach a wide spectrum of commuters across the social and digital divide. 
 
-
 ## D10. Sustainability
 **Please give a short description (less than 1000 characters) of how the project will continue to operate when the grant from the Indian Youth Fund is finished. Please identify alternative sources of funding such as potential donors, income generated by the project, participation fees, etc.**
 
@@ -116,9 +115,9 @@ Please refer “Additional Financing” below for more information on our previo
 ## D11. Partnerships (if applicable). 
 **Please give a short description (less than 1000 characters) of how you plan to involve the local government, private enterprises or other non-governmental organizations in the project and how their participation will add value to the project.** 
 
-ChaloBEST would not be possible without BEST. Our project is based on the data shared quarterly with us by Brihanmumbai Electric Supply & Transport Undertaking since Jan 2011. Over two year we have analysed their datasets, built processes to augment and transform them into open data and web services, and established a feedback loop with their officials. 
+ChaloBEST would not be possible without BEST. Our project is based on the data shared quarterly with us by Mumbai's municipal bus and transit agency since Jan 2011. Over two years we have analysed their datasets, built processes to augment and transform them into open data and web services, and established a feedback loop with their officials. 
 
-This spirit of free and open information technology is our basis at the Gnowledge Lab, HBCSE/TIFR, where we have studied and worked for over ten years. Our open-door learning studio has attracted a wide range of skills, ideas and partnerships to ChaloBEST. 
+This spirit of free and open information technology is the basis of our work at Gnowledge Lab, HBCSE/TIFR, where we have studied and worked for over ten years. Our open-door learning studio has attracted a wide range of skills, ideas and partnerships to ChaloBEST. 
 
 These include individuals in social sciences, design, and technology; companies like Sparc Systems in hardware design, MacGregor Tech for Android apps, Topomancy in geospatial mapping; and NGOs like CAMP, FSF India and OpenStreetMap India community. We also work with New IndicTrans in Pune and BusRoutes.In in Chennai/Bangalore who also build free and open tools for public transit. 
 
@@ -126,9 +125,53 @@ These include individuals in social sciences, design, and technology; companies 
 ## D12. Additional Financing (if applicable) 
 **Please indicate whether you expect the project to receive additional financing from other donors or through self-financing. Please list the donors and the amount of money they will be contributing to the project (less than 1000 characters).**
 
+We expect that ChaloBEST will continue sustaining itself through support we have achieved since the start of the project in January 2011 at HBCSE/TIFR in Mumbai. Our alpha prototype stage from Feb to Oct 2012 was supported by our first-prize award and grant in the Sankranti Transform Urban India student competition, sponsored by the Indian Institute for Human Settlements (IIHS). 
 
-We expect that ChaloBEST will continue sustaining itself through support we have achieved since the start of the project in January 2011 at HBCSE/TIFR in Mumbai. Our prototype design stage from Feb to Oct 2012 was supported by our first-prize award and grant in the Sankranti Transform Urban India student competition, sponsored by the Indian Institute for Human Settlements (IIHS). 
+We support ongoing development on a daily rate system for team members to volunteer their time, paid by small donations from companies like Sparc Systems Ltd, Topomancy LLC and individuals who believe in ChaloBEST. 
 
-We support ongoing development on a daily rate system for team members to volunteer their time, paid by small donations from companies like Sparc Systems Ltd, Topomancy LLC and individuals who believe in ChaloBEST. Since our last grant ended in Nov 2012, we have been able to raise USD $350-500 per month from micro-donations, and will continue doing so towards the public beta. 
+Since our IIHS prize/grant ended in Nov 2012, we have been able to raise USD $350-500 per month from micro-donations, and will continue doing so until our next major grant. ChaloBEST is also under consideration for further incubation from IIHS for a minimum of USD $10,000 for six months in 2013. We are also in talks with several private donors in Mumbai for similar support later this year. 
 
-We are also under consideration for further incubation from IIHS for a minimum of USD $10,000 for six months, and in talk with two private donors in Mumbai for similar support. 
+## E1. Previous projects implemented 
+**(Background Information) on prior work**
+
+### Gnowledge.org
+**Donors: Homi Bhabha Centre for Science Education, Tata Institute of Fundamental Research**
+**Year Completed: 2010**
+
+1.  Development of Learning Studios: curated DVD including the best of free software for education
+2. Conducting workshops for teachers and students all over India. 
+3. Development of gnowsys: http://gnu.org/software/gnowsys
+4. coordinating the metaStudio.org project: http:://beta.metaStudio.org
+5. training young undergraduate students in free software through internships 
+6. Providing hackerspace to interested people in the community to collaboratively develop socially useful ICT projects. 
+7. Collaborative Undergraduate Biology Education (http://cube.metaStudio.org)
+
+### BusRoutes.In
+**Donors: Self-Financed by Volunteers and Community**
+**Year Completed: 2010**
+
+1. Chennai's first online bus trip planner and route explorer using free and open source tools. 
+2. Crowd-sourced georeferencing of 1,500 bus stop locations in Chennai published online for reuse.
+3. Providing feedback to Chennai transit agencies on erroneous data released online.
+4. Creation and improvement of open map data for Chennai city using community-contributed maps from OpenStreetMap.
+5. Creation of multiple map assets using the collected route data such as public transit density maps, transit diagrams and infographics, and bus stop panel design.
+
+### Pad.Ma
+**Donors: HIVOS-India, CAMP, Foundation for Arts Initiatives**
+**Year Completed: 2009**
+
+1. Online archive of densely annotated video materials, public available for crowd-sourcing on http://pad.ma
+ 2. Contains over 2,000 videos and 1,000 hours of annotated, text-searchable video logs.
+2. Won an Honorary Mention in the Prix Ars Electronica Digital Communities, 2009.
+3. Software being used to power public video archives in Mumbai, Cairo and Brussels.
+4. Now deployed on IndianCine.Ma historical film archive of historic Indian cinema http://indiancine.ma.
+
+### 4. PuneBusGuide.org
+**Donors: Janwani and Pune and Pimpri-Chichwad Bus Agencies**
+**Year Completed: 2010**
+
+1. Digitisation of 3500_ bus stop locations surveyed by GPS.
+2. Digitisation of schedules for Pune and Pimpri-Chinchwad of 400+ routes 18,000 trips daily.
+3. Development of route-finder portal (http://punebusguide.org) providing printable route-wise and stop-wise time tables.
+4. Customisation of OpenTripPlanner (http://opentripplanner.org/) multi-modal routing for Pune and localisation of interfaces into Marathi language.
+5. Creation of schedule data in GTFS format, submission to Google and integration with Google Maps/Transit for Pune. 
