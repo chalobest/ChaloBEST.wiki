@@ -134,10 +134,11 @@ We support ongoing development on a daily rate system for team members to volunt
 Since our IIHS prize/grant ended in Nov 2012, we have been able to raise USD $350-500 per month from micro-donations, and will continue doing so until our next major grant. ChaloBEST is also under consideration for further incubation from IIHS for a minimum of USD $10,000 for six months in 2013. We are also in talks with several private donors in Mumbai for similar support later this year. 
 
 ## E1. Previous projects implemented 
-**(Background Information) on prior work**
+**(Background Information) on prior work and projects completed**
 
-### Gnowledge.org
+### 1. Gnowledge.org
 **Donors: Homi Bhabha Centre for Science Education, Tata Institute of Fundamental Research**
+
 **Year Completed: 2010**
 
 1.  Development of Learning Studios: curated DVD including the best of free software for education
@@ -148,8 +149,9 @@ Since our IIHS prize/grant ended in Nov 2012, we have been able to raise USD $35
 6. Providing hackerspace to interested people in the community to collaboratively develop socially useful ICT projects. 
 7. Collaborative Undergraduate Biology Education (http://cube.metaStudio.org)
 
-### BusRoutes.In
+### 2. BusRoutes.In
 **Donors: Self-Financed by Volunteers and Community**
+
 **Year Completed: 2010**
 
 1. Chennai's first online bus trip planner and route explorer using free and open source tools. 
@@ -158,8 +160,9 @@ Since our IIHS prize/grant ended in Nov 2012, we have been able to raise USD $35
 4. Creation and improvement of open map data for Chennai city using community-contributed maps from OpenStreetMap.
 5. Creation of multiple map assets using the collected route data such as public transit density maps, transit diagrams and infographics, and bus stop panel design.
 
-### Pad.Ma
+### 3. Pad.Ma
 **Donors: HIVOS-India, CAMP, Foundation for Arts Initiatives**
+
 **Year Completed: 2009**
 
 1. Online archive of densely annotated video materials, public available for crowd-sourcing on http://pad.ma
@@ -170,6 +173,7 @@ Since our IIHS prize/grant ended in Nov 2012, we have been able to raise USD $35
 
 ### 4. PuneBusGuide.org
 **Donors: Janwani and Pune and Pimpri-Chichwad Bus Agencies**
+
 **Year Completed: 2010**
 
 1. Digitisation of 3500_ bus stop locations surveyed by GPS.
