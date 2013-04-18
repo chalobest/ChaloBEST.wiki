@@ -1,3 +1,5 @@
+See below for the major sections of ChaloBEST's application to the [UN Habitat Youth Fund 2013](http://www.unhabitat.org/content.asp?cid=7901&catid=637&typeid=24&subMenuId=0) grant competition. Comments, edits and feedback most welcome until the deadline on **Saturday 20 April 2013**. 
+
 ## A4. Mission Statement
 **Please give a short description of the applicant organization’s mission (max 50 words)**
 
