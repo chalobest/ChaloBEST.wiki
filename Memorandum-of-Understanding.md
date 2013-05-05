@@ -19,6 +19,8 @@ All individuals recipients of funding and recognised partners of ChaloBEST agree
 * Kabir Kukreti
 * Karen Menezes
 * Anisha Thomas
+
+
 # ChaloBEST Entity
 * From January to April 2012, ChaloBEST will be funded by an implementation grant from [http://iihs.co.in Indian Institute of Human Settlements (IIHS)]. The receiving entity for this grant will be [http://sparcsys.com Sparc Systems Ltd.], one of the founding partners of ChaloBEST.  
 * During the start-up period we will explore registration of the trademark for ChaloBEST and assign it to Sparc Systems Ltd, pending transfer to a new ChaloBEST entity. 
