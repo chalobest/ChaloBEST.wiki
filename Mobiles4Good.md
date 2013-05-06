@@ -16,7 +16,7 @@ Despite this revolution in mobile connectivity, essential data about urban mobil
 
 We see mobiles as tools to re-imagine transportation systems as social networks, empower commuters as citizens, and make public transit agencies more user-friendly, transparent and efficient. Since November 2011, ChaloBEST has been supported by the Indian Institute for Human Settlements, as first prize winners in the “Sankranti” Transform Urban India student competition. 
 
-**6. Select the core technology categories/providers **
+**6. Select the core technology categories/providers**
 
 * Mobile content aggregators
 * Mobile/mobility application developers
@@ -25,7 +25,7 @@ We see mobiles as tools to re-imagine transportation systems as social networks,
 
 # Part II. Technical Details 
 
-**7. Technical description of the project (product/services/platform) (LESS THAN 200 WORDS) **
+**7. Technical description of the project (product/services/platform) (LESS THAN 200 WORDS)**
 
 **Hardware:**
 * PC AMD64 QuadCore Server
@@ -63,43 +63,43 @@ We see mobiles as tools to re-imagine transportation systems as social networks,
 * Android (1.6-4.0)
 * J2ME/Java
 
-**Edition & Pricing (editions tailored for the demanding needs of small to large size businesses from different industries) **
+**Edition & Pricing (editions tailored for the demanding needs of small to large size businesses from different industries)**
 
 Application and use is free of cost to all users. 
 
-**Coverage Area **
+**Coverage Area**
 
 Initially covering Greater Mumbai, Navi Mumbai, Thane, Mira-Bhayander. All tools, services and frameworks will be made generic and open-source for use in other cities. 
 
-**Value Added Services, if any **
+**Value Added Services, if any**
 
 * Multi-Modal Routing
 * Location-Based Services
 * Public Participation through Crowdsourcing
 * Social Networking Integration
 
-**Service & Support (in terms of software, or hardware, if applicable) **
+**Service & Support (in terms of software, or hardware, if applicable)**
 
 N/A
 
-**8. Installation Procedure/Technical Requirements of the project (product/app) for testing by Jury (e.g. User Name & Password/steps/special browser/plug-in/Device/any other information required to access and test the product/project) **
+**8. Installation Procedure/Technical Requirements of the project (product/app) for testing by Jury (e.g. User Name & Password/steps/special browser/plug-in/Device/any other information required to access and test the product/project)**
 
 Please see links and instructions at our website http://chalobest.in 
 
 # Part III. Product/Project Data & Details 
 
-**9. Timelines **
+**9. Timelines**
 * Date when Project Conceived: January 2011
 * Launch Date of the Project: April 2011
 * Project Completion Date: Ongoing 
 
-**Important Timelines: **
+**Important Timelines:**
 * November 2011: Sankranti Transform Urban India First Prize Award
 * February 2012: Start of Sankranti Implementation Grant
 * July 2012: Completion of Implementation (Expected)
 * August 2012: Public Beta Launch (Expected)
 
-**10. What do you deliver (Content/Services) to the target group through this initiative with specified locations): **
+**10. What do you deliver (Content/Services) to the target group through this initiative with specified locations):**
 
 ChaloBEST is a citizen-centric information service which allows commuters to receive up-to-date and reliable public transportation information between any places or locations in the city via SMS, web, smartphone and print media. 
 
@@ -116,7 +116,7 @@ We in ChaloBEST believe that for our vision to become sustainable and profitable
 The core service of by the people, and for the people. For public users, basic services and essential information will be entirely free via SMS, web, smartphone and print media. These must be updated regularly with service changes and crowdsourced feedback, in official partnership with public agencies. 
 To sustain this public-private partnership, ChaloBEST will be registered as a public cooperative society, with shares issued to current partners and invited members. As revenue sources for the society and to sustain the project, ChaloBEST may raise funding through activities such as database optimisation for public agencies; data visualisation, analytics, and planning assistance for public and private agencies; event routing; and advertisements. 
 
-**12. Detailed Description of the project (describe in detail, mentioning all relevant information) (ABOUT 400 WORDS): **
+**12. Detailed Description of the project (describe in detail, mentioning all relevant information) (ABOUT 400 WORDS):**
 
 Today the majority of urban Indians – whether with data-enabled smart devices or the most basic handsets – can receive live information in an instant, whether via SMS, web, or smartphone apps. Despite this revolution in urban connectivity, essential data about urban mobility is scarce or unavailable in most Indian cities. 
 Frequently changing bus and train schedules, alternative paths for pedestrians or cyclists, or location-based multi-modal routing are communicated offline by word-of-mouth, guesswork and improvisation. Rather than forcing urban commuters to adopt a rural mentality, we believe the solution already lies in our pockets – in our mobile devices.  
@@ -129,7 +129,7 @@ The stress of road travel frequently erupts in widespread rage against the whole
 
 Our project proposes to radically “upgrade” the “software” for urban commuting in India. We provide solutions that work on existing devices and use open standards, rather than creating new or closed systems. We also want to bring back the “softer” dimensions of urban communication and mobility – the kindness of strangers, solidarity of commuters, and the pleasures of public spaces. Technology is only a means to empower the the collective intelligence of commuters and citizens to transform our cities for the better. 
 
-**13. Quantitative and qualitative impact of the project in diverse locations and people (list Regional areas and number of users benefited) (LESS THAN 200 WORDS): **
+**13. Quantitative and qualitative impact of the project in diverse locations and people (list Regional areas and number of users benefited) (LESS THAN 200 WORDS):**
 
 ChaloBEST aims for its applications and services to reach all potential users of public transportation in Mumbai and other Indian cities. We will support local groups and community organisations to collect and maintain the data and infrastructure to transfer our experience and project across the country. 
 
@@ -139,10 +139,10 @@ With similar official buy-ins in other Indian cities, and official databases pro
 
 Indirect impacts of ChaloBEST include reduction of traffic and pollution by optimal and accurate route planning, improvement of public spaces and the urban environment, and savings of time, money and hassles in urban mobility. 
 
-**14. What was the background and motivation behind developing the project (LESS THAN 200 WORDS): **
+**14. What was the background and motivation behind developing the project (LESS THAN 200 WORDS):**
 See other answers.
 
-**15. Best Impact case scenario of your project (LESS THAN 300 WORDS): **
+**15. Best Impact case scenario of your project (LESS THAN 300 WORDS):**
 
 In five years, Mumbai will be covered by ChaloBEST and its network partners in other big Indian cities. New initiatives in smaller cities and towns will have grown out of these implementations. This will have been possible because of our strategy of using open source software, common standards and APIs, and public databases obtained in cooperation with transit agencies and policy makers. 
 
@@ -152,13 +152,13 @@ Reporting local travel information to ChaloBEST and the authorities will become 
 
 In this five year horizon for ChaloBEST and its networks, public transportation will become more truly “public”. Commuters and citizens will be directly involved in planning, coordinating and sharing their travel experiences through whatever device they have in their pockets. 
 
-**16. How is your project unique? (Describe the uniqueness of your innovation in terms of the Originality of Idea / Method / Business Model / Technology / Application / Implementation that your product/project has which makes it different): **
+**16. How is your project unique? (Describe the uniqueness of your innovation in terms of the Originality of Idea / Method / Business Model / Technology / Application / Implementation that your product/project has which makes it different):**
 
 Our project aims to serve essential transit information across the entire spectrum of mobile handsets and platforms, from SMS and smartphones to the web, print and visual media. 
 
 We have based our entire development process on free and open source software such as Django, PostgreSQL/PostGIS, open data services and standards such as OpenStreetMap, GTFS and OpenTripPlanner, and official partnership and data-sharing with transit agencies. 
 
-**17. Is your project sustainable on its own? How scalable is it? (LESS THAN 200 WORDS): **
+**17. Is your project sustainable on its own? How scalable is it? (LESS THAN 200 WORDS):**
 
 The long-term sustainability of ChaloBEST does not depend on large investments or donations. Our working prototype SMS, web and Android apps were built by students and volunteers using free software, locally-available, low-cost computer and mobile hardware, and public data provided by BEST.  
 
@@ -168,16 +168,16 @@ Our decentralised organisational structure of ChaloBEST, which emphasises volunt
 
 Our current startup phase has been generously supported through our first prize award and implementation grant from Indian Institute for Human Settlements (IIHS), which we won for the Sankranti Transform Urban India competition in November 2011. We aim to continue fund-raising for our work from new investors, donors and partners as we develop a sustainable cooperative-based revenue stream and organisational model.
 
-**18. Would you like to share about other initiatives, products, projects and implementations that reflect your larger contribution toward using mobile innovation for empowering society? **
+**18. Would you like to share about other initiatives, products, projects and implementations that reflect your larger contribution toward using mobile innovation for empowering society?**
 
 We are a diverse group of activists, hardware and software developers and urban experts with a wide portfolio of interests in promoting science education, grassroots technology development, and civil society engagement.
 Members of our team are involved in non-profit initiatives for free software, open data, and public interest computing, such as the Homi Bhabha Centre for Science Education, TIFR, Mumbai, Wikimedia India Foundation, Free Software Foundation of India (FSF India), and OpenStreetMap. 
 
-**19. Please mention 2-3 references with contacts: **
+**19. Please mention 2-3 references with contacts:**
 
 SENT. 
 
-**20. Limitations and challenges faced while implementation, running and sustainability, solutions worked out: **
+**20. Limitations and challenges faced while implementation, running and sustainability, solutions worked out:**
 
 Our single biggest challenge in the past year has been to process the raw databases of routes and schedules, and stops, roads and areas from BEST into a standard database schema and web API that can be accessed across SMS, web, and smartphone interfaces. Incorporating changes and updates to offical databases every four months has also required our team to be in regular touch with BEST and public transit agencies, and we have begun providing them feedback on our database processing. 
 
@@ -188,7 +188,7 @@ Our final and most interesting challenge was to collect latitude-longitude coord
 
 # Part V. Additional Info 
 
-**1. Do you consider your project a winning entry? If so, why? (LESS THAN 200 WORDS) **
+**1. Do you consider your project a winning entry? If so, why? (LESS THAN 200 WORDS)**
 
 ChaloBEST won the first prize in the first annual Sankranti Transform Urban India student competition, held at the India Urban Conference in Mysore, November 2012, organised by the Indian Institute for Human Settlements (IIHS). ChaloBEST has been nominated by IIHS to further our prize-winning collaboration by applying to Vodafone Mobiles4Good.
 
@@ -196,7 +196,7 @@ We hope to win because we believe that the revolution in urban connectivity must
 
 Our model of free software, public data, and open standards is replicable and scalable in any city where public networks of mobile users, commuters and developers can come together and profit from our implementation in Mumbai. We have already signed an official partnership with BusRoutes.in http://busroutes.in to share our work and toolkit with enthusiastic developers in Chennai, Delhi, Bangalore and Pune. 
 
-**2. If your project is chosen a winner, what would you do with the fund grant? In what sustainable and effective way the grant will be utilised for further implementation and scale up in the next 12 months? (LESS THAN 200 WORDS): **
+**2. If your project is chosen a winner, what would you do with the fund grant? In what sustainable and effective way the grant will be utilised for further implementation and scale up in the next 12 months? (LESS THAN 200 WORDS):**
 
 We aim to utilise the fund grant to complete development of our application toolkit and service framework for web, SMS, Android, J2ME and print media from its current alpha stage through public beta testing and final deployment in Mumbai, in official partnership with the BEST. 
 
@@ -206,11 +206,11 @@ The campaign will employ creatively designed print media in English, Marathi, Gu
 
 We plan to approach artists and illustrators in Mumbai to create sticker and poster art, as well as poets and lyricists to contribute their writings on mobility, the city and transport-related themes (similar to the “Poetry on the Underground” and “Arts in Motion” programmes on London and New York City subways and buses). 
 
-**3. Do you think mobile technology and applications have to more inclusive to serve specific communities and undeveloped regions? If yes, in what ways? **
+**3. Do you think mobile technology and applications have to more inclusive to serve specific communities and undeveloped regions? If yes, in what ways?**
 
 See 4. below. 
 
-**4. What recommendations you can provide to the policy and industry to make mobile applications serve more people in many good ways?: **
+**4. What recommendations you can provide to the policy and industry to make mobile applications serve more people in many good ways?:**
 
 We feel that essential public information can never serve its purpose if it is restricted into captive portals, or proprietary, vendor-specific applications and services. 
 
