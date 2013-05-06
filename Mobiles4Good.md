@@ -2,15 +2,13 @@ This page is for jointly drafting our entry to the [http://mobilesforgood.mbilli
 
 This is copied from the [http://mobile4goodprize.emsme.in/files/2012/03/Nomination-form-Vodafone_M4G2012.doc Nomination Form]. 
 
-# Nomination Overview
+# I. Overview
 
-**5. Short description of the application/service/innovation (LESS THAN 200 WORDS) **
+**5. Short description of the application/service/innovation (LESS THAN 200 WORDS)**
 
-ChaloBEST aims to provide innovative solutions to questions faced every day by millions of urban commuters – how can I reach my destination? 
+ChaloBEST aims to provide innovative solutions to questions faced every day by millions of urban commuters – how can I reach my destination? Today most Indians with smart phones or basic handsets are able to receive information in an instant. 
 
-Today most Indians with smart phones or basic handsets are able to receive information in an instant. Despite this revolution in mobile connectivity, essential data about urban mobility remains difficult to find – bus frequencies, train schedules, street maps and point-to-point routing. 
-
-For the past year, ChaloBEST has been developing mobile applications and media for public transportation in Mumbai:
+Despite this revolution in mobile connectivity, essential data about urban mobility remains difficult to find – bus frequencies, train schedules, street maps and point-to-point routing. For the past year, ChaloBEST has been developing mobile applications and media for public transportation in Mumbai:
 
 1. Software: SMS, web and smartphone applications and web API for real-time scheduling and routing by bus, train and multiple modes of public transit;
 
@@ -21,6 +19,7 @@ For the past year, ChaloBEST has been developing mobile applications and media f
 We see mobiles as tools to re-imagine transportation systems as social networks, empower commuters as citizens, and make public transit agencies more user-friendly, transparent and efficient. Since November 2011, ChaloBEST has been supported by the Indian Institute for Human Settlements, as first prize winners in the “Sankranti” Transform Urban India student competition. 
 
 **6. Select the core technology categories/providers **
+
 * Mobile content aggregators
 * Mobile/mobility application developers
 * Mobile content and information developers
