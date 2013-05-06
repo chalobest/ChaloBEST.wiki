@@ -28,7 +28,6 @@ We see mobiles as tools to re-imagine transportation systems as social networks,
 # Part II. Technical Details 
 
 **7. Technical description of the project (product/services/platform) (LESS THAN 200 WORDS) **
-**Technology (Hardware, Software, Platform)**	
 
 **Hardware:**
 * PC AMD64 QuadCore Server
@@ -53,7 +52,7 @@ We see mobiles as tools to re-imagine transportation systems as social networks,
 * Print Media
 * Word-of-Mouth  
 
-**Feature List **
+**Feature List**
 * Real-Time Bus and Train Routing and Scheduling
 * Works on all Handsets via SMS or Data-Enabled Services/Apps
 * Location-Aware and Location-Based Services
