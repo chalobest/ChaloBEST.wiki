@@ -1,6 +1,4 @@
-This page is for jointly drafting our entry to the [http://mobilesforgood.mbillionth.in/ Vodafone Mobiles for Good] competition due on '''30 April 2012'''. 
-
-This is copied from the [http://mobile4goodprize.emsme.in/files/2012/03/Nomination-form-Vodafone_M4G2012.doc Nomination Form]. 
+This is our application to the Vodafone Mobiles for Good 2012 http://mobilesforgood.mbillionth.in competition for which we were nominated by the Indian Institute for Human Settlements (IIHS) http://iihs.ac.in and were short-listed but did not make the finalist list. 
 
 # I. Overview
 
