@@ -19,6 +19,7 @@ All individuals recipients of funding and recognised partners of ChaloBEST agree
 * Kabir Kukreti
 * Karen Menezes
 * Anisha Thomas
+* V K Bharadwaj
 
 
 # ChaloBEST Entity
