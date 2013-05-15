@@ -1,6 +1,6 @@
-This is our nomination and application to the MBillionth Award South Asia 2013 http://mbillionth.in/ submitted on 15 May 2013 in collaboration with Free Software Foundation India (FSF India). 
+This is our nomination and application to the MBillionth/Mobiles4Good Award South Asia 2013 http://mbillionth.in/ submitted on 15 May 2013 in collaboration with Free Software Foundation India (FSF India). 
 
-Authored by Anisha Thomas, Vickram Crishna, Johnson Chetty and Shekhar Krishnan with inputs from the entire team. 
+Authored by Anisha Thomas, Vickram Crishna, Johnson Chetty and Shekhar Krishnan with inputs from the entire team. See [[Mobiles4Good]] for our application in April 2012, for which we were short-listed but did not make the final competition. 
 
 # Part I - Project Information
 
@@ -170,7 +170,7 @@ Indirect benefits of ChaloBEST include reduction of traffic and pollution by opt
 
 Our goal is to solve the crisis of sustainable mobility in the developing world by leveraging  smartphones and print media. We aim to provide software solutions for the hardware of rapidly urbanising cities in India and across the Global South. Using public data from transit agencies, community and word-of-mouth networks, and free and open source software, our objective is to re-imagine the culture of transit and information in Mumbai, India and via partners in other cities.
 
-**15. Best Impact case scenario of your project(Not more than 300 Words) ***
+**15. Best Impact case scenario of your project(Not more than 300 Words)***
 
 In five years, Mumbai will be covered by ChaloBEST and its network partners in other big Indian cities. New initiatives in smaller cities and towns will have grown out of these implementations. This will have been possible because of our strategy of using open source software, common standards and APIs, and public databases obtained in cooperation with transit agencies and policy makers.
 
@@ -192,7 +192,7 @@ We have based our entire development process on free and open source software su
 We are different from other information services in that we offer proper point-to-point routing tools using different public transport vehicles such as trains and buses, not just lists of information which still need a basic understanding of the city, transport network and its locations.
 
 
-**17. Is your project sustainable on its own? How scalable is it? (Not more than 200 words) ***
+**17. Is your project sustainable on its own? How scalable is it? (Not more than 200 words)***
 
 ChaloBEST is designed to be replicable and scalable at marginal or low capital costs, using open source software, generic server and telecom infrastructure, and public documentation online. With very low investment required, our sole outlay is on team members who volunteer their time to work on a project they enjoy.
 
