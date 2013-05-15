@@ -1,6 +1,6 @@
-This is our nomination and application to the MBillionth/Mobiles4Good Award South Asia 2013 http://mbillionth.in/ submitted on 15 May 2013 in collaboration with Free Software Foundation India (FSF India). 
+This is our nomination and application to the [MBillionth/Mobiles4Good South Asia Award 2013](http://mbillionth.in/) submitted on 15 May 2013 and nominated by Free Software Foundation India (FSF India) http://gnu.org.in
 
-Authored by Anisha Thomas, Vickram Crishna, Johnson Chetty and Shekhar Krishnan with inputs from the entire team. See [[Mobiles4Good]] for our application in April 2012, for which we were short-listed but did not make the final competition. 
+Authored by Anisha Thomas, Vickram Crishna, Johnson Chetty and Shekhar Krishnan with inputs from Team ChaloBEST. See [[Mobiles4Good]] for our application from April 2012, for which we were short-listed but did not make the final competition. 
 
 # Part I - Project Information
 
