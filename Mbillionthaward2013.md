@@ -1,9 +1,11 @@
-# Part I
+# Part I - Project Information
 
 **1. Name of the Project Nominated (Project could be your mobile based app, application, services, content, product etc.)**
+
 ChaloBEST
 
 **2. Language(s) of the Project**
+
 English, with language translations in Marathi and Hindi for bus stops, and instructions for use in 11 lanugages.
 
 **3. URL/Website**
@@ -38,71 +40,71 @@ Mobile application, information and service providers.
 **7. Technical description of the project (product/ services / platform)**
 Technology (Hardware, Software, Platform)  
 
-Hardware: 
-• (Server-side) AMD_64 QuadCore 
-• USB GSM Modem
-• All Basic Handsets and/or Android/J2ME Smartphones
+## Hardware: 
+* (Server-side) AMD_64 QuadCore 
+* USB GSM Modem
+* All Basic Handsets and/or Android/J2ME Smartphones
 
-Software:
-• GNU/Linux Server OS (Debian)
-• PostgreSQL/PostGIS Database Server
-• Django Web Framework and API
-• RapidSMS Mobile Application Framework 
-• OpenLayers Web Mapping API
-• OpenStreetMap (OSM) Community Map Server
-• OpenTripPlanner (OTP) Multi­Modal Routing API
-• GTFS (General Transit Feed Spec) Data Standard 
+## Software:
+* GNU/Linux Server OS (Debian)
+* PostgreSQL/PostGIS Database Server
+* Django Web Framework and API
+* RapidSMS Mobile Application Framework 
+* OpenLayers Web Mapping API
+* OpenStreetMap (OSM) Community Map Server
+* OpenTripPlanner (OTP) Multi­Modal Routing API
+* GTFS (General Transit Feed Spec) Data Standard 
 
-Feature List
-• Real­Time Bus and Train Routing and Scheduling
-• Works on all Handsets via SMS or Data­Enabled Services/Apps
-• Location­Aware and Location­Based Services
-• Integration with OpenStreetMap (OSM), Google Transit and GTFS
-• Published as Free and Open Source (FOSS) using Open Data Standards
+## Feature List
+* Real­Time Bus and Train Routing and Scheduling
+* Works on all Handsets via SMS or Data­Enabled Services/Apps
+* Location­Aware and Location­Based Services
+* Integration with OpenStreetMap (OSM), Google Transit and GTFS
+* Published as Free and Open Source (FOSS) using Open Data Standards
 
-Integration mechanism (with different mobile phones)
-• SMS
-• Mobile Web (HTML 4/5)
-• Android
+## Integration mechanism (with different mobile phones)
+* SMS
+* Mobile Web (HTML 4/5)
+* Android
 
-Edition & Pricing (editions tailored for the demanding needs of small to large
-size businesses from different industries)
+## Edition & Pricing (editions tailored for the demanding needs of small to large size businesses from different industries)
 *  Application and use of services is free of cost to all users. 
 
-Coverage Area
- Initially covering in an around Mumbai City viz. Greater Mumbai, Navi Mumbai, Thane, Mira-­Bhayander. 
- All tools, services and frameworks will be made generic and open­source for use in other cities. 
+## Coverage Area
+* Initially covering in an around Mumbai City viz. Greater Mumbai, Navi Mumbai, Thane, Mira-­Bhayander. 
+* All tools, services and frameworks will be made generic and open­source for use in other cities. 
 
-Value Added Services, if any
-• Multi­Modal Routing (Train and Bus routing, indirect routing)
-• Location­ Based Services
-• Public Participation through Crowdsourcing
-• Social Networking Integration
+## Value Added Services, if any
+* Multi­Modal Routing (Train and Bus routing, indirect routing)
+* Location­ Based Services
+* Public Participation through Crowdsourcing
+* Social Networking Integration
 
 
 **8. Installation procedure/Technical Requirements of the project (product/app) for testing by Jury: [e.g. User name & Password/steps / special browser/plug-in/ Device / any other information required to access & test the product/project] **
 
-WEB APP at http://chalobest.in
-• Route, Stop, and Area Viewer	
-• Point and click map interface for train+bus routing at: trip.chalobest.in
+## WEB APP
+* Route, Stop, and Area Viewer at http://chalobest.in
+* Point and click map interface for train+bus routing at http://trip.chalobest.in
 
-ANDROID APP
-• App available for download at http://chalobest.mgtech.in/
+## ANDROID APP
+* App available for download at http://chalobest.mgtech.in/
 
-SMS SERVICE
-• Live on: +91.96195.24420 
-• For instructions in 5 local and 6 international languages (for tourists): http://chalobest.in/sms 
+## SMS SERVICE
+* Live on: +91.96195.24420 
+* For instructions in 5 local and 6 international languages (for tourists): http://chalobest.in/sms 
 
 
 # Part III - Product/Project Data & Details
 
 **9. Chronology**
 
+## Dates
 * Date when Project Conceived: March 2011
 * Launch Date of the Project: April 2011
 * Project Completion Date: Ongoing 
 
-Important Timelines: 
+## Important Timelines
 * November 2011: Sankranti Transform Urban India First Prize Award
 * February 2012: Start of Sankranti Implementation Grant
 * August 2012: Completion of Implementation (Expected)
@@ -111,7 +113,7 @@ Important Timelines:
 
 **10. What do you deliver (Content/Services) to the target users through your initiative? (list of deliverable to the customer/target group through this initiative with specified locations)**
 
-Specific local travel information, linked to graphic geo-location displays.
+* Specific local travel information, linked to graphic geo-location displays.
 
 * Mobile applications for delivering bus schedules, stops and routing information via SMS, web, and smartphones, publishing common information across all types of low-cost and high-end devices and serving both all classes of citizens via common interfaces in multiple languages.
 
@@ -137,7 +139,9 @@ If we initiate inclusion of various sustainable commercial revenue streams inclu
 
 **12. Detailed Description of the project (Describe the project in detail, mentioning all the relevant information, in about 400 words)**
 
-Today the majority of urban Indians – whether with data-enabled smart devices or the most basic handsets – can receive live information in an instant, whether via SMS, web, or smartphone apps. Despite this revolution in urban connectivity, essential data about urban mobility is scarce or unavailable in most Indian cities. Frequently changing bus and train schedules, alternative paths for pedestrians or cyclists, or location-based multi-modal routing are communicated offline by word-of-mouth, guesswork and improvisation. Rather than forcing urban commuters to adopt a rural mentality, we believe the solution already lies in our pockets – in our mobile devices.
+Today the majority of urban Indians – whether with data-enabled smart devices or the most basic handsets – can receive live information in an instant, whether via SMS, web, or smartphone apps. Despite this revolution in urban connectivity, essential data about urban mobility is scarce or unavailable in most Indian cities. 
+
+Frequently changing bus and train schedules, alternative paths for pedestrians or cyclists, or location-based multi-modal routing are communicated offline by word-of-mouth, guesswork and improvisation. Rather than forcing urban commuters to adopt a rural mentality, we believe the solution already lies in our pockets – in our mobile devices.
 
 In India, rapid development of communications technology has not kept pace with fast-paced urbanisation and changes in transportation. The public is literally “left to their own devices”. Travelling by rickshaws or taxis costs five to ten times more than an average bus or train fare. Those who can’t afford to pay this premium must simply wait and watch, in ignorance of when the next bus will arrive (if ever).
 
@@ -202,7 +206,7 @@ SENT
 
 Since we are a group who have formed together from various organizations for this cause, specifically we do not have a previous history of projects. However our constituent members/partners have created and/or played a major role in the below mentioned projects
 
-1. BusRoutes.In
+### 1. BusRoutes.In
 Donors: Self-Financed by Volunteers and Community
 Year Completed: 2010
 * Chennai's first web trip planner and route explorer using free and open source tools.
@@ -211,7 +215,7 @@ Year Completed: 2010
 * Creation and improvement of Chennai base map via community contributions in OpenStreetMap.
 * Creation of multiple assets using collected data, such as public transit density maps, transit diagrams and infographics, and bus stop panel design.
 
-2. PuneBusGuide.org
+### 2. PuneBusGuide.org
 Donors: Janwani
 Year Completed: 2010
 
@@ -220,8 +224,7 @@ Year Completed: 2010
 * Development of route-finder portal providing printable route-wise and stop-wise time tables for Pune.
 * Customisation of OpenTripPlanner multi-modal routing for Pune and localisation of interfaces into Marathi.
 
-
-3. Pad.Ma
+### 3. Pad.Ma
 Donors: HIVOS-India, CAMP, Foundation for Arts Initiatives
 Year Completed: 2009
 
@@ -231,7 +234,7 @@ Year Completed: 2009
 * Software being used to power public web video archives in Mumbai, Cairo and Brussels.
 * Now deployed on IndianCine.Ma public web archive of historic Indian films and cinema http://indiancine.ma.
 
-4. Gnowledge.org
+### 4. Gnowledge.org
 Donors: Homi Bhabha Centre for Science Education, Tata Institute of Fundamental Research
 Year Completed: 2009
 
@@ -245,9 +248,9 @@ Year Completed: 2009
 
 **20. Please mention 2-3 references with contacts**
 
-• Mr Sathish Selvakumar, Indian Institute for Human Settlements (IIHS), Bangalore
-• Mr Sunil Abraham, Centre for Internet & Society (CIS), Bangalore
-• Mr Schuyler Erle, Topomancy LLC, San Francisco/New York/Leeds
+* Mr Sathish Selvakumar, Indian Institute for Human Settlements (IIHS), Bangalore
+* Mr Sunil Abraham, Centre for Internet & Society (CIS), Bangalore
+* Mr Schuyler Erle, Topomancy LLC, San Francisco/New York/Leeds
 
 
 **21. Limitations and challenges faced while implementation, running and sustainability, solutions worked out**
@@ -259,91 +262,33 @@ We also recognize that the data sharing with public transit agencies like BEST o
 
 # Part IV - Producer (Individual/Organization) information
 
-22.
-Name of Nominee Organization *
+**22. Name of Nominee Organization**
 Free Software Foundation India
 
-23.
-Contact Person *
+**23. Contact Person**
 Dr. G. Nagarjuna
 
-24.
-Street Address *
+# Part V – Additional Information
 
+**1. Do you consider your project as a winning entry? If so why? (Not more than 200 words)**
 
-25.
-City *
-Mumbai
-26.
-ZIP/Postal Code *
-
-
-27.
-State *
-Maharashtra
-28.
-Country *
-India
-29.
-Mobile, Telephone, Fax *
-
-
-30.
-Email *
-
-
-31.
-URL/Website
-
-
-32.
-NGO legal status(PLEASE ATTACH DOCUMENTARY EVIDENCE ) *
-- Date of registration
-- Location of registration
-- Geography of work profile
-(File size should not be more than 1MB.)
-
-
-33.
-Logo of the project/organization. (Logo should be in high resolution) *
- (File size should not be more than 1MB.)
-
-
-Part V – Additional Information
-
-
-
-
-
-
-
-
-1.
-Do you consider your project as a winning entry? If so why? (Not more than 200 words) *
 Yes! Smart ideas with a large impact are the game changers. ChaloBEST is a smart idea which harnesses mobile technology and the volunteering spirit to make a real difference in the way millions travel. Because it paves the way for a greener, more relaxed approach to a daily ritual and because we believe that sharing solutions is the only way forward.
 
+**2. If your project is chosen a winner, what would you do with the fund grant? In what sustainable and effective way the grant will be utilized for further implementation and scale up in the next 12 months? (Not more than 200 words)**
 
-2.
-If your project is chosen a winner, what would you do with the fund grant? In what sustainable and effective way the grant will be utilized for further implementation and scale up in the next 12 months? (Not more than 200 words) *
- ChaloBEST has low operating costs and so funding goes a long way in powering the project. We value the contributions of our volunteers - not only do they keep the project running but also expand and collaborate, and to act more proactively to create awareness of this successful community-driven information service, and to support and develop practical processes to partner with communities in other parts of the country, or wherever mass transit trip planning and related services are needed across the world.
+ChaloBEST has low operating costs and so funding goes a long way in powering the project. We value the contributions of our volunteers - not only do they keep the project running but also expand and collaborate, and to act more proactively to create awareness of this successful community-driven information service, and to support and develop practical processes to partner with communities in other parts of the country, or wherever mass transit trip planning and related services are needed across the world.
 
-
-3.
-Do you think mobile technology and applications have to more inclusive to serve specific communities and undeveloped regions? If yes, in what ways?
+**3. Do you think mobile technology and applications have to more inclusive to serve specific communities and undeveloped regions? If yes, in what ways?**
 
 For many people, the use of mass transit solutions is virtually a basic necessity, and archive offerings that deliver information conveniently can translate into a better quality of life. It is important to craft mobile data offerings through highly accessible and affordable channels. Our use of technology here already delivers information in multiple languages to users of smartphones, but we are unable to directly solve issues relating to the actual cost of access.
 
-4.
-What recommendations you can provide to the policy and industry to make mobile applications serve more people in many good ways?
+**4. What recommendations you can provide to the policy and industry to make mobile applications serve more people in many good ways?**
 
 It is an important positive value to involve the end user as a participating stakeholder in the information process, rather than a passive consumer, a model used from the days of simple POTS, as the vanilla phone service is known. To this end, policy must be shaped to encourage such participation, rather than concentrating all investment and control in the hands of a powerful few companies. Without such participation, creation of even essential mobile applications will tend to be imposed from outside rather than driven from within actual user communities.
 
-5.
-Do you want to nominate this project for mBillionth South Asia Award also?
- (mBillionth Award has the same criteria as Vodafone Mobiles for Good Award & is organised by the same organisation. To know more please visit: www.mbillionth.in)For any doubts contact: mbillionth@defindia.net
+**5. Do you want to nominate this project for mBillionth South Asia Award also? (mBillionth Award has the same criteria as Vodafone Mobiles for Good Award & is organised by the same organisation. To know more please visit: www.mbillionth.in)**
 
 Yes.
 
-6.
-Year of Nomination*
+**6. Year of Nomination**
 2013 
