@@ -40,8 +40,10 @@ application instance at [[http://sms.chalobest.in]]
 ## Grant Applications 2013
 * [[MBillionthAward2013]] for our final application to the MBillionth Award, May 2013, in collaboration with FSF India. 
 * [[UNHabitatYouthFund]] for our final application to the UN Habitat Youth Fund grant programme, April 2013, in collaboration with FSF India. 
+
 ## Proposals 2012
 * [[Mobiles4Good]] for our short-listed entry to the Vodafone Mobiles4Good http://mobilesforgood.mbillionth.in/ competition, April 2012, in collaboration with IIHS (we did not win). 
+
 ## Original Idea 2011
 * [[Sankranti Proposal]] for our first prize-winning pitch in the Sankranti Transform Urban India | http://transformurbanindia.com at the India Urban Conference http://iuc2011.in, November 2011.
 * [[The Problem]]: "Sustainable Mobility in Mumbai", our original and first problem statement from October 2011. 
