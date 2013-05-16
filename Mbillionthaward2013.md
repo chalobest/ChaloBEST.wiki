@@ -35,6 +35,7 @@ We are different from other information service providers, viz. mIndicator, etc 
 We see mobiles as tools to revitalize urban infrastructure networks as smart social spaces, and make public transit agencies more user-­friendly, transparent and efficient. 
 
 **6. Select the core technology categories / providers**
+
 Others (Specified)
 Mobile application, information and service providers.
 
@@ -71,7 +72,8 @@ Technology (Hardware, Software, Platform)
 * Mobile Web (HTML 4/5)
 * Android
 
-## Edition & Pricing (editions tailored for the demanding needs of small to large size businesses from different industries)
+## Edition & Pricing 
+**(editions tailored for the demanding needs of small to large size businesses from different industries)**
 *  Application and use of services is free of cost to all users. 
 
 ## Coverage Area
@@ -85,7 +87,7 @@ Technology (Hardware, Software, Platform)
 * Social Networking Integration
 
 
-**8. Installation procedure/Technical Requirements of the project (product/app) for testing by Jury: [e.g. User name & Password/steps / special browser/plug-in/ Device / any other information required to access & test the product/project] **
+**8. Installation procedure/Technical Requirements of the project (product/app) for testing by Jury: [e.g. User name & Password/steps / special browser/plug-in/ Device / any other information required to access & test the product/project]**
 
 ## WEB APP
 * Route, Stop, and Area Viewer at http://chalobest.in
@@ -128,7 +130,7 @@ Technology (Hardware, Software, Platform)
 We will evaluate results and efficacy of these outputs based on numbers and quality of public participation in testing, reporting and involvement through iteration.
 
 
-**11. Describe the business model(Not more than 200 words)**
+**11. Describe the business model (Not more than 200 words)**
 
 ChaloBEST is designed to be replicable and scalable at marginal or low capital costs, using open source software, generic server and telecom infrastructure, and public documentation online. With very low investment required, our sole outlay is on team members who volunteer their time to work on a project they enjoy.
 
