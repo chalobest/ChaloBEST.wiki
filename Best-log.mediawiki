@@ -508,6 +508,28 @@ These five routes have no neighbouring or any other values by which to calculate
 * Thirty-four entries in RouteDetails for non-existing route 3738: Related to 3731 (need verfication)
 * 927	25	173	TRUE	0.5 - single entry for this route.
 
+
+* 359 routedetail entries mapping to 17 missing routes .
+    17 missing routes ::
+     u'9040',
+     u'8101',
+     u'5063',
+     u'3434',
+     u'0087',
+     u'8131',
+     u'3140',
+     u'9050',
+     u'9030',
+     u'3842',
+     u'9010',
+     u'9020',
+     u'8127',
+     u'6032',
+     u'8111',
+     u'8526',
+     u'8121'])
+
+
 === Reverse Order of Stops === 
 
  454: Shivshahi Prakalp to Goregaon Depot REVERSED STOPS
