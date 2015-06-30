@@ -31,15 +31,10 @@ For making trips.txt file for GTFS add 5 columns in both uptrip and rt3 table wh
 
 Make a function named minut which calculates the difference between two timings and divide that difference by the headway of that particular slot and return number of trips in that slot of timing. Then use the following queries to update these five columns in both uptrip and rt3 according to different time slots. For each time slot we make 4 cases as follows:
 
-
-**CASE#1 **: WHEN START_TIME LIES BETWEEN THE GIVEN INTERVAL AND END_TIME ALSO LIES BETWEEN SAME INTERVAL:
-
-**CASE#2 **: WHEN START_TIME IS LESS THAN THE START INTERVAL AND END_TIME LIES BETWEEN THE SAME INTERVAL AND THUS SETS START_TIME TO THE START OF INTERVAL: 
-
-**CASE#3 **: WHEN END_TIME IS MORE THAN THE END OF INTERVAL AND START_TIME LIES BETWEEN THE SAME INTERVAL AND THUS SETS END_TIME TO THE END OF INTERVAL:
-
-**CASE#4 **: WHEN START_TIME IS LESS THAN THE START INTERVAL AND END_TIME IS GREATER THAN THE END INTERVAL AND THUS SETS START_TIME TO THE START OF INTERVAL AND END_TIME TO THE END OF INTERVAL:
-
+1. **CASE 1**: WHEN START_TIME LIES BETWEEN THE GIVEN INTERVAL AND END_TIME ALSO LIES BETWEEN SAME INTERVAL:
+1. **CASE 2**: WHEN START_TIME IS LESS THAN THE START INTERVAL AND END_TIME LIES BETWEEN THE SAME INTERVAL AND THUS SETS START_TIME TO THE START OF INTERVAL:
+1. **CASE 3 **: WHEN END_TIME IS MORE THAN THE END OF INTERVAL AND START_TIME LIES BETWEEN THE SAME INTERVAL AND THUS SETS END_TIME TO THE END OF INTERVAL:
+1. **CASE 4**: WHEN START_TIME IS LESS THAN THE START INTERVAL AND END_TIME IS GREATER THAN THE END INTERVAL AND THUS SETS START_TIME TO THE START OF INTERVAL AND END_TIME TO THE END OF INTERVAL:
 
 `CREATE OR REPLACE FUNCTION minut(input1 float,input2 float,input3 numeric) RETURNS int`
 `IMMUTABLE STRICT COST 500 LANGUAGE plpgsql`
@@ -53,7 +48,10 @@ Make a function named minut which calculates the difference between two timings 
   `RETURN floor((diff1-diff2)/input3);`
 `END;`
 `$$;`
---------------------------------------------------------------------------------------------------------------
+
+
+***
+
 
 `update uptrip set t1=minut(sfirst,7.00,h1) where sfirst<7.00 and slast>=7.00 and h1 is not null;`
 
