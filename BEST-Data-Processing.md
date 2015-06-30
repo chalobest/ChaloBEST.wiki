@@ -1,4 +1,4 @@
-## THE BEST DATABASE:
+# BEST Database:
 
 The Database comprises of 6 tables namely:-
 
@@ -23,7 +23,7 @@ The Database comprises of 6 tables namely:-
 
 NOTE: Each row denotes the up trip as well the down trip i.e. trip from the ‘From’ Stop to the ‘To’ Stop and trip from ‘To’ Stop to the ‘From’ Stop. We haven’t incorporated the BUSES(Am,Noon,Pm),BUS TYPE,RELIEF POINT,TRAVEL TIME columns because we don’t require that information to convert the data into GTFS.
 
-# Pre-Filling Missing Data in the BEST Database
+## Pre-Filling Missing Data in the BEST Database
 
 As there was a lot of missing entries in route atlas so we filled the missing values by writing code in c++. This takes input column number of schedule column in the corresponding file.
 
@@ -63,7 +63,7 @@ Some of the instances are :
 `#select first from route_at where first similar to '%([a-z]|[A-Z])%';`
 
 
-## Joining OF ROUTE_ATLAS WITH ROUTE_MASTER
+# Joining RouteAtlas with RouteMaster
 
 The given data as explained above was divided into 6 tables which had to be properly joined for the respective queries to be executed.The first task was to generate the route_id (route_code's) of all the entries of route_atlas.
 
@@ -74,9 +74,7 @@ For fuzzy-matching we tried for fuzzywuzzy library of python which by means of r
 
 In postgreSQL there is an extension known as fuzzystrmatch which performs the desired task only.We considered Soundex algorithm for fuzzy-string matching.
 
-
-
-### SOUNDEX
+## SOUNDEX
 Soundex is a phonetic algorithm for indexing names byb sound, as pronounced in English.The goal is for homophones to be encoded to the same representation so that they can be matched despite minor differences in spelling.
 
 Soundex consist of two functions: Soundex and Difference.
@@ -121,7 +119,7 @@ The code for soundex method is as follows (written in postgreSQL):
     `WHEN 'R' THEN`
       `symbol = '6';`
  
-`//The code for incorporating the numbers was included as follows:  `
+The code for incorporating the numbers was included as follows:  `
     `WHEN '1' THEN`
       `symbol = '!';`
     `WHEN '2' THEN`
@@ -142,7 +140,6 @@ The code for soundex method is as follows (written in postgreSQL):
       `symbol = '`';`
     `WHEN '0' THEN`
       `symbol = '~';`
-    	
     `ELSE`
       `-- Not a consonant; no output, but next similar consonant will be re-recorded`
       `symbol = '';`
@@ -164,7 +161,6 @@ The code for soundex method is as follows (written in postgreSQL):
 `END;`
 `$$;`
 
-----------------------------------------------------------------------------------------------------
 And the corresponding code of difference method using the above soundex code:
 
 `CREATE OR REPLACE FUNCTION difference(input1 text,input2 text) RETURNS int`
@@ -173,9 +169,7 @@ And the corresponding code of difference method using the above soundex code:
 `DECLARE`
   `diff int =0;`
   `char1 text= soundex(input1);`
-	
   `char2 text= soundex(input2);`
-	
 `BEGIN`
      `if substr(char1,1,1) = substr(char2,1,1) then `
 	`diff=diff+1;`
