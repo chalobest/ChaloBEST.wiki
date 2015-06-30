@@ -1,11 +1,15 @@
 # BEST Database:
 
-The Database comprises of 6 tables namely:-
+The Database comprises of 6 tables namely:
 
 * **STOP MASTER:** It has STOPCD(Serial No.), STOPNM(Stop Name), STOPFL, ROADCD(Road Code), A_CODE(Area Codes)
+
 * **ROAD MASTER:** It has ROADCD(Road Code) and ROADNM(Road Name)
+
 * **AREA MASTER:** It has A_CODE(Area Code) and AREANM(Area Name)
+
 * **ROUTE DETAILS:** It has RNO(Its a 4 digit code denoting the different Routes), STOPSR(Stop Sequence for a particular Route No.), STOPCD(Stop Codes), STAGE(It has true or false value depending on whether the fare is increased from that stop onwards or not) and KM(has 0.0 value where stage is false and non zero if otherwise)
+
 * **ROUTE MASTER:**It has ROUTE(a 4 digit code denoting the different Routes), ROUTE ALIAS(Describes the various types of buses. eg. LTD, LTD EXTRA, AC, EXTRA .etc.), FROM(First Stop of the Route), TO(Last Stop of the Route), DISTANCE(Maximum span of the Route from the ‘FROM’ Stop to the ‘TO’ Stop) and STAGES(Total no. of Stages in the Route)
 
 * **ROUTE ATLAS:**
