@@ -2,19 +2,12 @@
 
 The Database comprises of 6 tables namely:-
 
-### STOP MASTER: 
-It has STOPCD(Serial No.), STOPNM(Stop Name), STOPFL, ROADCD(Road Code), A_CODE(Area Codes)
-
-### ROAD MASTER: 
-It has ROADCD(Road Code) and ROADNM(Road Name)
-
-### AREA MASTER: 
-It has A_CODE(Area Code) and AREANM(Area Name)
-
-### ROUTE DETAILS: It has RNO(Its a 4 digit code denoting the different Routes), STOPSR(Stop Sequence for a particular Route No.), STOPCD(Stop Codes), STAGE(It has true or false value depending on whether the fare is increased from that stop onwards or not) and KM(has 0.0 value where stage is false and non zero if otherwise)
-
-### ROUTE ATLAS: 
-
+**STOP MASTER:** It has STOPCD(Serial No.), STOPNM(Stop Name), STOPFL, ROADCD(Road Code), A_CODE(Area Codes)
+**ROAD MASTER:** It has ROADCD(Road Code) and ROADNM(Road Name)
+**AREA MASTER:** It has A_CODE(Area Code) and AREANM(Area Name)
+**ROUTE DETAILS:** It has RNO(Its a 4 digit code denoting the different Routes), STOPSR(Stop Sequence for a particular Route No.), STOPCD(Stop Codes), STAGE(It has true or false value depending on whether the fare is increased from that stop onwards or not) and KM(has 0.0 value where stage is false and non zero if otherwise)
+**ROUTE MASTER:**It has ROUTE(a 4 digit code denoting the different Routes), ROUTE ALIAS(Describes the various types of buses. eg. LTD, LTD EXTRA, AC, EXTRA .etc.), FROM(First Stop of the Route), TO(Last Stop of the Route), DISTANCE(Maximum span of the Route from the ‘FROM’ Stop to the ‘TO’ Stop) and STAGES(Total no. of Stages in the Route)
+**ROUTE ATLAS:**
 * It has ROUTE_NO (The description of the various bus types i.e. Alias), 
 * DEPOT(Refers to the Bus Depot), 
 * FROM(First Stop of the Route), 
@@ -30,22 +23,15 @@ It has A_CODE(Area Code) and AREANM(Area Name)
 
 NOTE: Each row denotes the up trip as well the down trip i.e. trip from the ‘From’ Stop to the ‘To’ Stop and trip from ‘To’ Stop to the ‘From’ Stop. We haven’t incorporated the BUSES(Am,Noon,Pm),BUS TYPE,RELIEF POINT,TRAVEL TIME columns because we don’t require that information to convert the data into GTFS.
 
-### ROUTE MASTER: 
+# Pre-Filling Missing Data in the BEST Database
 
-It has ROUTE(a 4 digit code denoting the different Routes), ROUTE ALIAS(Describes the various types of buses. eg. LTD, LTD EXTRA, AC, EXTRA .etc.), FROM(First Stop of the Route), TO(Last Stop of the Route), DISTANCE(Maximum span of the Route from the ‘FROM’ Stop to the ‘TO’ Stop) and STAGES(Total no. of Stages in the Route)
-
-
-# PRE-FILLING OF MISSING DATA IN THE BEST DATABASE:
-
-As there was a lot of missing entries in route atlas so we filled the missing values by writing code in c++
-
-this takes input column number of schedule column in the corresponding file.
+As there was a lot of missing entries in route atlas so we filled the missing values by writing code in c++. This takes input column number of schedule column in the corresponding file.
 
 `atlas.cpp`
 
-this code copies down the schedule i.e. the last column in atlas.
+This code copies down the schedule i.e. the last column in atlas.
 
-this takes input the column number of route number,from stop and to stop.
+This takes input the column number of route number,from stop and to stop.
 
 `atlas_again.cpp`
 
@@ -55,25 +41,29 @@ for this code to work route number should be the first column in your file.
 
 `route_no.cpp`
 
->>>> this code copies the route number in route_atlas.
+This code copies the route number in route_atlas.
 
 `headway_again.cpp`
 
->>>> this adds a dummy column named id to the route atlas as the last column of route atlas.the entries in this column are row numbers of atlas. in first row id=1,in second id=2 and so on. this was added to uniquely identify a row as well as order the atlas as when we apply queries on atlas table in postgresql the order doesn't remain same so to order them we added the column id.
+This adds a dummy column named id to the route atlas as the last column of route atlas.the entries in this column are row numbers of atlas. in first row id=1,in second id=2 and so on. this was added to uniquely identify a row as well as order the atlas as when we apply queries on atlas table in postgresql the order doesn't remain same so to order them we added the column id.
 
-For the missing values of the headway columns there postgreSQL queries written.Now there were two cases- one where a particular headway column for a given route_no have headway given but for another row for same route_no and same from and to stops headway had been missing, for these values the above headway values were just copied down.For the rest of them we took the maximum of the non null headway columns belonging to the same route_no group and copied them down as per the suggestion  of the BEST officer.
+For the missing values of the headway columns there postgreSQL queries written.Now there were two cases:
+
+1. One where a particular headway column for a given route_no have headway given but for another row for same route_no and same from and to stops headway had been missing, for these values the above headway values were just copied down.
+2. For the rest of them we took the maximum of the non null headway columns belonging to the same route_no group and copied them down as per the suggestion of the BEST officer.
 
 Our Project makes use of POSTGRESQL Database and C++ language for the implementation. One of the major advantages of using a PostgreSQL database is that it has native programming interfaces for languages like python,C,C++ etc.
 
-# DATA VALIDATION:
+# Data Validaton
 
 After studying the data in the database, we realised that a lot of human errors were introduced in the excel sheets.  Also the correct data types of the respective columns needed to be matched. Hence data validation was essential to remove the errors. So there were a few queries for pre-data validation.
 Some of the instances are :
+
 `#select span from route_at where span like ('%.%.');`
 `#select first from route_at where first similar to '%([a-z]|[A-Z])%';`
 
 
-## JOINING OF ROUTE_ATLAS WITH ROUTE_MASTER
+## Joining OF ROUTE_ATLAS WITH ROUTE_MASTER
 
 The given data as explained above was divided into 6 tables which had to be properly joined for the respective queries to be executed.The first task was to generate the route_id (route_code's) of all the entries of route_atlas.
 
