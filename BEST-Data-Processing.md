@@ -2,12 +2,13 @@
 
 The Database comprises of 6 tables namely:-
 
-**STOP MASTER:** It has STOPCD(Serial No.), STOPNM(Stop Name), STOPFL, ROADCD(Road Code), A_CODE(Area Codes)
-**ROAD MASTER:** It has ROADCD(Road Code) and ROADNM(Road Name)
-**AREA MASTER:** It has A_CODE(Area Code) and AREANM(Area Name)
-**ROUTE DETAILS:** It has RNO(Its a 4 digit code denoting the different Routes), STOPSR(Stop Sequence for a particular Route No.), STOPCD(Stop Codes), STAGE(It has true or false value depending on whether the fare is increased from that stop onwards or not) and KM(has 0.0 value where stage is false and non zero if otherwise)
-**ROUTE MASTER:**It has ROUTE(a 4 digit code denoting the different Routes), ROUTE ALIAS(Describes the various types of buses. eg. LTD, LTD EXTRA, AC, EXTRA .etc.), FROM(First Stop of the Route), TO(Last Stop of the Route), DISTANCE(Maximum span of the Route from the ‘FROM’ Stop to the ‘TO’ Stop) and STAGES(Total no. of Stages in the Route)
-**ROUTE ATLAS:**
+* **STOP MASTER:** It has STOPCD(Serial No.), STOPNM(Stop Name), STOPFL, ROADCD(Road Code), A_CODE(Area Codes)
+* **ROAD MASTER:** It has ROADCD(Road Code) and ROADNM(Road Name)
+* **AREA MASTER:** It has A_CODE(Area Code) and AREANM(Area Name)
+* **ROUTE DETAILS:** It has RNO(Its a 4 digit code denoting the different Routes), STOPSR(Stop Sequence for a particular Route No.), STOPCD(Stop Codes), STAGE(It has true or false value depending on whether the fare is increased from that stop onwards or not) and KM(has 0.0 value where stage is false and non zero if otherwise)
+* **ROUTE MASTER:**It has ROUTE(a 4 digit code denoting the different Routes), ROUTE ALIAS(Describes the various types of buses. eg. LTD, LTD EXTRA, AC, EXTRA .etc.), FROM(First Stop of the Route), TO(Last Stop of the Route), DISTANCE(Maximum span of the Route from the ‘FROM’ Stop to the ‘TO’ Stop) and STAGES(Total no. of Stages in the Route)
+
+* **ROUTE ATLAS:**
 * It has ROUTE_NO (The description of the various bus types i.e. Alias), 
 * DEPOT(Refers to the Bus Depot), 
 * FROM(First Stop of the Route), 
@@ -191,3 +192,41 @@ And the corresponding code of difference method using the above soundex code:
 This was the code for postgreSQL for soundex and difference methods.
 
 Once the methods were ready all we had to do was to apply them on route_atlas and generate the corresponding route_id's for all the entries.
+
+# Generating Route IDs for Entries in Route_Atlas
+
+There were a set of queries which were applied to generate the route_id's and there by map all the entries of route_atlas with the corresponding values of route_master.Following step by step one can easily map all the entries:
+
+NOTE:For the schema of the corresponding tables please refer to previously mentioned context.
+
+1.First route_alias attribute of route_master was fuzzy matched with the corresponding rfromsoute_no attribute of route_atlas along with matching the from stops of both the tables and to stops of both the tables along with from of master with to of atlas and to of master with from of atlas so that all the cases are incorporated:
+
+
+`update atlas set route_id = rm.route_cd from rmaster rm where difference(rm.route_alias,atlas.route_no)>3 and ((difference(rm.froms,atlas.froms)>2 and difference(rm.tos,atlas.tos)>2)or(difference(rm.froms,atlas.tos)>2 and difference(rm.tos,atlas.froms)>2));`
+
+
+2.Then the ring routes whose route_codes's end with 4 at the end generally and have a 'R' suffix in the route_no attribute of route_master, were matched explicitly.This is the following query:
+
+
+`update atlas set route_id = rm.route_cd from rmaster rm where (atlas.route_no like '___R') and (rm.route_alias like '%RING%' or rm.route_cd like '___4') and substr(atlas.route_no,1,3) like substr(rm.route_cd,1,3);`
+
+
+3.After this the extra and extra-limited routes were matched explicitly by means of following query:
+
+
+`update atlas set route_id = rm.route_cd from rmaster rm where (rm.route_cd like '___2' OR ROUTE_CD LIKE '___3' OR ROUTE_ALIAS LIKE '%EXTRA%') and  substr(atlas.route_no,1,2) like substr(rm.route_alias,1,2)  and ((difference(rm.froms,atlas.froms)>2 and difference(atlas.tos,rm.tos)>2) or (difference(rm.froms,atlas.tos)>2 and difference(atlas.froms,rm.tos)>2));`
+
+4.Now once this had been done for the rest of the data route_no attribute of route_atlas was fuzzy matched with route_alias of route_master and one of the from stops or to stops were matched to incorporate the rest of the data as follows (note, this applied to only those values which had yet not updated):
+
+`UPDATE atlas SET ROUTE_ID = RM.ROUTE_CD FROM RMASTER RM WHERE difference(ROUTE_NO,ROUTE_ALIAS)>3 AND (difference(atlas1.froms,RM.FROMS)>2 OR difference(atlas1.tos,RM.TOS)>2) AND ROUTE_ID ISNULL;`
+
+5.Finally those rows where route_alias matched exactly with route_no of atlas and where from and to stops were both not null simultaneously were included as follows:
+
+`update atlas set route_id=route_cd from rmaster where route_alias=route_no and froms is not null and tos is not null and route_id isnull;`
+
+6.Finally the rest of the rows remaining (around 30) were manually added.
+
+7.Lastly the tuples where the from and to stops were all not given and even route_id was not there were not incorporated in the database.
+
+`delete from atlas1 where ROUTE_ID ISNULL and froms isnull and tos isnull;`
+
