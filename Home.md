@@ -4,9 +4,15 @@ In 2012-3 we were supported by the [[Indian Institute of Human Settlements (IIHS
 
 Since 2014 we have continuing support from [[Topomancy LLC | http://topomancy.com]] and large group of volunteers and enthusiasts. ChaloBEST has been made possible through the kind assistance of officials of [[BEST (Brihanmumbai Electric Supply & Transport Undertaking) | http://bestundertaking.com]] to our students and mentors since 2011. 
 
+# Documentation, 2015
 
-# Current Documentation
+For detailed notes and instructions from Anushka, Arjun, Ayushi and Shubham, summer interns from BITS Pilani, on processing and integration of data from BEST into GTFS standard format. 
 
+* [[BEST Data Processing]]
+* [[Generating GTFS]]
+* [[ChaloBEST GTFS]] 
+
+# Documentation, 2011-13
 
 ## API & Web Services
 * [[ChaloBEST Arrest API]] for new documentation on the ChaloBEST API. 
